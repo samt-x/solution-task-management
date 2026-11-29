@@ -111,7 +111,7 @@ The standard profile for a pilot, as pilots 1–7 are set up:
 | samt-bu-core-team | Write | As on all the repositories |
 | content-bots | Write | The account samt-x-bot, needed for «Suggest a change» on docs to work for those without write access |
 
-The pilot team has Write on the board, and the board is publicly readable. Deviations from the profile, for example that the legal team should be included, are agreed and written down for the sub-project in question. Pilot 7 lacked samt-bu-core-team and content-bots for the first few days, and «Suggest a change» did not work then ([samt-bu-pilot-7#8](https://github.com/samt-x/samt-bu-pilot-7/issues/8)).
+The pilot team should have Write on the board, and the board is publicly readable. As of 29.11.2026, only Pilot 1 has its team on the board ([solution-task-management#55](https://github.com/samt-x/solution-task-management/issues/55)). Deviations from the profile, for example that the legal team should be included, are agreed and written down for the sub-project in question. Pilot 7 lacked samt-bu-core-team and content-bots for the first few days, and «Suggest a change» did not work then ([samt-bu-pilot-7#8](https://github.com/samt-x/samt-bu-pilot-7/issues/8)).
 
 If the pilot lead does not have a GitHub account yet, someone from the core team is maintainer until the lead has joined.
 

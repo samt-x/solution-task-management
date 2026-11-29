@@ -1,0 +1,27 @@
+# Spesifikasjon for Pilot 10. Leses av .github/scripts/delprosjekt/opprett.py og rettigheter.py.
+# Reglene: Oppsett → Nytt delprosjekt. Offentlig fil: bare GitHub-login og rolle, ingen e-post eller telefon.
+
+nr = 10
+type = "pilot"
+kortnavn = "Dataområde"                         # i brettnavnet: SAMT-BU Pilot 10 – Dataområde
+tittel_nb = "MVP for dataområde (data space)"   # tittel på docs: Pilot 10 - <tittel>
+tittel_en = "MVP for a data space"
+ingress_nb = "Pilot 10 skal prøve ut en minimumsløsning (MVP) for et dataområde (data space): elevdata fra to kommuner gjøres tilgjengelig for en fylkeskommune uten at det sendes kopier, og tilgangen styres av en maskinlesbar bruksavtale som kan trekkes tilbake. Piloten bruker syntetiske eller avgrensede testdata i en sandkasse."
+ingress_en = "Pilot 10 will try out a minimum viable product (MVP) for a data space: pupil data from two municipalities is made available to a county authority without sending copies, and access is governed by a machine-readable usage agreement that can be withdrawn. The pilot uses synthetic or limited test data in a sandbox."
+fase = "Exploring"                              # Status på porteføljekortet (Project 13)
+eier = "erikhag1git"                            # Owner på porteføljekortet til pilotlederen har en GitHub-bruker
+
+[[medlemmer]]
+login = "erikhag1git"
+rolle = "maintainer"                            # midlertidig, til pilotlederen er med
+
+[[medlemmer]]
+login = "alstad"
+rolle = "member"
+
+[[medlemmer]]
+login = "hhimn"
+rolle = "member"
+
+# Skal med når GitHub-brukeren er kjent eller de er invitert:
+venter_paa = ["Andreas A. Grønbekk (KS, pilotleder – maintainer)", "Hans Morten Smines (KS Digital)", "Rune Smistad (KS Digital)"]

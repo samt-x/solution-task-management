@@ -111,7 +111,7 @@ Standardprofilen for en pilot, slik pilot 1–7 er satt opp:
 | samt-bu-core-team | Write | Som på alle repoene |
 | content-bots | Write | Kontoen samt-x-bot, som trengs for at «Foreslå endring» på docs skal virke for dem uten skrivetilgang |
 
-Pilotteamet har Write på brettet, og brettet er offentlig lesbart. Avvik fra profilen, for eksempel at juss-teamet skal inn, avtales og skrives ned for det enkelte delprosjektet. Pilot 7 manglet samt-bu-core-team og content-bots de første dagene, og da virket ikke «Foreslå endring» ([samt-bu-pilot-7#8](https://github.com/samt-x/samt-bu-pilot-7/issues/8)).
+Pilotteamet skal ha Write på brettet, og brettet er offentlig lesbart. Per 29.11.2026 har bare Pilot 1 teamet sitt på brettet ([solution-task-management#55](https://github.com/samt-x/solution-task-management/issues/55)). Avvik fra profilen, for eksempel at juss-teamet skal inn, avtales og skrives ned for det enkelte delprosjektet. Pilot 7 manglet samt-bu-core-team og content-bots de første dagene, og da virket ikke «Foreslå endring» ([samt-bu-pilot-7#8](https://github.com/samt-x/samt-bu-pilot-7/issues/8)).
 
 Har pilotlederen ingen GitHub-bruker ennå, er en fra kjerneteamet maintainer til lederen er med.
 
