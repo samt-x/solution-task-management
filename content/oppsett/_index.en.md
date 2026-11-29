@@ -21,6 +21,7 @@ This page describes how task management is set up in the GitHub organisation sam
 | Pilot 5 – Identifiers in education | samt-bu-pilot-5 | Project 9 | Standard |
 | Pilot 6 – Parents' access to data | samt-bu-pilot-6 | Project 10 | Standard |
 | Pilot 7 – Digital dialogue between kindergarten/school and home | samt-bu-pilot-7 | Project 19 | Standard |
+| Pilot 10 – MVP for a data space | samt-bu-pilot-10 | Project 22 | Standard |
 | Framework and generic architecture | samt-bu-architecture | Project 5 | Standard |
 | Information models | information-models | Project 6 | Standard |
 | Legal work across the pilots | samt-bu-legal | [Project 21](https://github.com/orgs/samt-x/projects/21) | Standard |

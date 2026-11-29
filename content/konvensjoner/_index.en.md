@@ -153,7 +153,7 @@ The table below is the **source**: the CODEOWNERS files are written from it by a
 |---|---|
 | `samt-bu-docs`, `samt-bu-drafts`, `samt-bu-files`, `samt-bu-needs`, `content-insight` | `samt-bu-editorial` |
 | `samt-bu-governance`, `samt-bu-portfolio`, `samt-bu-intern-admin`, `samt-bu-common-tasks` | `samt-bu-core-team` |
-| `samt-bu-pilot-1` … `samt-bu-pilot-7` | `samt-bu-pilot-1` … `samt-bu-pilot-7` (one team per pilot) |
+| `samt-bu-pilot-1` … `samt-bu-pilot-7`, `samt-bu-pilot-10` | `samt-bu-pilot-1` … `samt-bu-pilot-7`, `samt-bu-pilot-10` (one team per pilot) |
 | `team-architecture`, `samt-bu-architecture` | `samt-bu-architecture` |
 | `team-semantics`, `information-models` | `samt-bu-information-models` |
 | `content-legal`, `samt-bu-legal` | `samt-bu-legal` |

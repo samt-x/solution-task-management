@@ -160,6 +160,7 @@ Tabellen under er **kilden**: CODEOWNERS-filene skrives fra den av et skript, se
 | `samt-bu-pilot-5` | `samt-bu-pilot-5` |
 | `samt-bu-pilot-6` | `samt-bu-pilot-6` |
 | `samt-bu-pilot-7` | `samt-bu-pilot-7` |
+| `samt-bu-pilot-10` | `samt-bu-pilot-10` |
 | `team-architecture`, `samt-bu-architecture` | `samt-bu-architecture` |
 | `team-semantics`, `information-models` | `samt-bu-information-models` |
 | `content-legal`, `samt-bu-legal` | `samt-bu-legal` |
