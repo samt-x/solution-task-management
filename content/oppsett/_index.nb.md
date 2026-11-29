@@ -82,7 +82,51 @@ Feiler Sync All tasks, Timeline eller Snapshot status, kommer det et issue «Wor
 
 ## Tilgang
 
-Tilgang gis gjennom team i organisasjonen. Hver pilot har et team med samme navn som repoet, for eksempel samt-bu-pilot-3, med skrivetilgang til pilotens repo. Kjerneteamet har skrivetilgang til alle repoene.
+Tilgang gis gjennom team i organisasjonen. Hver pilot har et team med samme navn som repoet, for eksempel samt-bu-pilot-3, med skrivetilgang til pilotens repo. Kjerneteamet har skrivetilgang til alle repoene. Hele oppsettet for en pilot står under Nytt delprosjekt.
+
+## Nytt delprosjekt
+
+Et nytt delprosjekt settes opp likt de eksisterende, slik at ingenting glemmes og alle finner fram på samme måte. Reglene under gjelder piloter. Andre typer delprosjekter (produkt, arbeidsområde) får egne profiler når de trengs. Programmer som gjør stegene etter disse reglene, er under arbeid ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
+
+### Navn
+
+| Hva | Mønster | Eksempel |
+|---|---|---|
+| Repo | `samt-bu-pilot-N`, offentlig, ett repo til både innhold og oppgaver | samt-bu-pilot-7 |
+| Team | Samme navn som repoet | samt-bu-pilot-7 |
+| Brett | «SAMT-BU Pilot N – kortnavn», laget fra malen Project 7 | SAMT-BU Pilot 7 – Digital dialog |
+| Topics | `project-samt-bu`, `scope-project`, `content`, `tasks`, `pilot` | |
+| Sti på docs | `pilotering/pilot-N` | /pilotering/pilot-7/ |
+| Porteføljekort | Ett issue i samt-bu-portfolio på Project 13, Category Pilot | samt-bu-portfolio#12 |
+
+Navneregelen og topicene står i [Konvensjoner](../konvensjoner/#navn-og-topics-på-repoer).
+
+### Rettigheter
+
+Standardprofilen for en pilot, slik pilot 1–7 er satt opp:
+
+| Team | Tilgang til pilotens repo | Merknad |
+|---|---|---|
+| Pilotteamet (samt-bu-pilot-N) | Write | Lukket team under samt-bu-alle, og arver derfor teamets tilganger. Pilotlederen er maintainer og kan legge til medlemmer |
+| samt-bu-core-team | Write | Som på alle repoene |
+| content-bots | Write | Kontoen samt-x-bot, som trengs for at «Foreslå endring» på docs skal virke for dem uten skrivetilgang |
+
+Pilotteamet har Write på brettet, og brettet er offentlig lesbart. Avvik fra profilen, for eksempel at juss-teamet skal inn, avtales og skrives ned for det enkelte delprosjektet. Pilot 7 manglet samt-bu-core-team og content-bots de første dagene, og da virket ikke «Foreslå endring» ([samt-bu-pilot-7#8](https://github.com/samt-x/samt-bu-pilot-7/issues/8)).
+
+Har pilotlederen ingen GitHub-bruker ennå, er en fra kjerneteamet maintainer til lederen er med.
+
+### Startsider på docs
+
+Repoet starter med forsiden, Om pilot N og [Oppgaver og framdrift](../konvensjoner/#oppgaver-og-framdrift), på norsk og engelsk. Hva sidene skal inneholde, står under [Dokumentasjon av piloter](/styring/arbeidsmodell/#dokumentasjon-av-piloter) i arbeidsmodellen.
+
+### Sjekkliste
+
+1. Repo med topics, team og rettigheter etter profilen.
+2. Brett fra malen, koblet til repoet, offentlig, med Auto-add (se Automatikk). Lederen som valg i feltet Responsible.
+3. Porteføljekort på Project 13, med Owner.
+4. Repoet som Hugo-modul, med startsidene og .github fra en eksisterende pilot, og huket av i org-secreten DOCS_REBUILD_TOKEN. Se [Opprette nytt modulrepo](/prosjektleveranser/loesninger/samhandlingsplattform/samt-bu-docs/teknisk-dokumentasjon/nytt-modulrepo/).
+5. Registrert i samt-bu-docs (hugo.toml, hugo.yml, translations.yml), i tidslinjen (PROJECTS i timeline.py, se [Teknisk dokumentasjon](../teknisk-dokumentasjon/#tidslinje-med-avhengigheter)) og i tabellen [Hvem behandler pull requests](../konvensjoner/#hvem-behandler-pull-requests).
+6. Ny rad i tabellen Ett repo til ett brett øverst på denne siden.
 
 ## Unntak
 

@@ -181,7 +181,7 @@ Changes to repositories, boards, labels and routines get a chore task describing
 | Lifetime | `scope-project`, `scope-shared` | Belongs to the project, or is meant to live on after it, in new teams and projects |
 | Type | `content`, `tasks`, `models`, `code`, `files`, `site`, `platform`, `solution`, `admin`, `pilot`, `examples` | What the repository contains. Several can be combined. |
 
-A new repository gets topics when it is created. If `scope-*` is missing, the lifetime has not been settled yet. The distinction between project-specific and lasting is why architecture and semantics have content and tasks in separate repositories, while the pilots have both in one. See [solution-task-management#31](https://github.com/samt-x/solution-task-management/issues/31).
+A new repository gets topics when it is created. If `scope-*` is missing, the lifetime has not been settled yet. The distinction between project-specific and lasting is why architecture and semantics have content and tasks in separate repositories, while the pilots have both in one. See [solution-task-management#31](https://github.com/samt-x/solution-task-management/issues/31). Names, permissions and a checklist for a new pilot are under [New sub-project](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/oppsett/#new-sub-project) in Set-up.
 
 ## Tasks and progress
 

@@ -187,7 +187,7 @@ Endringer i repoer, brett, merkelapper og rutiner får en chore-oppgave som besk
 | Levetid | `scope-project`, `scope-shared` | Tilhører prosjektet, eller er ment å leve videre etter det, i nye team og prosjekter |
 | Type | `content`, `tasks`, `models`, `code`, `files`, `site`, `platform`, `solution`, `admin`, `pilot`, `examples` | Hva repoet inneholder. Flere kan stå sammen. |
 
-Et nytt repo får topics når det opprettes. Mangler `scope-*`, er levetiden ikke avklart ennå. Skillet mellom prosjektspesifikt og varig er grunnen til at arkitektur og semantikk har innhold og oppgaver i hvert sitt repo, mens pilotene har begge deler i ett. Se [solution-task-management#31](https://github.com/samt-x/solution-task-management/issues/31).
+Et nytt repo får topics når det opprettes. Mangler `scope-*`, er levetiden ikke avklart ennå. Skillet mellom prosjektspesifikt og varig er grunnen til at arkitektur og semantikk har innhold og oppgaver i hvert sitt repo, mens pilotene har begge deler i ett. Se [solution-task-management#31](https://github.com/samt-x/solution-task-management/issues/31). Navn, rettigheter og sjekkliste for en ny pilot står under [Nytt delprosjekt](../oppsett/#nytt-delprosjekt) i Oppsett.
 
 ## Oppgaver og framdrift
 

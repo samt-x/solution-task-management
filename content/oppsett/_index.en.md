@@ -82,7 +82,51 @@ If Sync All tasks, Timeline or Snapshot status fails, an issue «Workflow failed
 
 ## Access
 
-Access is granted through teams in the organisation. Each pilot has a team with the same name as the repository, for example samt-bu-pilot-3, with write access to the pilot's repository. The core team has write access to all the repositories.
+Access is granted through teams in the organisation. Each pilot has a team with the same name as the repository, for example samt-bu-pilot-3, with write access to the pilot's repository. The core team has write access to all the repositories. The full set-up for a pilot is described under New sub-project.
+
+## New sub-project
+
+A new sub-project is set up in the same way as the existing ones, so that nothing is forgotten and everyone finds their way in the same manner. The rules below apply to pilots. Other kinds of sub-projects (product, work area) will get their own profiles when needed. Programs that carry out the steps according to these rules are being developed ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
+
+### Names
+
+| What | Pattern | Example |
+|---|---|---|
+| Repository | `samt-bu-pilot-N`, public, one repository for both content and tasks | samt-bu-pilot-7 |
+| Team | Same name as the repository | samt-bu-pilot-7 |
+| Board | «SAMT-BU Pilot N – short name», created from the template Project 7 | SAMT-BU Pilot 7 – Digital dialog |
+| Topics | `project-samt-bu`, `scope-project`, `content`, `tasks`, `pilot` | |
+| Path on docs | `pilotering/pilot-N` | /en/pilotering/pilot-7/ |
+| Portfolio card | One issue in samt-bu-portfolio on Project 13, Category Pilot | samt-bu-portfolio#12 |
+
+The naming rule and the topics are described in [Conventions](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/konvensjoner/#repository-names-and-topics).
+
+### Permissions
+
+The standard profile for a pilot, as pilots 1–7 are set up:
+
+| Team | Access to the pilot's repository | Note |
+|---|---|---|
+| The pilot team (samt-bu-pilot-N) | Write | Closed team under samt-bu-alle, and therefore inherits that team's access. The pilot lead is maintainer and can add members |
+| samt-bu-core-team | Write | As on all the repositories |
+| content-bots | Write | The account samt-x-bot, needed for «Suggest a change» on docs to work for those without write access |
+
+The pilot team has Write on the board, and the board is publicly readable. Deviations from the profile, for example that the legal team should be included, are agreed and written down for the sub-project in question. Pilot 7 lacked samt-bu-core-team and content-bots for the first few days, and «Suggest a change» did not work then ([samt-bu-pilot-7#8](https://github.com/samt-x/samt-bu-pilot-7/issues/8)).
+
+If the pilot lead does not have a GitHub account yet, someone from the core team is maintainer until the lead has joined.
+
+### Starting pages on docs
+
+The repository starts with the front page, About pilot N and [Tasks and progress](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/konvensjoner/#tasks-and-progress), in Norwegian and English. What the pages should contain is described under [Documentation of pilots](/en/styring/arbeidsmodell/#documentation-of-pilots) in the working model.
+
+### Checklist
+
+1. Repository with topics, team and permissions according to the profile.
+2. Board from the template, linked to the repository, public, with Auto-add (see Automation). The lead as an option in the Responsible field.
+3. Portfolio card on Project 13, with Owner.
+4. The repository as a Hugo module, with the starting pages and .github from an existing pilot, and ticked in the organisation secret DOCS_REBUILD_TOKEN. See [Creating a new module repository](/en/prosjektleveranser/loesninger/samhandlingsplattform/samt-bu-docs/teknisk-dokumentasjon/nytt-modulrepo/).
+5. Registered in samt-bu-docs (hugo.toml, hugo.yml, translations.yml), in the timeline (PROJECTS in timeline.py, see [Technical documentation](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/teknisk-dokumentasjon/#timeline-with-dependencies)) and in the table [Who handles pull requests](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/konvensjoner/#who-handles-pull-requests).
+6. A new row in the table One repository per board at the top of this page.
 
 ## Exceptions
 
