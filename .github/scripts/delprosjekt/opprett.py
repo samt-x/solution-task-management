@@ -121,10 +121,14 @@ def steg_kort(rap, s, brett_nr):
             return
     d = graphql("query($o:String!,$r:String!,$n:Int!,$p:Int!){organization(login:$o){projectV2(number:$p){id "
                 "fields(first:50){nodes{... on ProjectV2SingleSelectField{id name options{id name}}}}}}"
-                "repository(owner:$o,name:$r){issue(number:$n){id projectItems(first:10){nodes{id project{number}}}}}}",
+                "repository(owner:$o,name:$r){issue(number:$n){id projectItems(first:10){nodes{id project{number} "
+                "fieldValues(first:30){nodes{... on ProjectV2ItemFieldSingleSelectValue{name "
+                "field{... on ProjectV2SingleSelectField{name}}}}}}}}}}",
                 o=ORG, r=PORTEFOLJE_REPO, n=kort["number"], p=PORTEFOLJE_BRETT)
     proj, issue = d["organization"]["projectV2"], d["repository"]["issue"]
-    item = next((i["id"] for i in issue["projectItems"]["nodes"] if i["project"]["number"] == PORTEFOLJE_BRETT), None)
+    node = next((i for i in issue["projectItems"]["nodes"] if i["project"]["number"] == PORTEFOLJE_BRETT), None)
+    item = node["id"] if node else None
+    naa = {v["field"]["name"]: v["name"] for v in (node["fieldValues"]["nodes"] if node else []) if v and v.get("field")}
     if item:
         rap.linje("FINNES", f"på Project {PORTEFOLJE_BRETT}")
     else:
@@ -135,6 +139,9 @@ def steg_kort(rap, s, brett_nr):
     felt = {f["name"]: f for f in proj["fields"]["nodes"] if f}
     for navn, verdi in (("Category", s["profil"]["kategori"]), ("Status", s.get("fase")), ("Owner", s.get("eier"))):
         if not verdi:
+            continue
+        if naa.get(navn) == verdi:
+            rap.linje("FINNES", f"{navn} = {verdi}")
             continue
         valg = next((o for o in felt.get(navn, {}).get("options", []) if o["name"] == verdi), None)
         if not valg:
