@@ -83,8 +83,10 @@ Tidslinjen for et brett vises på siden **Oppgaver og framdrift** i delprosjekte
 | Pilot 5 (figuren vises ikke på docs, Sikt dokumenterer i eget Teams-område) | [Project 9](https://github.com/orgs/samt-x/projects/9) |
 | [Pilot 6](/pilotering/pilot-6/oppgaver-og-framdrift/) | Project 10 |
 | [Pilot 7](/pilotering/pilot-7/oppgaver-og-framdrift/) | Project 19 |
+| [Pilot 10](/pilotering/pilot-10/oppgaver-og-framdrift/) | Project 22 |
 | [Overordnet arkitektur](/arkitektur/overordnet-arkitektur/oppgaver-og-framdrift/) | Project 5 |
 | [Informasjonsarkitektur](/arkitektur/informasjonsarkitektur/oppgaver-og-framdrift/) | Project 6 |
+| [Juss](/arkitektur/juss/oppgaver-og-framdrift/) | Project 21 |
 | [SAMT-BU Docs](/prosjektleveranser/loesninger/samhandlingsplattform/samt-bu-docs/oppgaver-og-framdrift/) | Project 17 |
 | [Oppgavestyring](../oppgaver-og-framdrift/) | Project 18 |
 

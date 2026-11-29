@@ -83,8 +83,10 @@ The timeline for a board is shown on the page **Tasks and progress** of the sub-
 | Pilot 5 (the figure is not shown on docs, Sikt documents in its own Teams area) | [Project 9](https://github.com/orgs/samt-x/projects/9) |
 | [Pilot 6](/en/pilotering/pilot-6/oppgaver-og-framdrift/) | Project 10 |
 | [Pilot 7](/en/pilotering/pilot-7/oppgaver-og-framdrift/) | Project 19 |
+| [Pilot 10](/en/pilotering/pilot-10/oppgaver-og-framdrift/) | Project 22 |
 | [High-level architecture](/en/arkitektur/overordnet-arkitektur/oppgaver-og-framdrift/) | Project 5 |
 | [Information architecture](/en/arkitektur/informasjonsarkitektur/oppgaver-og-framdrift/) | Project 6 |
+| [Legal](/en/arkitektur/juss/oppgaver-og-framdrift/) | Project 21 |
 | [SAMT-BU Docs](/en/prosjektleveranser/loesninger/samhandlingsplattform/samt-bu-docs/oppgaver-og-framdrift/) | Project 17 |
 | [Task management](../oppgaver-og-framdrift/) | Project 18 |
 
