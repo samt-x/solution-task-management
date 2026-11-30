@@ -584,9 +584,9 @@ Ikke beskrevet. Skriv en linje under overskriften Avhengigheter i #56.
 Ingen slakk (#55 slutter 4.12., #56 starter 7.12.)
 Koblet 29.11. av erikhag1git
 Klikk for å åpne #56</title><path d="M1008.5,1085.0H1016.5V1137.0H1027.8" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl18a)"/><path d="M1008.5,1085.0H1016.5V1137.0H1027.8" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
-<line class="tl-vy2" data-dy="4" x1="952.8" y1="58" x2="952.8" y2="1154" stroke="#cf222e" stroke-width="1.5"/>
+<line class="tl-vy2" data-dy="4" x1="962.9" y1="58" x2="962.9" y2="1154" stroke="#cf222e" stroke-width="1.5"/>
 <g class="tl-foot">
-<text x="952.8" y="1165" fill="#cf222e" font-size="10" text-anchor="middle">I dag</text>
+<text x="962.9" y="1165" fill="#cf222e" font-size="10" text-anchor="middle">I dag</text>
 <path d="M14,1186H42" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl18a)"/><text x="48" y="1190" fill="#24292f">Pil: venter på</text>
 <text x="168" y="1190">⛔</text><text x="196" y="1190" fill="#24292f">Venter på en åpen oppgave</text>
 <rect x="380" y="1180" width="28" height="12" rx="3" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/><text x="414" y="1190" fill="#24292f">Stiplet: beregnet eller antatt</text>
@@ -594,7 +594,7 @@ Klikk for å åpne #56</title><path d="M1008.5,1085.0H1016.5V1137.0H1027.8" fill
 <path d="M14,1214V1202H42V1214L36,1209H20Z" fill="#1f6feb" fill-opacity="0.3" stroke="#cf222e" stroke-width="2"/><rect x="14" y="1202" width="10" height="7" fill="#1f6feb"/><text x="48" y="1212" fill="#24292f">Klamme: sub-issuene samlet (rød kant: én er forsinket)</text>
 <text x="422" y="1213" fill="#57606a" font-size="15">▾ ▸</text><text x="452" y="1212" fill="#24292f">Fold sub-issuene inn og ut</text>
 <rect x="642" y="1201" width="28" height="14" fill="#fff8c5" stroke="#d4a72c"/><text x="676" y="1212" fill="#24292f">Gul: Mine oppgaver (innlogget)</text>
-<text x="14" y="1238" fill="#57606a" font-size="11">Generert 2026-11-29 fra<a href="https://github.com/orgs/samt-x/projects/18" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Task management</tspan></a>. 38 oppgaver mangler Duration og er antatt å ta én uke.</text>
+<text x="14" y="1238" fill="#57606a" font-size="11">Generert 2026-11-30 fra<a href="https://github.com/orgs/samt-x/projects/18" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Task management</tspan></a>. 38 oppgaver mangler Duration og er antatt å ta én uke.</text>
 <text x="14" y="1256" fill="#cf222e" font-size="11">⚠ solution-task-management#49 beskriver en avhengighet til solution-task-management#46 under Avhengigheter, men koblingen «Blocked by» finnes ikke i GitHub.</text>
 <text x="14" y="1272" fill="#cf222e" font-size="11">⚠ solution-task-management#49 beskriver en avhengighet til solution-task-management#48 under Avhengigheter, men koblingen «Blocked by» finnes ikke i GitHub.</text>
 <text x="14" y="1288" fill="#cf222e" font-size="11">⚠ solution-task-management#56 beskriver en avhengighet til solution-task-management#13 under Avhengigheter, men koblingen «Blocked by» finnes ikke i GitHub.</text>
