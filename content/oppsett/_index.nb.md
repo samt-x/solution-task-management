@@ -87,7 +87,7 @@ Tilgang gis gjennom team i organisasjonen. Hver pilot har et team med samme navn
 
 ## Nytt delprosjekt
 
-Et nytt delprosjekt settes opp likt de eksisterende, slik at ingenting glemmes og alle finner fram på samme måte. Reglene under gjelder piloter. Andre typer delprosjekter (produkt, arbeidsområde) får egne profiler når de trengs. Programmer som gjør stegene etter disse reglene, er under arbeid ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
+Et nytt delprosjekt settes opp likt de eksisterende, slik at ingenting glemmes og alle finner fram på samme måte. Reglene under gjelder piloter. Andre typer delprosjekter (produkt, arbeidsområde) får egne profiler når de trengs. Programmene opprett.py og rettigheter.py gjør det meste av stegene etter disse reglene, og sier fra om det som må gjøres i nettleseren. Se [Nytt delprosjekt: programmene](../teknisk-dokumentasjon/#nytt-delprosjekt-programmene). De ble brukt første gang for Pilot 10 ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
 
 ### Navn
 
@@ -129,6 +129,6 @@ Repoet starter med forsiden, Om pilot N og [Oppgaver og framdrift](../konvensjon
 5. Registrert i samt-bu-docs (hugo.toml, hugo.yml, translations.yml), i tidslinjen (PROJECTS i timeline.py, se [Teknisk dokumentasjon](../teknisk-dokumentasjon/#tidslinje-med-avhengigheter)) og i tabellen [Hvem behandler pull requests](../konvensjoner/#hvem-behandler-pull-requests).
 6. Ny rad i tabellen Ett repo til ett brett øverst på denne siden.
 
-## Unntak
+## Sidekommentarer
 
-To kommentarer som er gitt på sider på docs.samt-bu.no, står på brettet for Pilot 4, men ligger i repoet samt-bu-docs. Kommentarpanelet på nettstedet finner bare kommentarer i det repoet, og de kan derfor ikke flyttes.
+Kommentarer som gis på sider på docs.samt-bu.no, blir issues i repoet som sida ligger i, fordi kommentarpanelet bare finner dem der. De kommer derfor ikke på brettet til et delprosjekt av seg selv. De to kommentarene på case 24, som tidligere lå i samt-bu-docs og sto på brettet for Pilot 4, ble flyttet til samt-bu-needs 15.11.2026 og er lukket.

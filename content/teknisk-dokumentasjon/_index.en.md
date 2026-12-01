@@ -111,6 +111,42 @@ The script .github/scripts/codeowners.py writes .github/CODEOWNERS in all reposi
 
 For now the script is run by hand (from Claude Code) when the table changes. It needs Contents write on all repositories, which the app used by the workflows does not have. Taken into use on 15 November 2026 ([solution-task-management#46](https://github.com/samt-x/solution-task-management/issues/46)).
 
+## New sub-project: the programs
+
+Two programs in .github/scripts/delprosjekt/ set up a new sub-project according to the rules under [New sub-project](../oppsett/#new-sub-project) in Set-up. First used for Pilot 10 in December 2026 ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
+
+| File | What it does |
+|---|---|
+| felles.py | Shared code: the profiles (names, topics, access, template, path on docs), calls to gh, and the report |
+| opprett.py | Repository, board, portfolio card, content and registrations |
+| rettigheter.py | Team, members and access |
+| delprosjekter/pilot-N.toml | The specification for one sub-project: number, type, short name, titles and lead text in Norwegian and English, phase, owner and members with role. GitHub usernames only, no email |
+
+**Running.** From the workspace root: `py -I solution-task-management/.github/scripts/delprosjekt/opprett.py pilot-10`. Without --apply it only shows what would be done. Each step first checks what exists, and skips it. The programs can therefore be run again after an error, and a new dry run after --apply should show only FINNES. The report uses FINNES (exists), LAGES (would be created, dry run), LAGET (created), FEIL (error), GUI (done in the browser), OBS (note) and AVVIK (more access than the profile).
+
+**opprett.py** has the steps repo, brett (board), kort (card), innhold (content), registrering (registration) and gui. --bare repo,brett selects steps.
+
+- **repo:** public repository with README and topics.
+- **brett:** copy of the template (Project 7), linked to the repository, public and with a description.
+- **kort:** portfolio card in samt-bu-portfolio on Project 13, with Category, Status and Owner.
+- **innhold:** clones the repository, writes go.mod, README and the starting pages (front page, About pilot N, Tasks and progress), copies .github from the model (samt-bu-pilot-7) with the repository name replaced, and pushes.
+- **registrering:** writes in the local clones of samt-bu-docs (hugo.toml, hugo.yml, translations.yml), timeline.py (PROJECTS), Conventions (the CODEOWNERS row) and Set-up (the table at the top). The changes are committed by hand after git diff. The English Conventions page does not have one row per pilot, and is reported as OBS.
+- **gui:** checklist for what cannot be done with scripts.
+
+**rettigheter.py** creates the pilot team under samt-bu-alle (closed), adds the members with their role, gives the teams access to the repository according to the profile, and gives the pilot team Write on the board. Accounts outside the organisation are invited through the team. It also checks that the members are in the member list in samt-bu-intern-admin. --sjekk REPO only checks access to an existing repository against the profile. --fjern removes members and access not in the specification. Without --fjern they are only reported as AVVIK. All teams on a repository can only be listed with admin, so with an ordinary token only the teams in the profile are checked.
+
+**Who can run what.** The organisation is on the free plan, so there are no roles between member and owner. A member can create a repository and becomes admin on it, and can then set topics and give teams access. Board, portfolio card, content and registrations require Write in the repositories concerned. Creating teams, inviting new people and ticking the organisation secret require an owner. That is why the repo step and rettigheter.py for Pilot 10 were run by an owner, in a separate window with the owner's token. How this should be divided in future is being considered in [solution-task-management#57](https://github.com/samt-x/solution-task-management/issues/57).
+
+**Done in the browser:**
+
+- Auto-add on the board. There is no API for automatic rules, and the template has the wrong repository and an invalid filter in the rule, so both must be set.
+- Ticking the repository in the organisation secret DOCS_REBUILD_TOKEN. Should be done before the content step, otherwise the first push to the repository fails.
+- New options in Owner on Project 13, when the owner is not already an option.
+
+The options in Responsible on the board can be set via the API as long as the board is empty (updateProjectV2Field gives new ids to all the options).
+
+**Afterwards:** codeowners.py --apply once the team exists, run Timeline by hand, and add the sub-project to the list on the page [Timeline](../tidslinje/).
+
 ## Scheduled runs
 
 Three workflows in solution-task-management run on a schedule:
@@ -136,6 +172,8 @@ When an issue is moved to another repository, it keeps its comments and history,
 Labels that do not exist in the new repository are dropped.
 
 ## New board
+
+For a new sub-project, opprett.py does this (see [New sub-project: the programs](#new-sub-project-the-programs)). By hand:
 
 1. Copy the template (Project 7) or an existing board
 2. Name it «SAMT-BU» followed by the work area

@@ -111,6 +111,42 @@ Skriptet .github/scripts/codeowners.py skriver .github/CODEOWNERS i alle repoene
 
 Skriptet kjøres foreløpig for hånd (fra Claude Code) når tabellen endres. Det trenger Contents write på alle repoene, og det har ikke appen som workflowene bruker. Tatt i bruk 15. november 2026 ([solution-task-management#46](https://github.com/samt-x/solution-task-management/issues/46)).
 
+## Nytt delprosjekt: programmene
+
+To programmer i .github/scripts/delprosjekt/ setter opp et nytt delprosjekt etter reglene under [Nytt delprosjekt](../oppsett/#nytt-delprosjekt) i Oppsett. Brukt første gang for Pilot 10 i desember 2026 ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
+
+| Fil | Hva den gjør |
+|---|---|
+| felles.py | Felles kode: profilene (navn, topics, tilganger, mal, sti på docs), kall mot gh, og rapporten |
+| opprett.py | Repo, brett, porteføljekort, innhold og registreringer |
+| rettigheter.py | Team, medlemmer og tilganger |
+| delprosjekter/pilot-N.toml | Spesifikasjonen for ett delprosjekt: nummer, type, kortnavn, titler og ingress på norsk og engelsk, fase, eier og medlemmer med rolle. Bare GitHub-brukernavn, ingen e-post |
+
+**Kjøring.** Fra workspace-roten: `py -I solution-task-management/.github/scripts/delprosjekt/opprett.py pilot-10`. Uten --apply vises bare hva som ville blitt gjort. Hvert steg sjekker først hva som finnes, og hopper over det. Programmene kan derfor kjøres på nytt etter en feil, og en ny tørrkjøring etter --apply skal vise bare FINNES. Rapporten bruker FINNES, LAGES (tørrkjøring), LAGET, FEIL, GUI (gjøres i nettleseren), OBS og AVVIK (mer tilgang enn profilen).
+
+**opprett.py** har stegene repo, brett, kort, innhold, registrering og gui. --bare repo,brett velger steg.
+
+- **repo:** offentlig repo med README og topics.
+- **brett:** kopi av malen (Project 7), koblet til repoet, offentlig og med beskrivelse.
+- **kort:** porteføljekort i samt-bu-portfolio på Project 13, med Category, Status og Owner.
+- **innhold:** kloner repoet, skriver go.mod, README og startsidene (forside, Om pilot N, Oppgaver og framdrift), kopierer .github fra forbildet (samt-bu-pilot-7) med reponavnet byttet, og pusher.
+- **registrering:** skriver i de lokale klonene av samt-bu-docs (hugo.toml, hugo.yml, translations.yml), timeline.py (PROJECTS), Konvensjoner (CODEOWNERS-raden) og Oppsett (tabellen øverst). Endringene committes for hånd etter git diff. Den engelske Konvensjoner-sida har ikke én rad per pilot, og meldes som OBS.
+- **gui:** sjekkliste for det som ikke kan gjøres med skript.
+
+**rettigheter.py** lager pilotteamet under samt-bu-alle (lukket), legger inn medlemmene med rolle, gir teamene tilgang til repoet etter profilen og gir pilotteamet Write på brettet. Kontoer utenfor orgen inviteres gjennom teamet. Det sjekker også at medlemmene står i medlemslista i samt-bu-intern-admin. --sjekk REPO kontrollerer bare tilgangen til et eksisterende repo mot profilen. --fjern tar bort medlemmer og tilganger som ikke står i spesifikasjonen. Uten --fjern meldes de bare som AVVIK. Alle team på et repo kan bare listes med admin, så med en vanlig token sjekkes bare teamene i profilen.
+
+**Hvem kan kjøre hva.** Orgen er på gratisplanen, så det finnes ingen roller mellom medlem og eier. Et medlem kan opprette repo og blir admin på det, og kan da sette topics og gi team tilgang. Brett, porteføljekort, innhold og registreringer krever Write i de berørte repoene. Å opprette team, invitere nye personer og huke av i org-secreten krever eier. Derfor ble repo-steget og rettigheter.py for Pilot 10 kjørt av en eier, i et eget vindu med eierens token. Hvordan dette skal fordeles framover, vurderes i [solution-task-management#57](https://github.com/samt-x/solution-task-management/issues/57).
+
+**Gjøres i nettleseren:**
+
+- Auto-add på brettet. Det finnes ikke noe API for automatiske regler, og malen har feil repo og et ugyldig filter i regelen, så begge må settes.
+- Avhuking av repoet i org-secreten DOCS_REBUILD_TOKEN. Bør gjøres før innholdssteget, ellers feiler første push til repoet.
+- Nye valg i Owner på Project 13, når eieren ikke er et valg fra før.
+
+Valgene i Responsible på brettet kan settes med API så lenge brettet er tomt (updateProjectV2Field gir nye id-er til alle valgene).
+
+**Etterpå:** codeowners.py --apply når teamet finnes, kjør Timeline for hånd, og legg delprosjektet inn i lista på siden [Tidslinje](../tidslinje/).
+
 ## Planlagte kjøringer
 
 Tre workflows i solution-task-management kjører etter tidsplan:
@@ -136,6 +172,8 @@ Når et issue flyttes til et annet repo, beholder det kommentarer og historikk, 
 Merkelapper som ikke finnes i det nye repoet, faller bort.
 
 ## Nytt brett
+
+For et nytt delprosjekt gjør opprett.py dette (se [Nytt delprosjekt: programmene](#nytt-delprosjekt-programmene)). For hånd:
 
 1. Kopier malen (Project 7) eller et eksisterende brett
 2. Gi det navnet «SAMT-BU» etterfulgt av arbeidsområdet

@@ -87,7 +87,7 @@ Access is granted through teams in the organisation. Each pilot has a team with 
 
 ## New sub-project
 
-A new sub-project is set up in the same way as the existing ones, so that nothing is forgotten and everyone finds their way in the same manner. The rules below apply to pilots. Other kinds of sub-projects (product, work area) will get their own profiles when needed. Programs that carry out the steps according to these rules are being developed ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
+A new sub-project is set up in the same way as the existing ones, so that nothing is forgotten and everyone finds their way in the same manner. The rules below apply to pilots. Other kinds of sub-projects (product, work area) will get their own profiles when needed. The programs opprett.py and rettigheter.py carry out most of the steps according to these rules, and report what must be done in the browser. See [New sub-project: the programs](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/teknisk-dokumentasjon/#new-sub-project-the-programs). They were first used for Pilot 10 ([solution-task-management#56](https://github.com/samt-x/solution-task-management/issues/56)).
 
 ### Names
 
@@ -129,6 +129,6 @@ The repository starts with the front page, About pilot N and [Tasks and progress
 5. Registered in samt-bu-docs (hugo.toml, hugo.yml, translations.yml), in the timeline (PROJECTS in timeline.py, see [Technical documentation](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/teknisk-dokumentasjon/#timeline-with-dependencies)) and in the table [Who handles pull requests](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/konvensjoner/#who-handles-pull-requests).
 6. A new row in the table One repository per board at the top of this page.
 
-## Exceptions
+## Page comments
 
-Two comments given on pages on docs.samt-bu.no appear on the board for Pilot 4, but live in the samt-bu-docs repository. The comment panel on the website only finds comments in that repository, so they cannot be moved.
+Comments given on pages on docs.samt-bu.no become issues in the repository the page lives in, because the comment panel only finds them there. They therefore do not appear on a sub-project's board by themselves. The two comments on case 24, which used to be in samt-bu-docs and appeared on the board for Pilot 4, were moved to samt-bu-needs on 15.11.2026 and are closed.
