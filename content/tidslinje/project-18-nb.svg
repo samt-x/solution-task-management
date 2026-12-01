@@ -25,43 +25,43 @@
 <rect class="tl-stripe" data-i="41" x="0" y="1124" width="1134" height="26" fill="#f6f8fa"/>
 <text x="362.0" y="20" fill="#24292f" font-weight="600">okt 2026</text>
 <line class="tl-vy2" x1="360.0" y1="8" x2="360.0" y2="1150" stroke="#d0d7de"/>
-<rect class="tl-vh" x="370.1" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="380.3" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="395.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">5</text>
-<rect class="tl-vh" x="441.1" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="451.2" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="466.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">12</text>
-<rect class="tl-vh" x="512.0" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="522.1" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="537.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
-<rect class="tl-vh" x="582.9" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="593.1" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="608.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
-<rect class="tl-vh" x="653.9" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="664.0" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="666.0" y="20" fill="#24292f" font-weight="600">nov 2026</text>
-<line class="tl-vy2" x1="664.0" y1="8" x2="664.0" y2="1150" stroke="#d0d7de"/>
-<text x="679.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">2</text>
-<rect class="tl-vh" x="724.8" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="734.9" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="750.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
-<rect class="tl-vh" x="795.7" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="805.9" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="821.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">16</text>
-<rect class="tl-vh" x="866.7" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="876.8" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="892.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
-<rect class="tl-vh" x="937.6" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="947.7" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="962.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
-<text x="970.0" y="20" fill="#24292f" font-weight="600">des 2026</text>
-<line class="tl-vy2" x1="968.0" y1="8" x2="968.0" y2="1150" stroke="#d0d7de"/>
-<rect class="tl-vh" x="1008.5" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1018.7" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="1033.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
-<rect class="tl-vh" x="1079.5" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1089.6" y="58" width="10.1" height="1092" fill="#eaeef2" opacity="0.6"/>
-<text x="1104.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">14</text>
+<rect class="tl-vh" x="369.7" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="379.5" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="394.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">5</text>
+<rect class="tl-vh" x="437.9" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="447.7" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="462.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">12</text>
+<rect class="tl-vh" x="506.2" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="515.9" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="530.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
+<rect class="tl-vh" x="574.4" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="584.1" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="598.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
+<rect class="tl-vh" x="642.6" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="652.3" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="654.3" y="20" fill="#24292f" font-weight="600">nov 2026</text>
+<line class="tl-vy2" x1="652.3" y1="8" x2="652.3" y2="1150" stroke="#d0d7de"/>
+<text x="666.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">2</text>
+<rect class="tl-vh" x="710.8" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="720.5" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="735.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
+<rect class="tl-vh" x="779.0" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="788.7" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="803.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">16</text>
+<rect class="tl-vh" x="847.2" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="856.9" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="871.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
+<rect class="tl-vh" x="915.4" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="925.1" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="939.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
+<text x="946.6" y="20" fill="#24292f" font-weight="600">des 2026</text>
+<line class="tl-vy2" x1="944.6" y1="8" x2="944.6" y2="1150" stroke="#d0d7de"/>
+<rect class="tl-vh" x="983.6" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="993.3" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="1007.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
+<rect class="tl-vh" x="1051.8" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="1061.5" y="58" width="9.7" height="1092" fill="#eaeef2" opacity="0.6"/>
+<text x="1076.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">14</text>
 <line x1="0" y1="57.5" x2="1134" y2="57.5" stroke="#d0d7de"/>
 <line class="tl-vy2" x1="359.5" y1="0" x2="359.5" y2="1150" stroke="#d0d7de"/>
 <g class="tl-row" data-key="solution-task-management#2" data-parent="" data-y="58" data-state="done" data-people="erikhag1git">
@@ -74,7 +74,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="75.0"><tspan f
 Done (lukket: fullført)
 Start: 5.10. (regnet fra slutt og varighet)
 Slutt: 10.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="390.4" y="64" width="60.8" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="389.2" y="64" width="58.5" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#18" data-parent="" data-y="84" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/18" target="_blank"><title>solution-task-management#18 Delete unused GitHub default labels (bug, enhancement, duplicate, invalid, wontfix)
@@ -86,7 +86,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="101.0"><tspan 
 Done (lukket: fullført)
 Start: 21.10. (regnet fra slutt og varighet)
 Slutt: 27.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="552.5" y="90" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="545.1" y="90" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#19" data-parent="" data-y="110" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/19" target="_blank"><title>solution-task-management#19 One Project per solution: SAMT-BU Docs platform and SAMT-BU Task management
@@ -98,7 +98,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="127.0"><tspan 
 Done (lukket: fullført)
 Start: 21.10. (regnet fra slutt og varighet)
 Slutt: 27.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="552.5" y="116" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="545.1" y="116" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#20" data-parent="" data-y="136" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/20" target="_blank"><title>solution-task-management#20 Proposed in both templates and on all boards
@@ -110,7 +110,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="153.0"><tspan 
 Done (lukket: fullført)
 Start: 21.10. (regnet fra slutt og varighet)
 Slutt: 27.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="552.5" y="142" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="545.1" y="142" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#21" data-parent="" data-y="162" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/21" target="_blank"><title>solution-task-management#21 Auto-add on Project 5 and 6, workflows in the Simple template as in Standard
@@ -122,7 +122,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="179.0"><tspan 
 Done (lukket: fullført)
 Start: 21.10. (regnet fra slutt og varighet)
 Slutt: 27.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="552.5" y="168" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="545.1" y="168" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#22" data-parent="" data-y="188" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/22" target="_blank"><title>solution-task-management#22 One template: Project 4 to Standard, retire the Simple template
@@ -134,7 +134,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="205.0"><tspan 
 Done (lukket: fullført)
 Start: 21.10. (regnet fra slutt og varighet)
 Slutt: 27.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="552.5" y="194" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="545.1" y="194" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#29" data-parent="" data-y="214" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/29" target="_blank"><title>solution-task-management#29 Én master per opplysning: oppgaven på GitHub, innholdet på docs
@@ -146,7 +146,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="231.0"><tspan 
 Done (lukket: fullført)
 Start: 26.10. (regnet fra slutt og varighet)
 Slutt: 31.10. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="603.2" y="220" width="60.8" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="593.8" y="220" width="58.5" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#32" data-parent="" data-y="240" data-state="open" data-people="">
 <g class="tl-fold" role="button" display="none" cursor="pointer"><title>Fold sub-issuene inn eller ut</title><rect x="12" y="240" width="16" height="26" fill="transparent"/><text x="14" y="258.0" fill="#57606a" font-size="15">▾</text></g>
@@ -159,7 +159,7 @@ Sub-issues: 1 av 1 ferdige</title><text x="28" y="257.0"><tspan fill="#0969da">T
 Proposed
 Start: 26.10. (fra sub-issuene)
 Slutt: 1.11. (fra sub-issuene)
-Sub-issues: 1 av 1 ferdige</title><path d="M603.2,259V247H674.1V259L668.1,254H609.2Z" fill="#afb8c1" fill-opacity="0.3" stroke="#afb8c1"/><path d="M603.2,259V247H674.1V259L668.1,254H609.2Z" fill="none" stroke="#afb8c1"/></a>
+Sub-issues: 1 av 1 ferdige</title><path d="M593.8,259V247H662.1V259L656.1,254H599.8Z" fill="#afb8c1" fill-opacity="0.3" stroke="#afb8c1"/><path d="M593.8,259V247H662.1V259L656.1,254H599.8Z" fill="none" stroke="#afb8c1"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#40" data-parent="solution-task-management#32" data-y="266" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/40" target="_blank"><title>solution-task-management#40 Eget repo for eksempel-issues i løsningsdokumentasjonen, med datoer relativt til i dag
@@ -171,7 +171,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="42" y="283.0"><tspan 
 Done (lukket: fullført)
 Start: 26.10. (regnet fra slutt og varighet)
 Slutt: 1.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="603.2" y="272" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="593.8" y="272" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#41" data-parent="" data-y="292" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/41" target="_blank"><title>solution-task-management#41 Workflow failed: Timeline
@@ -183,7 +183,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="309.0"><tspan 
 Done (lukket: fullført)
 Start: 26.10. (regnet fra slutt og varighet)
 Slutt: 1.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="603.2" y="298" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="593.8" y="298" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#45" data-parent="" data-y="318" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/45" target="_blank"><title>solution-task-management#45 Tidslinje: Eksempler med underkapitler per situasjon, og tegnforklaring som passer figuren
@@ -195,7 +195,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="335.0"><tspan 
 Done (lukket: fullført)
 Start: 27.10. (regnet fra slutt og varighet)
 Slutt: 2.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="613.3" y="324" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="603.6" y="324" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#51" data-parent="" data-y="344" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/51" target="_blank"><title>solution-task-management#51 Juss på tvers av pilotene: samt-bu-legal, content-legal, team og brett, og navneregel for varige repoer
@@ -207,7 +207,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="361.0"><tspan 
 Done (lukket: fullført)
 Start: 9.11. (regnet fra slutt og varighet)
 Slutt: 13.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="745.1" y="350" width="50.7" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="730.3" y="350" width="48.7" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#44" data-parent="" data-y="370" data-state="done" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/44" target="_blank"><title>solution-task-management#44 Tidslinje: sub-issues med fold ut og inn, filter og Mine oppgaver
@@ -219,374 +219,374 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="387.0"><tspan 
 Done (lukket: fullført)
 Start: 17.11. (regnet fra slutt og varighet)
 Slutt: 23.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="826.1" y="376" width="70.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="808.2" y="376" width="68.2" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#1" data-parent="" data-y="396" data-state="open" data-people="erikhag1git">
 <a href="https://github.com/samt-x/solution-task-management/issues/1" target="_blank"><title>solution-task-management#1 Spørsmål: hvem følger med på oppgaver som krysser arkitektur og piloter?
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="413.0"><tspan fill="#0969da">Spørsmål: hvem følger med på oppgaver som kry…</tspan><tspan dx="5" fill="#57606a" font-size="11">#1</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/1" target="_blank"><title>solution-task-management#1 Spørsmål: hvem følger med på oppgaver som krysser arkitektur og piloter?
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="402" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="402" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#11" data-parent="" data-y="422" data-state="open" data-people="erikhag1git">
 <a href="https://github.com/samt-x/solution-task-management/issues/11" target="_blank"><title>solution-task-management#11 Porteføljen koblet nedover til oppgavene og oppover til målene
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="439.0"><tspan fill="#0969da">Porteføljen koblet nedover til oppgavene og o…</tspan><tspan dx="5" fill="#57606a" font-size="11">#11</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/11" target="_blank"><title>solution-task-management#11 Porteføljen koblet nedover til oppgavene og oppover til målene
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="428" width="50.7" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="428" width="68.2" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#12" data-parent="" data-y="448" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/12" target="_blank"><title>solution-task-management#12 Porteføljen oppdateres automatisk fra delprosjektenes brett
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="465.0"><tspan fill="#0969da">Porteføljen oppdateres automatisk fra delpros…</tspan><tspan dx="5" fill="#57606a" font-size="11">#12</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/12" target="_blank"><title>solution-task-management#12 Porteføljen oppdateres automatisk fra delprosjektenes brett
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="454" width="50.7" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="454" width="68.2" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#16" data-parent="" data-y="474" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/16" target="_blank"><title>solution-task-management#16 Comment-feltet i malene og øyeblikksbilde av alle brett
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="491.0"><tspan fill="#0969da">Comment-feltet i malene og øyeblikksbilde av…</tspan><tspan dx="5" fill="#57606a" font-size="11">#16</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/16" target="_blank"><title>solution-task-management#16 Comment-feltet i malene og øyeblikksbilde av alle brett
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="480" width="50.7" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="480" width="68.2" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#23" data-parent="" data-y="500" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/23" target="_blank"><title>solution-task-management#23 Testprosjekt: vis felles statusnivå på tvers av brett med ulike steg
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="517.0"><tspan fill="#0969da">Testprosjekt: vis felles statusnivå på tvers…</tspan><tspan dx="5" fill="#57606a" font-size="11">#23</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/23" target="_blank"><title>solution-task-management#23 Testprosjekt: vis felles statusnivå på tvers av brett med ulike steg
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="506" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="506" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#24" data-parent="" data-y="526" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/24" target="_blank"><title>solution-task-management#24 Foreslå type for issues uten type på brettene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="543.0"><tspan fill="#0969da">Foreslå type for issues uten type på brettene</tspan><tspan dx="5" fill="#57606a" font-size="11">#24</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/24" target="_blank"><title>solution-task-management#24 Foreslå type for issues uten type på brettene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="532" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="532" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#25" data-parent="" data-y="552" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/25" target="_blank"><title>solution-task-management#25 Kvalitetssikring av hvordan issues skrives på brettene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="569.0"><tspan fill="#0969da">Kvalitetssikring av hvordan issues skrives på…</tspan><tspan dx="5" fill="#57606a" font-size="11">#25</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/25" target="_blank"><title>solution-task-management#25 Kvalitetssikring av hvordan issues skrives på brettene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="558" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="558" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#26" data-parent="" data-y="578" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/26" target="_blank"><title>solution-task-management#26 Hjelpe prosjektene i gang med issue-skjemaene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="595.0"><tspan fill="#0969da">Hjelpe prosjektene i gang med issue-skjemaene</tspan><tspan dx="5" fill="#57606a" font-size="11">#26</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/26" target="_blank"><title>solution-task-management#26 Hjelpe prosjektene i gang med issue-skjemaene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="584" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="584" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#27" data-parent="" data-y="604" data-state="open" data-people="">
 <g class="tl-fold" role="button" display="none" cursor="pointer"><title>Fold sub-issuene inn eller ut</title><rect x="12" y="604" width="16" height="26" fill="transparent"/><text x="14" y="622.0" fill="#57606a" font-size="15">▾</text></g>
 <a href="https://github.com/samt-x/solution-task-management/issues/27" target="_blank"><title>solution-task-management#27 Issuebeskrivelser vist og redigert på docs, med GitHub som master
 Proposed
-Start: 30.11. (fra sub-issuene)
-Slutt: 4.12. (fra sub-issuene)
+Start: 1.12. (fra sub-issuene)
+Slutt: 7.12. (fra sub-issuene)
 Sub-issues: 0 av 2 ferdige</title><text x="28" y="621.0"><tspan fill="#0969da">Issuebeskrivelser vist og redigert på docs, m…</tspan><tspan dx="5" fill="#57606a" font-size="11">#27 · 0/2</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/27" target="_blank"><title>solution-task-management#27 Issuebeskrivelser vist og redigert på docs, med GitHub som master
 Proposed
-Start: 30.11. (fra sub-issuene)
-Slutt: 4.12. (fra sub-issuene)
-Sub-issues: 0 av 2 ferdige</title><path d="M957.9,623V611H1008.5V623L1002.5,618H963.9Z" fill="#afb8c1" fill-opacity="0.3" stroke="#afb8c1"/><path d="M957.9,623V611H1008.5V623L1002.5,618H963.9Z" fill="none" stroke="#afb8c1"/></a>
+Start: 1.12. (fra sub-issuene)
+Slutt: 7.12. (fra sub-issuene)
+Sub-issues: 0 av 2 ferdige</title><path d="M944.6,623V611H1012.8V623L1006.8,618H950.6Z" fill="#afb8c1" fill-opacity="0.3" stroke="#afb8c1"/><path d="M944.6,623V611H1012.8V623L1006.8,618H950.6Z" fill="none" stroke="#afb8c1"/></a>
 </g>
 <g class="tl-row" data-key="solution-samt-bu-docs#88" data-parent="solution-task-management#27" data-y="630" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-samt-bu-docs/issues/88" target="_blank"><title>solution-samt-bu-docs#88 Vise og redigere issuebeskrivelser på docs, skrevet tilbake til GitHub
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="42" y="647.0"><tspan fill="#0969da">Vise og redigere issuebeskrivelser på docs,…</tspan><tspan dx="5" fill="#57606a" font-size="11">#88</tspan></text></a>
 <a href="https://github.com/samt-x/solution-samt-bu-docs/issues/88" target="_blank"><title>solution-samt-bu-docs#88 Vise og redigere issuebeskrivelser på docs, skrevet tilbake til GitHub
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="636" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="636" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#30" data-parent="solution-task-management#27" data-y="656" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/30" target="_blank"><title>solution-task-management#30 Automatisk oversettelse av issuetekst på docs, merket maskinoversatt (DeepL)
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="42" y="673.0"><tspan fill="#0969da">Automatisk oversettelse av issuetekst på do…</tspan><tspan dx="5" fill="#57606a" font-size="11">#30</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/30" target="_blank"><title>solution-task-management#30 Automatisk oversettelse av issuetekst på docs, merket maskinoversatt (DeepL)
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="662" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="662" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#28" data-parent="" data-y="682" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/28" target="_blank"><title>solution-task-management#28 Owner på porteføljekortene: komplettere med prosjektleder og avtale rutine
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="699.0"><tspan fill="#0969da">Owner på porteføljekortene: komplettere med p…</tspan><tspan dx="5" fill="#57606a" font-size="11">#28</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/28" target="_blank"><title>solution-task-management#28 Owner på porteføljekortene: komplettere med prosjektleder og avtale rutine
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="688" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="688" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#31" data-parent="" data-y="708" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/31" target="_blank"><title>solution-task-management#31 Repo-navn: smal navneregel, og klassifisering med topics
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="725.0"><tspan fill="#0969da">Repo-navn: smal navneregel, og klassifisering…</tspan><tspan dx="5" fill="#57606a" font-size="11">#31</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/31" target="_blank"><title>solution-task-management#31 Repo-navn: smal navneregel, og klassifisering med topics
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="714" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="714" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#42" data-parent="" data-y="734" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/42" target="_blank"><title>solution-task-management#42 Planlagte workflows kan bli slått av etter 60 dager uten aktivitet
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="751.0"><tspan fill="#0969da">Planlagte workflows kan bli slått av etter 60…</tspan><tspan dx="5" fill="#57606a" font-size="11">#42</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/42" target="_blank"><title>solution-task-management#42 Planlagte workflows kan bli slått av etter 60 dager uten aktivitet
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="740" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="740" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#43" data-parent="" data-y="760" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/43" target="_blank"><title>solution-task-management#43 ROS-kapittel for hvert delprosjekt, bygget fra Risk-issuene, og løpende vurdering av risikoene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="777.0"><tspan fill="#0969da">ROS-kapittel for hvert delprosjekt, bygget fr…</tspan><tspan dx="5" fill="#57606a" font-size="11">#43</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/43" target="_blank"><title>solution-task-management#43 ROS-kapittel for hvert delprosjekt, bygget fra Risk-issuene, og løpende vurdering av risikoene
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="766" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="766" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#47" data-parent="" data-y="786" data-state="open" data-people="">
 <g class="tl-fold" role="button" display="none" cursor="pointer"><title>Fold sub-issuene inn eller ut</title><rect x="12" y="786" width="16" height="26" fill="transparent"/><text x="14" y="804.0" fill="#57606a" font-size="15">▾</text></g>
 <a href="https://github.com/samt-x/solution-task-management/issues/47" target="_blank"><title>solution-task-management#47 Varslingsstrategi: skill ansvar fra interesse
 Proposed
-Start: 30.11. (fra sub-issuene)
-Slutt: 4.12. (fra sub-issuene)
+Start: 1.12. (fra sub-issuene)
+Slutt: 7.12. (fra sub-issuene)
 Sub-issues: 0 av 1 ferdige</title><text x="28" y="803.0"><tspan fill="#0969da">Varslingsstrategi: skill ansvar fra interesse</tspan><tspan dx="5" fill="#57606a" font-size="11">#47 · 0/1</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/47" target="_blank"><title>solution-task-management#47 Varslingsstrategi: skill ansvar fra interesse
 Proposed
-Start: 30.11. (fra sub-issuene)
-Slutt: 4.12. (fra sub-issuene)
-Sub-issues: 0 av 1 ferdige</title><path d="M957.9,805V793H1008.5V805L1002.5,800H963.9Z" fill="#afb8c1" fill-opacity="0.3" stroke="#afb8c1"/><path d="M957.9,805V793H1008.5V805L1002.5,800H963.9Z" fill="none" stroke="#afb8c1"/></a>
+Start: 1.12. (fra sub-issuene)
+Slutt: 7.12. (fra sub-issuene)
+Sub-issues: 0 av 1 ferdige</title><path d="M944.6,805V793H1012.8V805L1006.8,800H950.6Z" fill="#afb8c1" fill-opacity="0.3" stroke="#afb8c1"/><path d="M944.6,805V793H1012.8V805L1006.8,800H950.6Z" fill="none" stroke="#afb8c1"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#46" data-parent="solution-task-management#47" data-y="812" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/46" target="_blank"><title>solution-task-management#46 CODEOWNERS i alle repoer: pull requests rutes til ansvarlig team (trinn 1 i #47)
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="42" y="829.0"><tspan fill="#0969da">CODEOWNERS i alle repoer: pull requests rut…</tspan><tspan dx="5" fill="#57606a" font-size="11">#46</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/46" target="_blank"><title>solution-task-management#46 CODEOWNERS i alle repoer: pull requests rutes til ansvarlig team (trinn 1 i #47)
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="818" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="818" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#48" data-parent="" data-y="838" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/48" target="_blank"><title>solution-task-management#48 De tekniske løsningene (Docs og Oppgavestyring) hviler på én person
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="855.0"><tspan fill="#0969da">De tekniske løsningene (Docs og Oppgavestyrin…</tspan><tspan dx="5" fill="#57606a" font-size="11">#48</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/48" target="_blank"><title>solution-task-management#48 De tekniske løsningene (Docs og Oppgavestyring) hviler på én person
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="844" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="844" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#49" data-parent="" data-y="864" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/49" target="_blank"><title>solution-task-management#49 Nye bidragsytere fanges opp: synlige kontoer utenfor orgen vurderes og får riktig tilgang og team
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="881.0"><tspan fill="#0969da">Nye bidragsytere fanges opp: synlige kontoer…</tspan><tspan dx="5" fill="#57606a" font-size="11">#49</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/49" target="_blank"><title>solution-task-management#49 Nye bidragsytere fanges opp: synlige kontoer utenfor orgen vurderes og får riktig tilgang og team
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="870" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="870" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#5" data-parent="" data-y="890" data-state="open" data-people="erikhag1git">
 <a href="https://github.com/samt-x/solution-task-management/issues/5" target="_blank"><title>solution-task-management#5 Personlig oppgavestyring: egne oppgaver sammenstilt med oppgaver tildelt meg på tvers av repoer og plattformer
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="907.0"><tspan fill="#0969da">Personlig oppgavestyring: egne oppgaver samme…</tspan><tspan dx="5" fill="#57606a" font-size="11">#5</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/5" target="_blank"><title>solution-task-management#5 Personlig oppgavestyring: egne oppgaver sammenstilt med oppgaver tildelt meg på tvers av repoer og plattformer
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="896" width="50.7" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="896" width="68.2" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#50" data-parent="" data-y="916" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/50" target="_blank"><title>solution-task-management#50 Bidragsytere utenfor orgen (1)
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="933.0"><tspan fill="#0969da">Bidragsytere utenfor orgen (1)</tspan><tspan dx="5" fill="#57606a" font-size="11">#50</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/50" target="_blank"><title>solution-task-management#50 Bidragsytere utenfor orgen (1)
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="922" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="922" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#52" data-parent="" data-y="942" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/52" target="_blank"><title>solution-task-management#52 Admin-oppgaver etter fast mønster: Admin-gruppe i Endre-menyen, skjema og workflow i samt-bu-intern-admin
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="959.0"><tspan fill="#0969da">Admin-oppgaver etter fast mønster: Admin-grup…</tspan><tspan dx="5" fill="#57606a" font-size="11">#52</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/52" target="_blank"><title>solution-task-management#52 Admin-oppgaver etter fast mønster: Admin-gruppe i Endre-menyen, skjema og workflow i samt-bu-intern-admin
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="948" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="948" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#53" data-parent="" data-y="968" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/53" target="_blank"><title>solution-task-management#53 Status per leveranse på docs, koblet til oppgavestyringen i GitHub
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="985.0"><tspan fill="#0969da">Status per leveranse på docs, koblet til oppg…</tspan><tspan dx="5" fill="#57606a" font-size="11">#53</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/53" target="_blank"><title>solution-task-management#53 Status per leveranse på docs, koblet til oppgavestyringen i GitHub
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="974" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="974" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#54" data-parent="" data-y="994" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/54" target="_blank"><title>solution-task-management#54 Timeline startes av endringer i issues, ikke bare av timeplanen
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="1011.0"><tspan fill="#0969da">Timeline startes av endringer i issues, ikke…</tspan><tspan dx="5" fill="#57606a" font-size="11">#54</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/54" target="_blank"><title>solution-task-management#54 Timeline startes av endringer i issues, ikke bare av timeplanen
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="1000" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="1000" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#9" data-parent="" data-y="1020" data-state="open" data-people="erikhag1git">
 <a href="https://github.com/samt-x/solution-task-management/issues/9" target="_blank"><title>solution-task-management#9 Oppgaver fra andre git-plattformer i den personlige oversikten
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="28" y="1037.0"><tspan fill="#0969da">Oppgaver fra andre git-plattformer i den pers…</tspan><tspan dx="5" fill="#57606a" font-size="11">#9</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/9" target="_blank"><title>solution-task-management#9 Oppgaver fra andre git-plattformer i den personlige oversikten
 To do
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="957.9" y="1026" width="50.7" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="944.6" y="1026" width="68.2" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#13" data-parent="" data-y="1046" data-state="open" data-people="">
 <g class="tl-fold" role="button" display="none" cursor="pointer"><title>Fold sub-issuene inn eller ut</title><rect x="12" y="1046" width="16" height="26" fill="transparent"/><text x="14" y="1064.0" fill="#57606a" font-size="15">▾</text></g>
 <a href="https://github.com/samt-x/solution-task-management/issues/13" target="_blank"><title>solution-task-management#13 Opprett nye delprosjekter automatisk: team, repo, brett og porteføljekort
 To do
-Start: 30.11. (fra sub-issuene)
-Slutt: 11.12. (fra sub-issuene)
+Start: 1.12. (fra sub-issuene)
+Slutt: 14.12. (fra sub-issuene)
 Sub-issues: 0 av 3 ferdige</title><text x="28" y="1063.0"><tspan fill="#0969da">Opprett nye delprosjekter automatisk: team, r…</tspan><tspan dx="5" fill="#57606a" font-size="11">#13 · 0/3</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/13" target="_blank"><title>solution-task-management#13 Opprett nye delprosjekter automatisk: team, repo, brett og porteføljekort
 To do
-Start: 30.11. (fra sub-issuene)
-Slutt: 11.12. (fra sub-issuene)
-Sub-issues: 0 av 3 ferdige</title><path d="M957.9,1065V1053H1079.5V1065L1073.5,1060H963.9Z" fill="#54aeff" fill-opacity="0.3" stroke="#54aeff"/><path d="M957.9,1065V1053H1079.5V1065L1073.5,1060H963.9Z" fill="none" stroke="#54aeff"/></a>
+Start: 1.12. (fra sub-issuene)
+Slutt: 14.12. (fra sub-issuene)
+Sub-issues: 0 av 3 ferdige</title><path d="M944.6,1065V1053H1081.0V1065L1075.0,1060H950.6Z" fill="#54aeff" fill-opacity="0.3" stroke="#54aeff"/><path d="M944.6,1065V1053H1081.0V1065L1075.0,1060H950.6Z" fill="none" stroke="#54aeff"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#55" data-parent="solution-task-management#13" data-y="1072" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/55" target="_blank"><title>solution-task-management#55 Konvensjon og standard rettighetsprofil for nytt delprosjekt
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager
 Blokkerer: solution-task-management#56</title><text x="42" y="1089.0"><tspan fill="#0969da">Konvensjon og standard rettighetsprofil for…</tspan><tspan dx="5" fill="#57606a" font-size="11">#55</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/55" target="_blank"><title>solution-task-management#55 Konvensjon og standard rettighetsprofil for nytt delprosjekt
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager
-Blokkerer: solution-task-management#56</title><rect x="957.9" y="1078" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Blokkerer: solution-task-management#56</title><rect x="944.6" y="1078" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#57" data-parent="solution-task-management#13" data-y="1098" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/57" target="_blank"><title>solution-task-management#57 Admin-funksjonalitet (skjema, Action, meny): når og hvordan, etter Pilot 10
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager
 Blokkert av: samt-bu-common-tasks#93 (ikke i figuren)</title><text x="42" y="1115.0"><tspan fill="#0969da">⛔ Admin-funksjonalitet (skjema, Action, men…</tspan><tspan dx="5" fill="#57606a" font-size="11">#57</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/57" target="_blank"><title>solution-task-management#57 Admin-funksjonalitet (skjema, Action, meny): når og hvordan, etter Pilot 10
 Proposed
-Start: 30.11. (ikke planlagt, fra i dag)
-Slutt: 4.12. (regnet fra start og varighet)
+Start: 1.12. (ikke planlagt, fra i dag)
+Slutt: 7.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager
-Blokkert av: samt-bu-common-tasks#93 (ikke i figuren)</title><rect x="957.9" y="1104" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Blokkert av: samt-bu-common-tasks#93 (ikke i figuren)</title><rect x="944.6" y="1104" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="solution-task-management#56" data-parent="solution-task-management#13" data-y="1124" data-state="open" data-people="">
 <a href="https://github.com/samt-x/solution-task-management/issues/56" target="_blank"><title>solution-task-management#56 Programmer for nytt delprosjekt: spesifikasjon, oppretting og rettigheter
 Proposed
-Start: 7.12. (etter oppgavene den venter på)
-Slutt: 11.12. (regnet fra start og varighet)
+Start: 8.12. (etter oppgavene den venter på)
+Slutt: 14.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager
 Blokkert av: solution-task-management#55</title><text x="42" y="1141.0"><tspan fill="#0969da">⛔ Programmer for nytt delprosjekt: spesifik…</tspan><tspan dx="5" fill="#57606a" font-size="11">#56</tspan></text></a>
 <a href="https://github.com/samt-x/solution-task-management/issues/56" target="_blank"><title>solution-task-management#56 Programmer for nytt delprosjekt: spesifikasjon, oppretting og rettigheter
 Proposed
-Start: 7.12. (etter oppgavene den venter på)
-Slutt: 11.12. (regnet fra start og varighet)
+Start: 8.12. (etter oppgavene den venter på)
+Slutt: 14.12. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager
-Blokkert av: solution-task-management#55</title><rect x="1028.8" y="1130" width="50.7" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Blokkert av: solution-task-management#55</title><rect x="1012.8" y="1130" width="68.2" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
-<a class="tl-dep" href="https://github.com/samt-x/solution-task-management/issues/56" target="_blank" data-from="solution-task-management#55" data-to="solution-task-management#56" data-x1="1008.5" data-x2="1028.8"><title>solution-task-management#56 Programmer for nytt delprosjekt: spesifikasjon, oppretting og rettigheter
+<a class="tl-dep" href="https://github.com/samt-x/solution-task-management/issues/56" target="_blank" data-from="solution-task-management#55" data-to="solution-task-management#56" data-x1="1012.8" data-x2="1012.8"><title>solution-task-management#56 Programmer for nytt delprosjekt: spesifikasjon, oppretting og rettigheter
 venter på solution-task-management#55 Konvensjon og standard rettighetsprofil for nytt delprosjekt
 Ikke beskrevet. Skriv en linje under overskriften Avhengigheter i #56.
-Ingen slakk (#55 slutter 4.12., #56 starter 7.12.)
+Ingen slakk (#55 slutter 7.12., #56 starter 8.12.)
 Koblet 29.11. av erikhag1git
-Klikk for å åpne #56</title><path d="M1008.5,1085.0H1016.5V1137.0H1027.8" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl18a)"/><path d="M1008.5,1085.0H1016.5V1137.0H1027.8" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
-<line class="tl-vy2" data-dy="4" x1="962.9" y1="58" x2="962.9" y2="1154" stroke="#cf222e" stroke-width="1.5"/>
+Klikk for å åpne #56</title><path d="M1012.8,1085.0H1020.8V1124.0H1002.8V1137.0H1011.8" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl18a)"/><path d="M1012.8,1085.0H1020.8V1124.0H1002.8V1137.0H1011.8" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
+<line class="tl-vy2" data-dy="4" x1="949.5" y1="58" x2="949.5" y2="1154" stroke="#cf222e" stroke-width="1.5"/>
 <g class="tl-foot">
-<text x="962.9" y="1165" fill="#cf222e" font-size="10" text-anchor="middle">I dag</text>
+<text x="949.5" y="1165" fill="#cf222e" font-size="10" text-anchor="middle">I dag</text>
 <path d="M14,1186H42" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl18a)"/><text x="48" y="1190" fill="#24292f">Pil: venter på</text>
 <text x="168" y="1190">⛔</text><text x="196" y="1190" fill="#24292f">Venter på en åpen oppgave</text>
 <rect x="380" y="1180" width="28" height="12" rx="3" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/><text x="414" y="1190" fill="#24292f">Stiplet: beregnet eller antatt</text>
@@ -594,7 +594,7 @@ Klikk for å åpne #56</title><path d="M1008.5,1085.0H1016.5V1137.0H1027.8" fill
 <path d="M14,1214V1202H42V1214L36,1209H20Z" fill="#1f6feb" fill-opacity="0.3" stroke="#cf222e" stroke-width="2"/><rect x="14" y="1202" width="10" height="7" fill="#1f6feb"/><text x="48" y="1212" fill="#24292f">Klamme: sub-issuene samlet (rød kant: én er forsinket)</text>
 <text x="422" y="1213" fill="#57606a" font-size="15">▾ ▸</text><text x="452" y="1212" fill="#24292f">Fold sub-issuene inn og ut</text>
 <rect x="642" y="1201" width="28" height="14" fill="#fff8c5" stroke="#d4a72c"/><text x="676" y="1212" fill="#24292f">Gul: Mine oppgaver (innlogget)</text>
-<text x="14" y="1238" fill="#57606a" font-size="11">Generert 2026-11-30 fra<a href="https://github.com/orgs/samt-x/projects/18" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Task management</tspan></a>. 38 oppgaver mangler Duration og er antatt å ta én uke.</text>
+<text x="14" y="1238" fill="#57606a" font-size="11">Generert 2026-12-01 fra<a href="https://github.com/orgs/samt-x/projects/18" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Task management</tspan></a>. 38 oppgaver mangler Duration og er antatt å ta én uke.</text>
 <text x="14" y="1256" fill="#cf222e" font-size="11">⚠ solution-task-management#49 beskriver en avhengighet til solution-task-management#46 under Avhengigheter, men koblingen «Blocked by» finnes ikke i GitHub.</text>
 <text x="14" y="1272" fill="#cf222e" font-size="11">⚠ solution-task-management#49 beskriver en avhengighet til solution-task-management#48 under Avhengigheter, men koblingen «Blocked by» finnes ikke i GitHub.</text>
 <text x="14" y="1288" fill="#cf222e" font-size="11">⚠ solution-task-management#56 beskriver en avhengighet til solution-task-management#13 under Avhengigheter, men koblingen «Blocked by» finnes ikke i GitHub.</text>

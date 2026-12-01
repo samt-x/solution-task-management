@@ -12,112 +12,113 @@
 <text x="362.0" y="20" fill="#24292f" font-weight="600">Oct 2026</text>
 <line class="tl-vy2" x1="360.0" y1="8" x2="360.0" y2="422" stroke="#d0d7de"/>
 <rect class="tl-vh" x="365.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="370.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="378.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
-<rect class="tl-vh" x="403.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="408.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="416.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
-<rect class="tl-vh" x="440.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="446.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="448.2" y="20" fill="#24292f" font-weight="600">Nov 2026</text>
-<line class="tl-vy2" x1="446.2" y1="8" x2="446.2" y2="422" stroke="#d0d7de"/>
-<text x="454.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">2</text>
-<rect class="tl-vh" x="478.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="484.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="492.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
-<rect class="tl-vh" x="516.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="521.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="529.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">16</text>
-<rect class="tl-vh" x="554.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="559.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="567.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
-<rect class="tl-vh" x="591.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="597.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="605.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
-<text x="609.9" y="20" fill="#24292f" font-weight="600">Dec 2026</text>
-<line class="tl-vy2" x1="607.9" y1="8" x2="607.9" y2="422" stroke="#d0d7de"/>
-<rect class="tl-vh" x="629.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="634.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="643.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
-<rect class="tl-vh" x="667.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="672.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="680.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">14</text>
-<rect class="tl-vh" x="705.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="710.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="718.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">21</text>
-<rect class="tl-vh" x="742.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="748.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="756.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">28</text>
-<text x="777.0" y="20" fill="#24292f" font-weight="600">Jan 2027</text>
-<line class="tl-vy2" x1="775.0" y1="8" x2="775.0" y2="422" stroke="#d0d7de"/>
-<rect class="tl-vh" x="780.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="785.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="793.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">4</text>
-<rect class="tl-vh" x="818.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="823.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="831.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">11</text>
-<rect class="tl-vh" x="855.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="861.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="869.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">18</text>
-<rect class="tl-vh" x="893.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="899.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="907.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">25</text>
-<rect class="tl-vh" x="931.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="936.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="944.1" y="20" fill="#24292f" font-weight="600">Feb 2027</text>
-<line class="tl-vy2" x1="942.1" y1="8" x2="942.1" y2="422" stroke="#d0d7de"/>
-<text x="944.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
-<rect class="tl-vh" x="969.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="974.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="982.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">8</text>
-<rect class="tl-vh" x="1006.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1012.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="1020.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">15</text>
-<rect class="tl-vh" x="1044.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1049.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="1058.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">22</text>
-<rect class="tl-vh" x="1082.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1087.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
-<text x="1095.0" y="20" fill="#24292f" font-weight="600">Mar 2027</text>
-<line class="tl-vy2" x1="1093.0" y1="8" x2="1093.0" y2="422" stroke="#d0d7de"/>
-<text x="1095.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
+<rect class="tl-vh" x="370.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="378.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
+<rect class="tl-vh" x="402.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="408.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="416.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
+<rect class="tl-vh" x="440.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="445.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="447.6" y="20" fill="#24292f" font-weight="600">Nov 2026</text>
+<line class="tl-vy2" x1="445.6" y1="8" x2="445.6" y2="422" stroke="#d0d7de"/>
+<text x="453.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">2</text>
+<rect class="tl-vh" x="477.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="483.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="491.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
+<rect class="tl-vh" x="515.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="520.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="528.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">16</text>
+<rect class="tl-vh" x="552.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="558.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="566.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
+<rect class="tl-vh" x="590.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="595.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="603.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
+<text x="608.2" y="20" fill="#24292f" font-weight="600">Dec 2026</text>
+<line class="tl-vy2" x1="606.2" y1="8" x2="606.2" y2="422" stroke="#d0d7de"/>
+<rect class="tl-vh" x="627.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="633.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="641.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
+<rect class="tl-vh" x="665.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="670.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="678.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">14</text>
+<rect class="tl-vh" x="702.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="707.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="715.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">21</text>
+<rect class="tl-vh" x="740.0" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="745.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="753.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">28</text>
+<text x="774.1" y="20" fill="#24292f" font-weight="600">Jan 2027</text>
+<line class="tl-vy2" x1="772.1" y1="8" x2="772.1" y2="422" stroke="#d0d7de"/>
+<rect class="tl-vh" x="777.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="782.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="790.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">4</text>
+<rect class="tl-vh" x="814.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="820.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="828.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">11</text>
+<rect class="tl-vh" x="852.4" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="857.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="865.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">18</text>
+<rect class="tl-vh" x="889.9" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="895.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="903.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">25</text>
+<rect class="tl-vh" x="927.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="932.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="940.0" y="20" fill="#24292f" font-weight="600">Feb 2027</text>
+<line class="tl-vy2" x1="938.0" y1="8" x2="938.0" y2="422" stroke="#d0d7de"/>
+<text x="940.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
+<rect class="tl-vh" x="964.8" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="970.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="978.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">8</text>
+<rect class="tl-vh" x="1002.3" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="1007.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="1015.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">15</text>
+<rect class="tl-vh" x="1039.7" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="1045.1" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="1053.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">22</text>
+<rect class="tl-vh" x="1077.2" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="1082.5" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
+<text x="1089.9" y="20" fill="#24292f" font-weight="600">Mar 2027</text>
+<line class="tl-vy2" x1="1087.9" y1="8" x2="1087.9" y2="422" stroke="#d0d7de"/>
+<text x="1090.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
+<rect class="tl-vh" x="1114.6" y="58" width="5.4" height="364" fill="#eaeef2" opacity="0.6"/>
 <line x1="0" y1="57.5" x2="1134" y2="57.5" stroke="#d0d7de"/>
 <line class="tl-vy2" x1="359.5" y1="0" x2="359.5" y2="422" stroke="#d0d7de"/>
 <g class="tl-row" data-key="samt-bu-pilot-6#1" data-parent="" data-y="58" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/1" target="_blank"><title>samt-bu-pilot-6#1 Bemanning og oppstart
 In progress
 Start: Oct 19 (started (In progress))
-End: Nov 30 (still in progress, extended to today)
+End: Dec 1 (still in progress, extended to today)
 Duration: not set, assumed 5 working days</title><text x="14" y="75.0"><tspan fill="#0969da">Bemanning og oppstart</tspan><tspan dx="5" fill="#57606a" font-size="11">#1</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/1" target="_blank"><title>samt-bu-pilot-6#1 Bemanning og oppstart
 In progress
 Start: Oct 19 (started (In progress))
-End: Nov 30 (still in progress, extended to today)
-Duration: not set, assumed 5 working days</title><rect x="376.2" y="64" width="231.8" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="376.2" y="64" width="231.8" height="14" rx="4" fill="#1f6feb"/></a>
+End: Dec 1 (still in progress, extended to today)
+Duration: not set, assumed 5 working days</title><rect x="376.1" y="64" width="235.5" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="376.1" y="64" width="235.5" height="14" rx="4" fill="#1f6feb"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#4" data-parent="" data-y="84" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/4" target="_blank"><title>samt-bu-pilot-6#4 Arkitekturmålbilde med regelbok og informasjonsmodeller
 In progress
 Start: Oct 19 (started (In progress))
-End: Nov 30 (still in progress, extended to today)
+End: Dec 1 (still in progress, extended to today)
 Duration: not set, assumed 5 working days</title><text x="14" y="101.0"><tspan fill="#0969da">Arkitekturmålbilde med regelbok og informasjons…</tspan><tspan dx="5" fill="#57606a" font-size="11">#4</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/4" target="_blank"><title>samt-bu-pilot-6#4 Arkitekturmålbilde med regelbok og informasjonsmodeller
 In progress
 Start: Oct 19 (started (In progress))
-End: Nov 30 (still in progress, extended to today)
-Duration: not set, assumed 5 working days</title><rect x="376.2" y="90" width="231.8" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="376.2" y="90" width="231.8" height="14" rx="4" fill="#1f6feb"/></a>
+End: Dec 1 (still in progress, extended to today)
+Duration: not set, assumed 5 working days</title><rect x="376.1" y="90" width="235.5" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="376.1" y="90" width="235.5" height="14" rx="4" fill="#1f6feb"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#9" data-parent="" data-y="110" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/9" target="_blank"><title>samt-bu-pilot-6#9 Løsningsarkitektur basert på data.altinn.no
 In progress
 Start: Oct 28 (started (In progress))
-End: Nov 30 (still in progress, extended to today)
+End: Dec 1 (still in progress, extended to today)
 Duration: not set, assumed 5 working days</title><text x="14" y="127.0"><tspan fill="#0969da">Løsningsarkitektur basert på data.altinn.no</tspan><tspan dx="5" fill="#57606a" font-size="11">#9</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/9" target="_blank"><title>samt-bu-pilot-6#9 Løsningsarkitektur basert på data.altinn.no
 In progress
 Start: Oct 28 (started (In progress))
-End: Nov 30 (still in progress, extended to today)
-Duration: not set, assumed 5 working days</title><rect x="424.7" y="116" width="183.3" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="424.7" y="116" width="183.3" height="14" rx="4" fill="#1f6feb"/></a>
+End: Dec 1 (still in progress, extended to today)
+Duration: not set, assumed 5 working days</title><rect x="424.2" y="116" width="187.3" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="424.2" y="116" width="187.3" height="14" rx="4" fill="#1f6feb"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#3" data-parent="" data-y="136" data-state="open" data-late="1" data-people="erikhag1git">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/3" target="_blank"><title>samt-bu-pilot-6#3 AS-IS-beskrivelse: aktører, systemlandskap og data
@@ -133,175 +134,175 @@ Start: Nov 2 (started (In progress))
 End: Nov 3 (calculated from start and duration)
 Duration: 2 working days
 Overdue: should have been finished Nov 3
-Blocking: samt-bu-pilot-6#12</title><rect x="451.6" y="142" width="10.8" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="451.6" y="142" width="10.8" height="14" rx="4" fill="#1f6feb"/><rect x="462.4" y="142" width="145.5" height="14" fill="#cf222e"/></a>
+Blocking: samt-bu-pilot-6#12</title><rect x="451.0" y="142" width="10.7" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="451.0" y="142" width="10.7" height="14" rx="4" fill="#1f6feb"/><rect x="461.7" y="142" width="149.9" height="14" fill="#cf222e"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#13" data-parent="" data-y="162" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/13" target="_blank"><title>samt-bu-pilot-6#13 Brukergrensesnitt Altinn Studio
 Proposed
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
 Duration: not set, assumed 5 working days</title><text x="14" y="179.0"><tspan fill="#0969da">Brukergrensesnitt Altinn Studio</tspan><tspan dx="5" fill="#57606a" font-size="11">#13</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/13" target="_blank"><title>samt-bu-pilot-6#13 Brukergrensesnitt Altinn Studio
 Proposed
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
-Duration: not set, assumed 5 working days</title><rect x="602.6" y="168" width="27.0" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
+Duration: not set, assumed 5 working days</title><rect x="606.2" y="168" width="37.5" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#14" data-parent="" data-y="188" data-state="open" data-people="hildestorvig">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/14" target="_blank"><title>samt-bu-pilot-6#14 Kontakte Foreldreutvalgenes organisasjon
 Proposed
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
 Duration: not set, assumed 5 working days</title><text x="14" y="205.0"><tspan fill="#0969da">Kontakte Foreldreutvalgenes organisasjon</tspan><tspan dx="5" fill="#57606a" font-size="11">#14</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/14" target="_blank"><title>samt-bu-pilot-6#14 Kontakte Foreldreutvalgenes organisasjon
 Proposed
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
-Duration: not set, assumed 5 working days</title><rect x="602.6" y="194" width="27.0" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
+Duration: not set, assumed 5 working days</title><rect x="606.2" y="194" width="37.5" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#2" data-parent="" data-y="214" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/2" target="_blank"><title>samt-bu-pilot-6#2 Drømmereise for foreldrenes tilgang til data
 To do
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
 Duration: not set, assumed 5 working days</title><text x="14" y="231.0"><tspan fill="#0969da">Drømmereise for foreldrenes tilgang til data</tspan><tspan dx="5" fill="#57606a" font-size="11">#2</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/2" target="_blank"><title>samt-bu-pilot-6#2 Drømmereise for foreldrenes tilgang til data
 To do
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
-Duration: not set, assumed 5 working days</title><rect x="602.6" y="220" width="27.0" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
+Duration: not set, assumed 5 working days</title><rect x="606.2" y="220" width="37.5" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#6" data-parent="" data-y="240" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/6" target="_blank"><title>samt-bu-pilot-6#6 Avklare juridiske knuter
 To do
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
 Duration: not set, assumed 5 working days</title><text x="14" y="257.0"><tspan fill="#0969da">Avklare juridiske knuter</tspan><tspan dx="5" fill="#57606a" font-size="11">#6</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/6" target="_blank"><title>samt-bu-pilot-6#6 Avklare juridiske knuter
 To do
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
-Duration: not set, assumed 5 working days</title><rect x="602.6" y="246" width="27.0" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
+Duration: not set, assumed 5 working days</title><rect x="606.2" y="246" width="37.5" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#7" data-parent="" data-y="266" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/7" target="_blank"><title>samt-bu-pilot-6#7 Vurdere frivilligheten og Idrettsforbundets dataplattform
 To do
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
 Duration: not set, assumed 5 working days</title><text x="14" y="283.0"><tspan fill="#0969da">Vurdere frivilligheten og Idrettsforbundets dat…</tspan><tspan dx="5" fill="#57606a" font-size="11">#7</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/7" target="_blank"><title>samt-bu-pilot-6#7 Vurdere frivilligheten og Idrettsforbundets dataplattform
 To do
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
-Duration: not set, assumed 5 working days</title><rect x="602.6" y="272" width="27.0" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
+Duration: not set, assumed 5 working days</title><rect x="606.2" y="272" width="37.5" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#8" data-parent="" data-y="292" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/8" target="_blank"><title>samt-bu-pilot-6#8 Vurdere leverandørmarkedet: hackaton eller anskaffelse
 Ready
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
 Duration: not set, assumed 5 working days</title><text x="14" y="309.0"><tspan fill="#0969da">Vurdere leverandørmarkedet: hackaton eller ansk…</tspan><tspan dx="5" fill="#57606a" font-size="11">#8</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/8" target="_blank"><title>samt-bu-pilot-6#8 Vurdere leverandørmarkedet: hackaton eller anskaffelse
 Ready
-Start: Nov 30 (not planned, from today)
-End: Dec 4 (calculated from start and duration)
-Duration: not set, assumed 5 working days</title><rect x="602.6" y="298" width="27.0" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: Dec 1 (not planned, from today)
+End: Dec 7 (calculated from start and duration)
+Duration: not set, assumed 5 working days</title><rect x="606.2" y="298" width="37.5" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#12" data-parent="" data-y="318" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/12" target="_blank"><title>samt-bu-pilot-6#12 Startoff-konkurranse for brukergresnsesnitt/app
 Proposed
-Start: Dec 1 (after the tasks it waits for)
-End: Dec 28 (calculated from start and duration)
+Start: Dec 2 (after the tasks it waits for)
+End: Dec 29 (calculated from start and duration)
 Duration: 20 working days
 Blocked by: samt-bu-pilot-6#3
 Blocking: samt-bu-pilot-6#10</title><text x="14" y="335.0"><tspan fill="#0969da">⛔ Startoff-konkurranse for brukergresnsesnitt/a…</tspan><tspan dx="5" fill="#57606a" font-size="11">#12</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/12" target="_blank"><title>samt-bu-pilot-6#12 Startoff-konkurranse for brukergresnsesnitt/app
 Proposed
-Start: Dec 1 (after the tasks it waits for)
-End: Dec 28 (calculated from start and duration)
+Start: Dec 2 (after the tasks it waits for)
+End: Dec 29 (calculated from start and duration)
 Duration: 20 working days
 Blocked by: samt-bu-pilot-6#3
-Blocking: samt-bu-pilot-6#10</title><rect x="607.9" y="324" width="150.9" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Blocking: samt-bu-pilot-6#10</title><rect x="611.5" y="324" width="149.9" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#10" data-parent="" data-y="344" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/10" target="_blank"><title>samt-bu-pilot-6#10 Utprøving i Digdir-lab
 Proposed
-Start: Dec 29 (after the tasks it waits for)
-End: Jan 25 (calculated from start and duration)
+Start: Dec 30 (after the tasks it waits for)
+End: Jan 26 (calculated from start and duration)
 Duration: 20 working days
 Blocked by: samt-bu-pilot-6#12
 Blocking: samt-bu-pilot-6#11</title><text x="14" y="361.0"><tspan fill="#0969da">⛔ Utprøving i Digdir-lab</tspan><tspan dx="5" fill="#57606a" font-size="11">#10</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/10" target="_blank"><title>samt-bu-pilot-6#10 Utprøving i Digdir-lab
 Proposed
-Start: Dec 29 (after the tasks it waits for)
-End: Jan 25 (calculated from start and duration)
+Start: Dec 30 (after the tasks it waits for)
+End: Jan 26 (calculated from start and duration)
 Duration: 20 working days
 Blocked by: samt-bu-pilot-6#12
-Blocking: samt-bu-pilot-6#11</title><rect x="758.9" y="350" width="150.9" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Blocking: samt-bu-pilot-6#11</title><rect x="761.4" y="350" width="149.9" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#11" data-parent="" data-y="370" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/11" target="_blank"><title>samt-bu-pilot-6#11 Pilotering i reelt case
 Proposed
-Start: Jan 26 (after the tasks it waits for)
-End: Feb 22 (calculated from start and duration)
+Start: Jan 27 (after the tasks it waits for)
+End: Feb 23 (calculated from start and duration)
 Duration: 20 working days
 Blocked by: samt-bu-pilot-6#10
 Blocking: samt-bu-pilot-6#5</title><text x="14" y="387.0"><tspan fill="#0969da">⛔ Pilotering i reelt case</tspan><tspan dx="5" fill="#57606a" font-size="11">#11</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/11" target="_blank"><title>samt-bu-pilot-6#11 Pilotering i reelt case
 Proposed
-Start: Jan 26 (after the tasks it waits for)
-End: Feb 22 (calculated from start and duration)
+Start: Jan 27 (after the tasks it waits for)
+End: Feb 23 (calculated from start and duration)
 Duration: 20 working days
 Blocked by: samt-bu-pilot-6#10
-Blocking: samt-bu-pilot-6#5</title><rect x="909.8" y="376" width="150.9" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
+Blocking: samt-bu-pilot-6#5</title><rect x="911.3" y="376" width="149.9" height="14" rx="4" fill="#afb8c1" fill-opacity="0.12" stroke="#afb8c1" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-6#5" data-parent="" data-y="396" data-state="open" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/5" target="_blank"><title>samt-bu-pilot-6#5 Forslag til neste fase
 To do
-Start: Feb 23 (after the tasks it waits for)
-End: Mar 1 (calculated from start and duration)
+Start: Feb 24 (after the tasks it waits for)
+End: Mar 2 (calculated from start and duration)
 Duration: not set, assumed 5 working days
 Blocked by: samt-bu-pilot-6#11</title><text x="14" y="413.0"><tspan fill="#0969da">⛔ Forslag til neste fase</tspan><tspan dx="5" fill="#57606a" font-size="11">#5</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-6/issues/5" target="_blank"><title>samt-bu-pilot-6#5 Forslag til neste fase
 To do
-Start: Feb 23 (after the tasks it waits for)
-End: Mar 1 (calculated from start and duration)
+Start: Feb 24 (after the tasks it waits for)
+End: Mar 2 (calculated from start and duration)
 Duration: not set, assumed 5 working days
-Blocked by: samt-bu-pilot-6#11</title><rect x="1060.7" y="402" width="37.7" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Blocked by: samt-bu-pilot-6#11</title><rect x="1061.1" y="402" width="37.5" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
-<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/12" target="_blank" data-from="samt-bu-pilot-6#3" data-to="samt-bu-pilot-6#12" data-x1="607.9" data-x2="607.9"><title>samt-bu-pilot-6#12 Startoff-konkurranse for brukergresnsesnitt/app
+<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/12" target="_blank" data-from="samt-bu-pilot-6#3" data-to="samt-bu-pilot-6#12" data-x1="611.5" data-x2="611.5"><title>samt-bu-pilot-6#12 Startoff-konkurranse for brukergresnsesnitt/app
 waits for samt-bu-pilot-6#3 AS-IS-beskrivelse: aktører, systemlandskap og data
 Not described. Write a line under the heading Avhengigheter (Dependencies) in #12.
-No slack (#3 ends Nov 30, #12 starts Dec 1)
+No slack (#3 ends Dec 1, #12 starts Dec 2)
 Linked Nov 2 by erikhag1git
-Click to open #12</title><path d="M607.9,149.0H615.9V318.0H597.9V331.0H606.9" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M607.9,149.0H615.9V318.0H597.9V331.0H606.9" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
-<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/10" target="_blank" data-from="samt-bu-pilot-6#12" data-to="samt-bu-pilot-6#10" data-x1="758.9" data-x2="758.9"><title>samt-bu-pilot-6#10 Utprøving i Digdir-lab
+Click to open #12</title><path d="M611.5,149.0H619.5V318.0H601.5V331.0H610.5" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M611.5,149.0H619.5V318.0H601.5V331.0H610.5" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
+<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/10" target="_blank" data-from="samt-bu-pilot-6#12" data-to="samt-bu-pilot-6#10" data-x1="761.4" data-x2="761.4"><title>samt-bu-pilot-6#10 Utprøving i Digdir-lab
 waits for samt-bu-pilot-6#12 Startoff-konkurranse for brukergresnsesnitt/app
 Not described. Write a line under the heading Avhengigheter (Dependencies) in #10.
-No slack (#12 ends Dec 28, #10 starts Dec 29)
+No slack (#12 ends Dec 29, #10 starts Dec 30)
 Linked Nov 2 by erikhag1git
-Click to open #10</title><path d="M758.9,331.0H766.9V344.0H748.9V357.0H757.9" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M758.9,331.0H766.9V344.0H748.9V357.0H757.9" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
-<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/11" target="_blank" data-from="samt-bu-pilot-6#10" data-to="samt-bu-pilot-6#11" data-x1="909.8" data-x2="909.8"><title>samt-bu-pilot-6#11 Pilotering i reelt case
+Click to open #10</title><path d="M761.4,331.0H769.4V344.0H751.4V357.0H760.4" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M761.4,331.0H769.4V344.0H751.4V357.0H760.4" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
+<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/11" target="_blank" data-from="samt-bu-pilot-6#10" data-to="samt-bu-pilot-6#11" data-x1="911.3" data-x2="911.3"><title>samt-bu-pilot-6#11 Pilotering i reelt case
 waits for samt-bu-pilot-6#10 Utprøving i Digdir-lab
 Not described. Write a line under the heading Avhengigheter (Dependencies) in #11.
-No slack (#10 ends Jan 25, #11 starts Jan 26)
+No slack (#10 ends Jan 26, #11 starts Jan 27)
 Linked Nov 2 by erikhag1git
-Click to open #11</title><path d="M909.8,357.0H917.8V370.0H899.8V383.0H908.8" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M909.8,357.0H917.8V370.0H899.8V383.0H908.8" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
-<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/5" target="_blank" data-from="samt-bu-pilot-6#11" data-to="samt-bu-pilot-6#5" data-x1="1060.7" data-x2="1060.7"><title>samt-bu-pilot-6#5 Forslag til neste fase
+Click to open #11</title><path d="M911.3,357.0H919.3V370.0H901.3V383.0H910.3" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M911.3,357.0H919.3V370.0H901.3V383.0H910.3" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
+<a class="tl-dep" href="https://github.com/samt-x/samt-bu-pilot-6/issues/5" target="_blank" data-from="samt-bu-pilot-6#11" data-to="samt-bu-pilot-6#5" data-x1="1061.1" data-x2="1061.1"><title>samt-bu-pilot-6#5 Forslag til neste fase
 waits for samt-bu-pilot-6#11 Pilotering i reelt case
 Not described. Write a line under the heading Avhengigheter (Dependencies) in #5.
-No slack (#11 ends Feb 22, #5 starts Feb 23)
+No slack (#11 ends Feb 23, #5 starts Feb 24)
 Linked Nov 2 by erikhag1git
-Click to open #5</title><path d="M1060.7,383.0H1068.7V396.0H1050.7V409.0H1059.7" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M1060.7,383.0H1068.7V396.0H1050.7V409.0H1059.7" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
-<line class="tl-vy2" data-dy="4" x1="605.2" y1="58" x2="605.2" y2="426" stroke="#cf222e" stroke-width="1.5"/>
+Click to open #5</title><path d="M1061.1,383.0H1069.1V396.0H1051.1V409.0H1060.1" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><path d="M1061.1,383.0H1069.1V396.0H1051.1V409.0H1060.1" fill="none" stroke="#000000" stroke-opacity="0" stroke-width="10" pointer-events="stroke"/></a>
+<line class="tl-vy2" data-dy="4" x1="608.9" y1="58" x2="608.9" y2="426" stroke="#cf222e" stroke-width="1.5"/>
 <g class="tl-foot">
-<text x="605.2" y="437" fill="#cf222e" font-size="10" text-anchor="middle">Today</text>
+<text x="608.9" y="437" fill="#cf222e" font-size="10" text-anchor="middle">Today</text>
 <path d="M14,458H42" stroke="#57606a" stroke-width="1.5" marker-end="url(#tl10a)"/><text x="48" y="462" fill="#24292f">Arrow: waits for</text>
 <text x="180" y="462">⛔</text><text x="208" y="462" fill="#24292f">Waits for an open task</text>
 <rect x="373" y="452" width="28" height="12" rx="3" fill="#8c959f"/><text x="407" y="462" fill="#24292f">Dark: has happened</text>
 <rect x="546" y="452" width="28" height="12" rx="3" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/><text x="580" y="462" fill="#24292f">Dashed: calculated or assumed</text>
 <rect x="790" y="452" width="14" height="12" fill="#cf222e"/><rect x="804" y="452" width="14" height="12" fill="#cf222e" fill-opacity="0.25" stroke="#cf222e" stroke-dasharray="4 3"/><text x="824" y="462" fill="#24292f">Red: after the due date (light: forecast)</text>
 <rect x="14" y="473" width="28" height="14" fill="#fff8c5" stroke="#d4a72c"/><text x="48" y="484" fill="#24292f">Yellow: My tasks (signed in)</text>
-<text x="14" y="510" fill="#57606a" font-size="11">Generated 2026-11-30 from<a href="https://github.com/orgs/samt-x/projects/10" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Pilot 6 – Foreldres tilgang til data</tspan></a>. 10 tasks have no Duration and are assumed to take one week.</text>
+<text x="14" y="510" fill="#57606a" font-size="11">Generated 2026-12-01 from<a href="https://github.com/orgs/samt-x/projects/10" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Pilot 6 – Foreldres tilgang til data</tspan></a>. 10 tasks have no Duration and are assumed to take one week.</text>
 </g>
 </svg>
