@@ -129,6 +129,8 @@ The repository starts with the front page, About pilot N and [Tasks and progress
 5. Registered in samt-bu-docs (hugo.toml, hugo.yml, translations.yml), in the timeline (PROJECTS in timeline.py, see [Technical documentation](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/teknisk-dokumentasjon/#timeline-with-dependencies)) and in the table [Who handles pull requests](/en/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/konvensjoner/#who-handles-pull-requests).
 6. A new row in the table One repository per board at the top of this page.
 
+An ordinary member of the organisation can do most of this. Creating teams, inviting new people and giving the repository access to the organisation secret require an owner. The programs then create a request to an owner in samt-bu-intern-admin (see [the programs](../teknisk-dokumentasjon/#new-sub-project-the-programs)).
+
 ## Page comments
 
 Comments given on pages on docs.samt-bu.no become issues in the repository the page lives in, because the comment panel only finds them there. They therefore do not appear on a sub-project's board by themselves. The two comments on case 24, which used to be in samt-bu-docs and appeared on the board for Pilot 4, were moved to samt-bu-needs on 15.11.2026 and are closed.

@@ -122,25 +122,27 @@ To programmer i .github/scripts/delprosjekt/ setter opp et nytt delprosjekt ette
 | rettigheter.py | Team, medlemmer og tilganger |
 | delprosjekter/pilot-N.toml | Spesifikasjonen for ett delprosjekt: nummer, type, kortnavn, titler og ingress på norsk og engelsk, fase, eier og medlemmer med rolle. Bare GitHub-brukernavn, ingen e-post |
 
-**Kjøring.** Fra workspace-roten: `py -I solution-task-management/.github/scripts/delprosjekt/opprett.py pilot-10`. Uten --apply vises bare hva som ville blitt gjort. Hvert steg sjekker først hva som finnes, og hopper over det. Programmene kan derfor kjøres på nytt etter en feil, og en ny tørrkjøring etter --apply skal vise bare FINNES. Rapporten bruker FINNES, LAGES (tørrkjøring), LAGET, FEIL, GUI (gjøres i nettleseren), OBS og AVVIK (mer tilgang enn profilen).
+**Kjøring.** Fra workspace-roten: `py -I solution-task-management/.github/scripts/delprosjekt/opprett.py pilot-10`. Uten --apply vises bare hva som ville blitt gjort. Hvert steg sjekker først hva som finnes, og hopper over det. Programmene kan derfor kjøres på nytt etter en feil, og en ny tørrkjøring etter --apply skal vise bare FINNES. Rapporten bruker FINNES, LAGES (tørrkjøring), LAGET, FEIL, GUI (gjøres i nettleseren), OBS, AVVIK (mer tilgang enn profilen) og EIER (krever eier av orgen, se under).
 
-**opprett.py** har stegene repo, brett, kort, innhold, registrering og gui. --bare repo,brett velger steg.
+**opprett.py** har stegene repo, secret, brett, kort, innhold, registrering og gui. --bare repo,brett velger steg.
 
 - **repo:** offentlig repo med README og topics.
+- **secret:** gir repoet tilgang til org-secreten DOCS_REBUILD_TOKEN, som får samt-bu-docs til å bygge på nytt når repoet endres. Med en vanlig token kan ikke tilgangen leses, så programmet ser i stedet om workflowen trigger-docs-rebuild har gått grønt.
 - **brett:** kopi av malen (Project 7), koblet til repoet, offentlig og med beskrivelse.
 - **kort:** porteføljekort i samt-bu-portfolio på Project 13, med Category, Status og Owner.
-- **innhold:** kloner repoet, skriver go.mod, README og startsidene (forside, Om pilot N, Oppgaver og framdrift), kopierer .github fra forbildet (samt-bu-pilot-7) med reponavnet byttet, og pusher.
+- **innhold:** kloner repoet, skriver go.mod, README og startsidene (forside, Om pilot N, Oppgaver og framdrift), kopierer .github fra forbildet (samt-bu-pilot-7) med reponavnet byttet, og committer. Det pushes først når secret-steget er gjort, ellers feiler første bygg av docs. Kjør da `--bare innhold` på nytt etterpå.
 - **registrering:** skriver i de lokale klonene av samt-bu-docs (hugo.toml, hugo.yml, translations.yml), timeline.py (PROJECTS), Konvensjoner (CODEOWNERS-raden) og Oppsett (tabellen øverst). Endringene committes for hånd etter git diff. Den engelske Konvensjoner-sida har ikke én rad per pilot, og meldes som OBS.
 - **gui:** sjekkliste for det som ikke kan gjøres med skript.
 
 **rettigheter.py** lager pilotteamet under samt-bu-alle (lukket), legger inn medlemmene med rolle, gir teamene tilgang til repoet etter profilen og gir pilotteamet Write på brettet. Kontoer utenfor orgen inviteres gjennom teamet. Det sjekker også at medlemmene står i medlemslista i samt-bu-intern-admin. --sjekk REPO kontrollerer bare tilgangen til et eksisterende repo mot profilen. --fjern tar bort medlemmer og tilganger som ikke står i spesifikasjonen. Uten --fjern meldes de bare som AVVIK. Alle team på et repo kan bare listes med admin, så med en vanlig token sjekkes bare teamene i profilen.
 
-**Hvem kan kjøre hva.** Orgen er på gratisplanen, så det finnes ingen roller mellom medlem og eier. Et medlem kan opprette repo og blir admin på det, og kan da sette topics og gi team tilgang. Brett, porteføljekort, innhold og registreringer krever Write i de berørte repoene. Å opprette team, invitere nye personer og huke av i org-secreten krever eier. Derfor ble repo-steget og rettigheter.py for Pilot 10 kjørt av en eier, i et eget vindu med eierens token. Hvordan dette skal fordeles framover, vurderes i [solution-task-management#57](https://github.com/samt-x/solution-task-management/issues/57).
+**Hvem kan kjøre hva.** Orgen er på gratisplanen, så det finnes ingen roller mellom medlem og eier. Et medlem kan opprette repo og blir admin på det, og kan da sette topics og gi team tilgang. Brett, porteføljekort, innhold og registreringer krever Write i de berørte repoene. Å opprette team, invitere nye personer og gi repoet tilgang til org-secreten krever eier.
+
+**Gjør det du kan, be om resten** (fra desember 2026, [solution-task-management#57](https://github.com/samt-x/solution-task-management/issues/57)). Alle kan kjøre programmene med sin egen innlogging. Ingen trenger en annens token. Stegene som kan kreve eier (secret, team, medlemmer og invitasjoner), prøves. Lykkes de, er de gjort. Mangler rettigheten, blir de EIER i rapporten og samles i én forespørsel: et issue «Eier-steg for samt-bu-pilot-N (nytt delprosjekt)» i det private repoet samt-bu-intern-admin, med type Task og tildelt eieren som står i felles.py (EIER_MOTTAKERE). Issuet har en avkrysningsliste og kommandoene en eier kjører i et admin-vindu. Kjøres programmene på nytt, oppdateres det samme issuet, og steg som er krysset av, regnes som gjort. Har den som kjører ikke tilgang til samt-bu-intern-admin, skrives forespørselen ut, og må sendes til en eier på annen måte. Tørrkjøringen viser om den som kjører er eier, og --som-medlem viser hvordan det blir for et vanlig medlem.
 
 **Gjøres i nettleseren:**
 
 - Auto-add på brettet. Det finnes ikke noe API for automatiske regler, og malen har feil repo og et ugyldig filter i regelen, så begge må settes.
-- Avhuking av repoet i org-secreten DOCS_REBUILD_TOKEN. Bør gjøres før innholdssteget, ellers feiler første push til repoet.
 - Nye valg i Owner på Project 13, når eieren ikke er et valg fra før.
 
 Valgene i Responsible på brettet kan settes med API så lenge brettet er tomt (updateProjectV2Field gir nye id-er til alle valgene).

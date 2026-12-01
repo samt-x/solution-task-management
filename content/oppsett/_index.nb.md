@@ -129,6 +129,8 @@ Repoet starter med forsiden, Om pilot N og [Oppgaver og framdrift](../konvensjon
 5. Registrert i samt-bu-docs (hugo.toml, hugo.yml, translations.yml), i tidslinjen (PROJECTS i timeline.py, se [Teknisk dokumentasjon](../teknisk-dokumentasjon/#tidslinje-med-avhengigheter)) og i tabellen [Hvem behandler pull requests](../konvensjoner/#hvem-behandler-pull-requests).
 6. Ny rad i tabellen Ett repo til ett brett øverst på denne siden.
 
+Et vanlig medlem av orgen kan gjøre det meste av dette. Å opprette team, invitere nye personer og gi repoet tilgang til org-secreten krever eier. Programmene lager da en forespørsel til eier i samt-bu-intern-admin (se [programmene](../teknisk-dokumentasjon/#nytt-delprosjekt-programmene)).
+
 ## Sidekommentarer
 
 Kommentarer som gis på sider på docs.samt-bu.no, blir issues i repoet som sida ligger i, fordi kommentarpanelet bare finner dem der. De kommer derfor ikke på brettet til et delprosjekt av seg selv. De to kommentarene på case 24, som tidligere lå i samt-bu-docs og sto på brettet for Pilot 4, ble flyttet til samt-bu-needs 15.11.2026 og er lukket.

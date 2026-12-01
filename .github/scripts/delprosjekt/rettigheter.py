@@ -7,8 +7,9 @@
   py -I rettigheter.py --sjekk samt-bu-pilot-3    # bare kontroll av repotilgangen mot pilotprofilen, uten spesifikasjon
 
 Kan kjøres på nytt når som helst, også senere når noen kommer til eller går ut (endre spesifikasjonen først).
-Endringer krever admin-tokenen (admin-sesjon med GH_TOKEN). Hverdagstokenen kan lese det meste, men ikke alle
-team på et repo. Regler: Oppsett → Nytt delprosjekt. Laget 2026-11-29 (s132, solution-task-management#56).
+Team og invitasjoner krever eier. Det som ikke lykkes, blir en forespørsel i samt-bu-intern-admin (#57), og en
+eier kjører programmet i et admin-vindu. Hverdagstokenen kan lese det meste, men ikke alle team på et repo.
+--som-medlem: test som vanlig medlem. Regler: Oppsett → Nytt delprosjekt. Laget 2026-11-29 (s132, #56).
 """
 import argparse
 import os
@@ -16,7 +17,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # py -I tar ikke med skriptmappa selv
-from felles import ORG, PROFILER, ROLLE_NAVN, WORKSPACE, Rapport, api, graphql, les_spek, repo_tilgang
+from felles import ORG, PROFILER, ROLLE_NAVN, WORKSPACE, Rapport, api, er_eier, graphql, les_spek, repo_tilgang
 
 MEDLEMSLISTE = os.path.join(WORKSPACE, "samt-bu-intern-admin", "medlemmer.md")
 
@@ -69,9 +70,8 @@ def sjekk_team(rap, s):
     args = ["-X", "POST", "-f", f"name={team}", "-f", "privacy=closed", "-f", f"description={beskrivelse}"]
     if forelder_id:
         args += ["-F", f"parent_team_id={forelder_id}"]
-    rap.utfor(f"opprett team {team} under {forelder} (lukket); den som kjører blir maintainer",
-              lambda: api(f"orgs/{ORG}/teams", *args))
-    return rap.apply
+    return rap.eier(f"opprett team {team} under {forelder} (lukket)", lambda: api(f"orgs/{ORG}/teams", *args),
+                    "den som oppretter, blir maintainer; rettigheter.py legger inn medlemmene etterpå")
 
 
 def i_orgen(login):
@@ -93,10 +93,16 @@ def sjekk_medlemmer(rap, s, team_finnes, fjern):
         if har == rolle or (har and har.startswith(rolle) and "pending" in har):
             rap.linje("FINNES", f"{login}: {har}")
             continue
-        merk = "" if i_orgen(login) else " – ikke i orgen, blir invitert"
-        rap.utfor(f"{login}: {har or 'ikke med'} → {rolle}{merk}",
-                  lambda l=login, r=rolle: api(f"orgs/{ORG}/teams/{team}/memberships/{l}", "-X", "PUT",
-                                               "-f", f"role={r}"))
+        legg_til = (lambda l=login, r=rolle: api(f"orgs/{ORG}/teams/{team}/memberships/{l}", "-X", "PUT",
+                                                 "-f", f"role={r}"))
+        if not team_finnes and rap.apply:
+            rap.eier(f"{login} inn i teamet {team} som {rolle}", None, "når teamet finnes: rettigheter.py --apply")
+        elif i_orgen(login):
+            # Maintainer i teamet eller eier kan; ellers går det til eier.
+            rap.eier(f"{login} inn i teamet {team} som {rolle}", legg_til)
+        else:
+            rap.eier(f"inviter {login} til orgen (via teamet {team}, som {rolle})", legg_til,
+                     "invitasjoner krever eier")
     if team_finnes:
         ok, alle = api(f"orgs/{ORG}/teams/{team}/members", "--paginate", check=False)
         for u in (alle if ok else []):
@@ -155,8 +161,9 @@ def main():
     a.add_argument("--apply", action="store_true", help="utfør endringene")
     a.add_argument("--fjern", action="store_true", help="fjern også det som ikke står i spesifikasjonen")
     a.add_argument("--sjekk", metavar="REPO", help="bare kontroll av repotilgangen mot pilotprofilen")
+    a.add_argument("--som-medlem", action="store_true", help="oppfør deg som om den som kjører ikke er eier (test)")
     arg = a.parse_args()
-    rap = Rapport(arg.apply)
+    rap = Rapport(arg.apply, er_eier(arg.som_medlem))
 
     if arg.sjekk:
         p = PROFILER["pilot"]
@@ -167,7 +174,9 @@ def main():
     if not arg.spek:
         a.error("oppgi spesifikasjonen, eller --sjekk REPO")
     s = les_spek(arg.spek)
-    print(f"{s['repo']}: {s['brett_tittel']}  ({'UTFØRER' if arg.apply else 'tørrkjøring'})")
+    rap.les_foresporsel(s["repo"])
+    print(f"{s['repo']}: {s['brett_tittel']}  ({'UTFØRER' if arg.apply else 'tørrkjøring'}"
+          f"{', som eier' if rap.eier_rolle else ', som medlem'})")
 
     ok, _ = api(f"repos/{ORG}/{s['repo']}", check=False)
     team_finnes = sjekk_team(rap, s)
@@ -179,6 +188,7 @@ def main():
         rap.linje("OBS", "repoet finnes ikke ennå – kjør opprett.py først")
     sjekk_brett(rap, s)
     sjekk_medlemsliste(rap, s)
+    rap.send_foresporsel(s, "rettigheter.py")
     return rap.slutt()
 
 

@@ -5,11 +5,12 @@
   py -I opprett.py pilot-10 --apply     # utfør
   py -I opprett.py pilot-10 --apply --bare repo,brett   # bare noen av stegene
 
-Steg: repo, brett, kort, innhold, registrering, gui. Hvert steg sjekker først og hopper over det som finnes,
+Steg: repo, secret, brett, kort, innhold, registrering, gui. Hvert steg sjekker først og hopper over det som finnes,
 så programmet kan kjøres på nytt etter en feil. Team og rettigheter: rettigheter.py.
 Registreringene i andre repoer skrives til de lokale klonene, men committes ikke: se over med git diff, og følg
-utskriften. Repo og topics krever admin-tokenen. Regler: Oppsett → Nytt delprosjekt.
-Laget 2026-11-29 (s132, solution-task-management#56).
+utskriften. Et medlem kan kjøre alt; secret-steget krever eier og blir ellers en forespørsel i samt-bu-intern-admin.
+Innholdet pushes først når secreten er på plass. --som-medlem: test som vanlig medlem. Regler: Oppsett → Nytt delprosjekt.
+Laget 2026-11-29 (s132, solution-task-management#56), eier-forespørsel 2026-12-02 (#57).
 """
 import argparse
 import os
@@ -18,11 +19,12 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # py -I tar ikke med skriptmappa selv
-from felles import ORG, WORKSPACE, Rapport, api, gh, graphql, les_spek
+from felles import ORG, WORKSPACE, Rapport, api, er_eier, gh, graphql, les_spek
 
-STEG = ["repo", "brett", "kort", "innhold", "registrering", "gui"]
+STEG = ["repo", "secret", "brett", "kort", "innhold", "registrering", "gui"]
 PORTEFOLJE_REPO = "samt-bu-portfolio"
 PORTEFOLJE_BRETT = 13
+SECRET = "DOCS_REBUILD_TOKEN"   # org-secret: modulrepoet ber samt-bu-docs bygge på nytt etter push
 
 
 # ---------------------------------------------------------------- 1 repo og topics
@@ -34,7 +36,7 @@ def steg_repo(rap, s):
         rap.linje("FINNES", f"repoet ({r['visibility']})")
     else:
         beskr = f"Pilot {s['nr']} i SAMT-BU – {s['tittel_nb']}"
-        rap.utfor("opprett offentlig repo med README (krever admin-tokenen)",
+        rap.utfor("opprett offentlig repo med README (medlemmer kan; den som oppretter, blir admin på repoet)",
                   lambda: api(f"orgs/{ORG}/repos", "-X", "POST", "-f", f"name={s['repo']}",
                               "-f", "visibility=public", "-f", f"description={beskr}", "-F", "auto_init=true"))
     onsket = s["profil"]["topics"]
@@ -46,6 +48,36 @@ def steg_repo(rap, s):
     else:
         args = ["-X", "PUT"] + [a for x in sorted(set(har) | set(onsket)) for a in ("-f", f"names[]={x}")]
         rap.utfor("topics " + ", ".join(mangler or onsket), lambda: api(f"repos/{ORG}/{s['repo']}/topics", *args))
+
+
+# ---------------------------------------------------------------- 1b org-secreten (krever eier)
+
+def steg_secret(rap, s):
+    """Repoet må ha tilgang til org-secreten før første push, ellers feiler trigger-docs-rebuild (erfaring fra Pilot 10).
+    Returnerer True når tilgangen er bekreftet."""
+    repo = s["repo"]
+    rap.steg(f"Org-secreten {SECRET} (docs bygges på nytt når repoet endres)")
+    ok, r = api(f"repos/{ORG}/{repo}/actions/organization-secrets", check=False)
+    if ok and isinstance(r, dict):
+        if SECRET in {x["name"] for x in r.get("secrets", [])}:
+            rap.linje("FINNES", f"{repo} har tilgang")
+            return True
+    else:
+        # Hverdagstokenen kan ikke lese secretene. Har workflowen gått grønt, er tilgangen der.
+        ok2, runs = api(f"repos/{ORG}/{repo}/actions/workflows/trigger-docs-rebuild.yml/runs?per_page=1", check=False)
+        siste = (runs.get("workflow_runs") or [None])[0] if ok2 and isinstance(runs, dict) else None
+        if siste and siste.get("conclusion") == "success":
+            rap.linje("FINNES", f"{repo} har tilgang (siste trigger-docs-rebuild gikk grønt)")
+            return True
+
+    def gi():
+        ok, rr = api(f"repos/{ORG}/{repo}", check=False)
+        if not ok:
+            raise RuntimeError("repoet finnes ikke ennå")
+        api(f"orgs/{ORG}/actions/secrets/{SECRET}/repositories/{rr['id']}", "-X", "PUT")
+    return rap.eier(f"gi {repo} tilgang til org-secreten {SECRET}", gi,
+                    f"https://github.com/organizations/{ORG}/settings/secrets/actions/{SECRET} → Repository access → "
+                    f"huk av {repo}. Så kan innholdet pushes: opprett.py --apply --bare innhold")
 
 
 # ---------------------------------------------------------------- 2 brett
@@ -225,7 +257,7 @@ def git(klone, *args):
     return r.stdout
 
 
-def steg_innhold(rap, s, brett_nr):
+def steg_innhold(rap, s, brett_nr, secret_ok):
     klone = os.path.join(WORKSPACE, s["repo"])
     rap.steg(f"Repoinnhold i {klone}")
     if not brett_nr:
@@ -260,8 +292,23 @@ def steg_innhold(rap, s, brett_nr):
             git(klone, "add", "--", *nye)
             git(klone, "commit", "-q", "-m", f"Pilot {s['nr']}: startsider, Hugo-modul og workflow (opprett.py)\n\n"
                 "Oppsett → Nytt delprosjekt, solution-task-management#56.")
-            git(klone, "push", "-q")
-        rap.utfor(f"commit og push {len(nye)} filer", commit)
+        rap.utfor(f"commit {len(nye)} filer", commit)
+    elif nye:
+        rap.linje("LAGES", f"commit {len(nye)} filer")
+    # Push først når repoet har tilgang til secreten, ellers feiler første bygg av docs.
+    if not os.path.isdir(os.path.join(klone, ".git")):
+        return
+    r = subprocess.run(["git", "-C", klone, "rev-list", "--count", "@{u}..HEAD"], capture_output=True, text=True)
+    foran = int(r.stdout.strip() or 0) if r.returncode == 0 else 0
+    if not rap.apply:
+        foran += 1 if nye else 0
+    if not foran:
+        return
+    if secret_ok:
+        rap.utfor(f"push {foran} commit(er)", lambda: git(klone, "push", "-q"))
+    else:
+        rap.linje("OBS", f"{foran} commit(er) pushes ikke før {s['repo']} har tilgang til {SECRET} "
+                         "(se steget over). Kjør så: opprett.py --apply --bare innhold")
 
 
 # ---------------------------------------------------------------- 5 registreringer i andre repoer
@@ -373,8 +420,6 @@ def steg_gui(rap, s, brett_nr):
     rap.linje("GUI", f"Auto-add på brettet: https://github.com/orgs/{ORG}/projects/{P}/workflows → Auto-add to project → "
                      f"repo {s['repo']}, filter is:issue,pr is:open → On")
     rap.linje("GUI", f"Sjekk at «Item added to project» setter Proposed (følger med kopien): samme side")
-    rap.linje("GUI", f"Org-secreten DOCS_REBUILD_TOKEN → Repository access → huk av {s['repo']}: "
-                     f"https://github.com/organizations/{ORG}/settings/secrets/actions")
     rap.linje("GUI", f"Sjekk visningsnumrene på brettet (1 Board … 5 Timeline), som lenkene på Oppgaver og framdrift bruker")
     rap.linje("GUI", f"Tidslinje-siden: legg Pilot {s['nr']} inn i lista «Hvor figuren brukes» (nb og en)")
 
@@ -384,26 +429,31 @@ def main():
     a.add_argument("spek", help="spesifikasjonen, f.eks. pilot-10 (fra delprosjekter/)")
     a.add_argument("--apply", action="store_true", help="utfør")
     a.add_argument("--bare", help=f"kommaliste med steg ({','.join(STEG)})")
+    a.add_argument("--som-medlem", action="store_true", help="oppfør deg som om den som kjører ikke er eier (test)")
     arg = a.parse_args()
     valgt = arg.bare.split(",") if arg.bare else STEG
     ukjent = [x for x in valgt if x not in STEG]
     if ukjent:
         a.error(f"ukjente steg: {', '.join(ukjent)}")
     s = les_spek(arg.spek)
-    rap = Rapport(arg.apply)
-    print(f"{s['repo']}: {s['brett_tittel']}  ({'UTFØRER' if arg.apply else 'tørrkjøring'})")
+    rap = Rapport(arg.apply, er_eier(arg.som_medlem))
+    rap.les_foresporsel(s["repo"])
+    print(f"{s['repo']}: {s['brett_tittel']}  ({'UTFØRER' if arg.apply else 'tørrkjøring'}"
+          f"{', som eier' if rap.eier_rolle else ', som medlem'})")
 
     if "repo" in valgt:
         steg_repo(rap, s)
+    secret_ok = steg_secret(rap, s) if ("secret" in valgt or "innhold" in valgt) else None
     brett_nr = steg_brett(rap, s) if "brett" in valgt else (finn_brett(s["brett_tittel"])[1] or {}).get("number")
     if "kort" in valgt:
         steg_kort(rap, s, brett_nr)
     if "innhold" in valgt:
-        steg_innhold(rap, s, brett_nr)
+        steg_innhold(rap, s, brett_nr, secret_ok)
     if "registrering" in valgt:
         steg_registrering(rap, s, brett_nr)
     if "gui" in valgt:
         steg_gui(rap, s, brett_nr)
+    rap.send_foresporsel(s, "opprett.py")
     print("\nTeam og rettigheter: rettigheter.py " + os.path.basename(s["_sti"]).removesuffix(".toml"))
     return rap.slutt()
 
