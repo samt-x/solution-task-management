@@ -27,5 +27,9 @@ rolle = "member"
 login = "hhimn"
 rolle = "member"
 
+[[medlemmer]]
+login = "cortado"
+rolle = "member"
+
 # Skal med når GitHub-brukeren er kjent eller de er invitert:
-venter_paa = ["Hans Morten Smines (KS Digital)", "Rune Smistad (KS Digital)"]
+venter_paa = ["Hans Morten Smines (KS Digital)"]
