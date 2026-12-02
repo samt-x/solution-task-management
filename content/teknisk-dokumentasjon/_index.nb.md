@@ -124,6 +124,10 @@ To programmer i .github/scripts/delprosjekt/ setter opp et nytt delprosjekt ette
 
 **Kjøring.** Fra workspace-roten: `py -I solution-task-management/.github/scripts/delprosjekt/opprett.py pilot-10`. Uten --apply vises bare hva som ville blitt gjort. Hvert steg sjekker først hva som finnes, og hopper over det. Programmene kan derfor kjøres på nytt etter en feil, og en ny tørrkjøring etter --apply skal vise bare FINNES. Rapporten bruker FINNES, LAGES (tørrkjøring), LAGET, FEIL, GUI (gjøres i nettleseren), OBS, AVVIK (mer tilgang enn profilen) og EIER (krever eier av orgen, se under).
 
+**Rekkefølgen.** Programmene kjører stegene i én fast rekkefølge, men det er få faste krav. Figuren viser hva som må komme før hva, og hvem som gjør stegene. En heltrukken pil betyr at steget til høyre feiler eller ikke kan gjøres før steget til venstre er ferdig. Pekeren over et steg eller en pil viser forklaringen, og et klikk på et steg framhever det det venter på og det det gjør mulig. Sporet øverst (repo, brett, innhold, push) gir sidene på docs. Sporet nederst (team, medlemmer, tilganger) gir rettighetene, og de to møtes først i CODEOWNERS. Eieren holder bare igjen sidene ett sted: docs-nøkkelen før push. Figuren lages av .github/scripts/delprosjekt/avhengigheter.py, som må oppdateres når programmene endres.
+
+{{< inline-svg "delprosjekt-avhengigheter-nb.svg" >}}
+
 **opprett.py** har stegene repo, secret, brett, kort, innhold, registrering og gui. --bare repo,brett velger steg.
 
 - **repo:** offentlig repo med README og topics.

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Dependency graph for a new sub-project">
+<style>.dp-node{cursor:pointer}.dp-node rect{stroke-width:1.5}.dp-node:focus{outline:none}.dp-node:focus-visible rect,.dp-sel rect{stroke:#cf222e;stroke-width:3}.dp-edge path{fill:none;stroke:#6e7781;stroke-width:1.6}.dp-soft path{stroke-dasharray:5 4}.dp-on path{stroke:#cf222e;stroke-width:2.4;marker-end:url(#dp-pil-on)}.dp-dim{opacity:.2}.dp-t{font-size:13px;font-weight:600;fill:#1f2328;pointer-events:none}.dp-s{font-size:10.5px;fill:#57606a;font-family:Consolas,monospace;pointer-events:none}.dp-h{font-size:10.5px;letter-spacing:.08em;fill:#57606a}.dp-l{font-size:12px;fill:#57606a}</style>
+<defs><marker id="dp-pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e7781"/></marker><marker id="dp-pil-on" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1240" height="640" fill="#ffffff"/>
+<rect x="20" y="16" width="16" height="12" rx="3" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="42" y="26" class="dp-l">Member (the programs)</text>
+<rect x="188.6" y="16" width="16" height="12" rx="3" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/><text x="210.6" y="26" class="dp-l">Owner, otherwise a request to an owner</text>
+<rect x="469.4" y="16" width="16" height="12" rx="3" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/><text x="491.4" y="26" class="dp-l">By hand in the browser</text>
+<rect x="644.5999999999999" y="16" width="16" height="12" rx="3" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/><text x="666.5999999999999" y="26" class="dp-l">Automation in GitHub</text>
+<line x1="806.5999999999999" y1="22" x2="832.5999999999999" y2="22" stroke="#6e7781" stroke-width="2"/><text x="838.5999999999999" y="26" class="dp-l">Must come before</text>
+<line x1="962.1999999999999" y1="22" x2="988.1999999999999" y2="22" stroke="#6e7781" stroke-width="2" stroke-dasharray="5 4"/><text x="994.1999999999999" y="26" class="dp-l">Should come before</text>
+<text x="20" y="48" class="dp-l" font-style="italic">Click a step to see what it waits for and enables</text>
+<g class="dp-edge" data-from="spek" data-to="repo"><title>Specification → Repository and topics: Names and description come from the specification</title><path d="M170,331.0 C200,331.0 160,201.0 190,201.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="spek" data-to="team"><title>Specification → The pilot team: Team name and members come from the specification</title><path d="M170,331.0 C200,331.0 160,471.0 190,471.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="secret"><title>Repository and topics → The docs key: The repository must exist to get access</title><path d="M342,201.0 C372,201.0 332,101.0 362,101.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="brett"><title>Repository and topics → Board from template: The board is linked to the repository</title><path d="M342,201.0 C372,201.0 332,211.0 362,211.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="innhold"><title>Repository and topics → Starting pages (commit): The repository is cloned</title><path d="M342,201.0 C438.0,201.0 438.0,151.0 534,151.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="teamrepo"><title>Repository and topics → Team → repository: The repository must exist</title><path d="M342,201.0 C372,201.0 332,381.0 362,381.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="team" data-to="teamrepo"><title>The pilot team → Team → repository: The team must exist</title><path d="M342,471.0 C372,471.0 332,381.0 362,381.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="team" data-to="medl"><title>The pilot team → Members, invitations: The team must exist</title><path d="M342,471.0 C372,471.0 332,521.0 362,521.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="team" data-to="teambrett"><title>The pilot team → Team → board: The team must exist</title><path d="M342,471.0 C438.0,471.0 438.0,441.0 534,441.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="innhold"><title>Board from template → Starting pages (commit): The pages link to the board number</title><path d="M514,211.0 C544,211.0 504,151.0 534,151.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="autoadd"><title>Board from template → Auto-add on the board: The rule is set on the board</title><path d="M514,211.0 C544,211.0 504,251.0 534,251.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge dp-soft" data-from="brett" data-to="kort"><title>Board from template → Portfolio card: The link to the board, otherwise «kommer» (should)</title><path d="M514,211.0 C544,211.0 504,331.0 534,331.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="teambrett"><title>Board from template → Team → board: The board must exist</title><path d="M514,211.0 C544,211.0 504,441.0 534,441.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="reg"><title>Board from template → Registrations (local): timeline.py and Set-up need the board number</title><path d="M514,211.0 C610.0,211.0 610.0,261.0 706,261.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="secret" data-to="push"><title>The docs key → Push of the content: Otherwise the first docs build fails</title><path d="M514,101.0 C610.0,101.0 610.0,121.0 706,121.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="innhold" data-to="push"><title>Starting pages (commit) → Push of the content: There must be something to push</title><path d="M686,151.0 C716,151.0 676,121.0 706,121.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="push" data-to="docs"><title>Push of the content → The module in samt-bu-docs: go get cannot find the module until it is pushed</title><path d="M858,121.0 C888,121.0 848,161.0 878,161.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="reg" data-to="docs"><title>Registrations (local) → The module in samt-bu-docs: The registrations are committed together with go.mod</title><path d="M858,261.0 C888,261.0 848,161.0 878,161.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="reg" data-to="tl"><title>Registrations (local) → The timeline: The board must be in PROJECTS</title><path d="M858,261.0 C888,261.0 848,281.0 878,281.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="reg" data-to="co"><title>Registrations (local) → CODEOWNERS: codeowners.py reads the row in Conventions</title><path d="M858,261.0 C888,261.0 848,411.0 878,411.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="teamrepo" data-to="co"><title>Team → repository → CODEOWNERS: GitHub ignores an owner without Write</title><path d="M514,381.0 C696.0,381.0 696.0,411.0 878,411.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="docs" data-to="live"><title>The module in samt-bu-docs → Live on docs: The build fetches the module</title><path d="M1030,161.0 C1060,161.0 1020,221.0 1050,221.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge dp-soft" data-from="tl" data-to="live"><title>The timeline → Live on docs: The chart is shown on Tasks and progress (should)</title><path d="M1030,281.0 C1060,281.0 1020,221.0 1050,221.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-node" data-id="spek" tabindex="0" role="button"><title>Specification (member (the programs))
+The desired state of the pilot: number, names, titles, lead text, owner and members. Written by hand.
+pilot-N.toml</title><rect x="20" y="306" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="30" y="327" class="dp-t">Specification</text><text x="30" y="344" class="dp-s">pilot-N.toml</text></g>
+<g class="dp-node" data-id="repo" tabindex="0" role="button"><title>Repository and topics (member (the programs))
+An ordinary member can create the repository and becomes admin on it. Must exist before everything that concerns it.
+opprett: repo</title><rect x="192" y="176" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="202" y="197" class="dp-t">Repository and topics</text><text x="202" y="214" class="dp-s">opprett: repo</text></g>
+<g class="dp-node" data-id="team" tabindex="0" role="button"><title>The pilot team (owner, otherwise a request to an owner)
+Only an owner can create teams. Otherwise the step goes into the request to an owner.
+rettigheter: team</title><rect x="192" y="446" width="150" height="50" rx="8" fill="#fff8c5" stroke="#9a6700"/><text x="202" y="467" class="dp-t">The pilot team</text><text x="202" y="484" class="dp-s">rettigheter: team</text></g>
+<g class="dp-node" data-id="secret" tabindex="0" role="button"><title>The docs key (owner, otherwise a request to an owner)
+The repository gets access to the organisation secret DOCS_REBUILD_TOKEN, so docs is rebuilt when the repository changes. Owner only.
+opprett: secret</title><rect x="364" y="76" width="150" height="50" rx="8" fill="#fff8c5" stroke="#9a6700"/><text x="374" y="97" class="dp-t">The docs key</text><text x="374" y="114" class="dp-s">opprett: secret</text></g>
+<g class="dp-node" data-id="brett" tabindex="0" role="button"><title>Board from template (member (the programs))
+Copy of Project 7, linked to the repository, public, with a description. Gives the board number.
+opprett: brett</title><rect x="364" y="186" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="374" y="207" class="dp-t">Board from template</text><text x="374" y="224" class="dp-s">opprett: brett</text></g>
+<g class="dp-node" data-id="teamrepo" tabindex="0" role="button"><title>Team → repository (member (the programs))
+The pilot team, the core team and content-bots get Write. An admin on the repository can do it once the team exists.
+rettigheter</title><rect x="364" y="356" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="374" y="377" class="dp-t">Team → repository</text><text x="374" y="394" class="dp-s">rettigheter</text></g>
+<g class="dp-node" data-id="medl" tabindex="0" role="button"><title>Members, invitations (owner, otherwise a request to an owner)
+Organisation members are added by a team maintainer or an owner. New people must be invited by an owner.
+rettigheter</title><rect x="364" y="496" width="150" height="50" rx="8" fill="#fff8c5" stroke="#9a6700"/><text x="374" y="517" class="dp-t">Members, invitations</text><text x="374" y="534" class="dp-s">rettigheter</text></g>
+<g class="dp-node" data-id="innhold" tabindex="0" role="button"><title>Starting pages (commit) (member (the programs))
+Clones the repository and writes go.mod, README, the starting pages and .github. The pages link to the board.
+opprett: innhold</title><rect x="536" y="126" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="546" y="147" class="dp-t">Starting pages (commit)</text><text x="546" y="164" class="dp-s">opprett: innhold</text></g>
+<g class="dp-node" data-id="autoadd" tabindex="0" role="button"><title>Auto-add on the board (by hand in the browser)
+The rule that adds new issues to the board. Not in the API, and the template has the wrong repository and filter.
+nettleser / browser</title><rect x="536" y="226" width="150" height="50" rx="8" fill="#fbefff" stroke="#8250df"/><text x="546" y="247" class="dp-t">Auto-add on the board</text><text x="546" y="264" class="dp-s">nettleser / browser</text></g>
+<g class="dp-node" data-id="kort" tabindex="0" role="button"><title>Portfolio card (member (the programs))
+Issue in samt-bu-portfolio on Project 13. Before the board exists, the link says «kommer» (coming).
+opprett: kort</title><rect x="536" y="306" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="546" y="327" class="dp-t">Portfolio card</text><text x="546" y="344" class="dp-s">opprett: kort</text></g>
+<g class="dp-node" data-id="teambrett" tabindex="0" role="button"><title>Team → board (member (the programs))
+The pilot team gets Write on the board. Requires both the team and the board.
+rettigheter</title><rect x="536" y="416" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="546" y="437" class="dp-t">Team → board</text><text x="546" y="454" class="dp-s">rettigheter</text></g>
+<g class="dp-node" data-id="push" tabindex="0" role="button"><title>Push of the content (member (the programs))
+Pushed only when the repository has access to the docs key. Otherwise the first docs build fails.
+opprett: innhold</title><rect x="708" y="96" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="718" y="117" class="dp-t">Push of the content</text><text x="718" y="134" class="dp-s">opprett: innhold</text></g>
+<g class="dp-node" data-id="reg" tabindex="0" role="button"><title>Registrations (local) (member (the programs))
+Writes in the clones of samt-bu-docs and solution-task-management. Needs the board number. Committed by hand.
+opprett: registrering</title><rect x="708" y="236" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="718" y="257" class="dp-t">Registrations (local)</text><text x="718" y="274" class="dp-s">opprett: registrering</text></g>
+<g class="dp-node" data-id="docs" tabindex="0" role="button"><title>The module in samt-bu-docs (member (the programs))
+go get fetches the module, then docs is built locally and the registrations are committed.
+go get + commit</title><rect x="880" y="136" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="890" y="157" class="dp-t">The module in samt-bu-docs</text><text x="890" y="174" class="dp-s">go get + commit</text></g>
+<g class="dp-node" data-id="tl" tabindex="0" role="button"><title>The timeline (automation in github)
+Draws the chart on Tasks and progress. Run by hand the first time, then every hour.
+timeline.yml</title><rect x="880" y="256" width="150" height="50" rx="8" fill="#dafbe1" stroke="#1a7f37"/><text x="890" y="277" class="dp-t">The timeline</text><text x="890" y="294" class="dp-s">timeline.yml</text></g>
+<g class="dp-node" data-id="co" tabindex="0" role="button"><title>CODEOWNERS (member (the programs))
+Reads the row in Conventions and writes CODEOWNERS in the repository.
+codeowners.py --apply</title><rect x="880" y="386" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="890" y="407" class="dp-t">CODEOWNERS</text><text x="890" y="424" class="dp-s">codeowners.py --apply</text></g>
+<g class="dp-node" data-id="live" tabindex="0" role="button"><title>Live on docs (automation in github)
+samt-bu-docs builds and publishes the pilot's pages under /pilotering/pilot-N/.
+hugo.yml</title><rect x="1052" y="196" width="150" height="50" rx="8" fill="#dafbe1" stroke="#1a7f37"/><text x="1062" y="217" class="dp-t">Live on docs</text><text x="1062" y="234" class="dp-s">hugo.yml</text></g>
+<text x="95.0" y="624" text-anchor="middle" class="dp-h">START</text>
+<text x="267.0" y="624" text-anchor="middle" class="dp-h">FIRST</text>
+<text x="439.0" y="624" text-anchor="middle" class="dp-h">FOUNDATION</text>
+<text x="611.0" y="624" text-anchor="middle" class="dp-h">BUILDING</text>
+<text x="783.0" y="624" text-anchor="middle" class="dp-h">PUBLISHING</text>
+<text x="955.0" y="624" text-anchor="middle" class="dp-h">IN DOCS, TOGETHER</text>
+<text x="1127.0" y="624" text-anchor="middle" class="dp-h">RESULT</text>
+<script><![CDATA[
+(function () {
+  var me = document.currentScript;
+  if (!me) return;
+  var svg = me.closest('svg');
+  if (!svg) return;
+  var nodes = [].slice.call(svg.querySelectorAll('.dp-node')), edges = [].slice.call(svg.querySelectorAll('.dp-edge'));
+  function reach(id, fwd) {
+    var seen = {}, q = [id];
+    seen[id] = 1;
+    while (q.length) {
+      var c = q.shift();
+      edges.forEach(function (e) {
+        var f = e.getAttribute(fwd ? 'data-from' : 'data-to'), t = e.getAttribute(fwd ? 'data-to' : 'data-from');
+        if (f === c) { if (!seen[t]) { seen[t] = 1; q.push(t); } }
+      });
+    }
+    return seen;
+  }
+  var valgt = null;
+  function vis(id) {
+    valgt = id === valgt ? null : id;
+    var up = valgt ? reach(valgt, false) : {}, down = valgt ? reach(valgt, true) : {};
+    nodes.forEach(function (n) {
+      var k = n.getAttribute('data-id');
+      n.classList.toggle('dp-dim', !!valgt ? !(up[k] || down[k]) : false);
+      n.classList.toggle('dp-sel', k === valgt);
+    });
+    edges.forEach(function (e) {
+      var a = e.getAttribute('data-from'), b = e.getAttribute('data-to');
+      var on = !!valgt ? ((up[a] ? up[b] : false) || (down[a] ? down[b] : false)) : false;
+      e.classList.toggle('dp-on', !!on);
+      e.classList.toggle('dp-dim', !!valgt ? !on : false);
+    });
+  }
+  nodes.forEach(function (n) {
+    n.addEventListener('click', function () { vis(n.getAttribute('data-id')); });
+    n.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); vis(n.getAttribute('data-id')); }
+    });
+  });
+})();
+]]></script>
+</svg>

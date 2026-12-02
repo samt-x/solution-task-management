@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Avhengighetsgraf for nytt delprosjekt">
+<style>.dp-node{cursor:pointer}.dp-node rect{stroke-width:1.5}.dp-node:focus{outline:none}.dp-node:focus-visible rect,.dp-sel rect{stroke:#cf222e;stroke-width:3}.dp-edge path{fill:none;stroke:#6e7781;stroke-width:1.6}.dp-soft path{stroke-dasharray:5 4}.dp-on path{stroke:#cf222e;stroke-width:2.4;marker-end:url(#dp-pil-on)}.dp-dim{opacity:.2}.dp-t{font-size:13px;font-weight:600;fill:#1f2328;pointer-events:none}.dp-s{font-size:10.5px;fill:#57606a;font-family:Consolas,monospace;pointer-events:none}.dp-h{font-size:10.5px;letter-spacing:.08em;fill:#57606a}.dp-l{font-size:12px;fill:#57606a}</style>
+<defs><marker id="dp-pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e7781"/></marker><marker id="dp-pil-on" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<rect x="0" y="0" width="1240" height="640" fill="#ffffff"/>
+<rect x="20" y="16" width="16" height="12" rx="3" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="42" y="26" class="dp-l">Medlem (programmene)</text>
+<rect x="182.0" y="16" width="16" height="12" rx="3" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/><text x="204.0" y="26" class="dp-l">Eier, ellers forespørsel til eier</text>
+<rect x="429.79999999999995" y="16" width="16" height="12" rx="3" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/><text x="451.79999999999995" y="26" class="dp-l">For hånd i nettleseren</text>
+<rect x="605.0" y="16" width="16" height="12" rx="3" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/><text x="627.0" y="26" class="dp-l">Automatikk i GitHub</text>
+<line x1="760.4" y1="22" x2="786.4" y2="22" stroke="#6e7781" stroke-width="2"/><text x="792.4" y="26" class="dp-l">Må komme før</text>
+<line x1="889.5999999999999" y1="22" x2="915.5999999999999" y2="22" stroke="#6e7781" stroke-width="2" stroke-dasharray="5 4"/><text x="921.5999999999999" y="26" class="dp-l">Bør komme før</text>
+<text x="20" y="48" class="dp-l" font-style="italic">Klikk på et steg for å se hva det venter på og gjør mulig</text>
+<g class="dp-edge" data-from="spek" data-to="repo"><title>Spesifikasjon → Repo og topics: Navn og beskrivelse kommer fra spesifikasjonen</title><path d="M170,331.0 C200,331.0 160,201.0 190,201.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="spek" data-to="team"><title>Spesifikasjon → Pilotteamet: Teamnavn og medlemmer kommer fra spesifikasjonen</title><path d="M170,331.0 C200,331.0 160,471.0 190,471.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="secret"><title>Repo og topics → Docs-nøkkelen: Repoet må finnes for å få tilgang</title><path d="M342,201.0 C372,201.0 332,101.0 362,101.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="brett"><title>Repo og topics → Brett fra malen: Brettet kobles til repoet</title><path d="M342,201.0 C372,201.0 332,211.0 362,211.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="innhold"><title>Repo og topics → Startsider (commit): Repoet klones</title><path d="M342,201.0 C438.0,201.0 438.0,151.0 534,151.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="repo" data-to="teamrepo"><title>Repo og topics → Team → repo: Repoet må finnes</title><path d="M342,201.0 C372,201.0 332,381.0 362,381.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="team" data-to="teamrepo"><title>Pilotteamet → Team → repo: Teamet må finnes</title><path d="M342,471.0 C372,471.0 332,381.0 362,381.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="team" data-to="medl"><title>Pilotteamet → Medlemmer, invitasjoner: Teamet må finnes</title><path d="M342,471.0 C372,471.0 332,521.0 362,521.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="team" data-to="teambrett"><title>Pilotteamet → Team → brett: Teamet må finnes</title><path d="M342,471.0 C438.0,471.0 438.0,441.0 534,441.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="innhold"><title>Brett fra malen → Startsider (commit): Sidene lenker til brettnummeret</title><path d="M514,211.0 C544,211.0 504,151.0 534,151.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="autoadd"><title>Brett fra malen → Auto-add på brettet: Regelen settes på brettet</title><path d="M514,211.0 C544,211.0 504,251.0 534,251.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge dp-soft" data-from="brett" data-to="kort"><title>Brett fra malen → Porteføljekort: Lenken til brettet, ellers «kommer» (bør)</title><path d="M514,211.0 C544,211.0 504,331.0 534,331.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="teambrett"><title>Brett fra malen → Team → brett: Brettet må finnes</title><path d="M514,211.0 C544,211.0 504,441.0 534,441.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="brett" data-to="reg"><title>Brett fra malen → Registreringer (lokalt): timeline.py og Oppsett trenger brettnummeret</title><path d="M514,211.0 C610.0,211.0 610.0,261.0 706,261.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="secret" data-to="push"><title>Docs-nøkkelen → Push av innholdet: Ellers feiler første bygg av docs</title><path d="M514,101.0 C610.0,101.0 610.0,121.0 706,121.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="innhold" data-to="push"><title>Startsider (commit) → Push av innholdet: Det må finnes noe å pushe</title><path d="M686,151.0 C716,151.0 676,121.0 706,121.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="push" data-to="docs"><title>Push av innholdet → Modulen i samt-bu-docs: go get finner ikke modulen før den er pushet</title><path d="M858,121.0 C888,121.0 848,161.0 878,161.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="reg" data-to="docs"><title>Registreringer (lokalt) → Modulen i samt-bu-docs: Registreringene committes sammen med go.mod</title><path d="M858,261.0 C888,261.0 848,161.0 878,161.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="reg" data-to="tl"><title>Registreringer (lokalt) → Tidslinjen: Brettet må stå i PROJECTS</title><path d="M858,261.0 C888,261.0 848,281.0 878,281.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="reg" data-to="co"><title>Registreringer (lokalt) → CODEOWNERS: codeowners.py leser raden i Konvensjoner</title><path d="M858,261.0 C888,261.0 848,411.0 878,411.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="teamrepo" data-to="co"><title>Team → repo → CODEOWNERS: GitHub ignorerer en eier uten Write</title><path d="M514,381.0 C696.0,381.0 696.0,411.0 878,411.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge" data-from="docs" data-to="live"><title>Modulen i samt-bu-docs → Live på docs: Bygget henter modulen</title><path d="M1030,161.0 C1060,161.0 1020,221.0 1050,221.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-edge dp-soft" data-from="tl" data-to="live"><title>Tidslinjen → Live på docs: Figuren vises på Oppgaver og framdrift (bør)</title><path d="M1030,281.0 C1060,281.0 1020,221.0 1050,221.0" marker-end="url(#dp-pil)"/></g>
+<g class="dp-node" data-id="spek" tabindex="0" role="button"><title>Spesifikasjon (medlem (programmene))
+Ønsket tilstand for piloten: nummer, navn, titler, ingress, eier og medlemmer. Skrives for hånd.
+pilot-N.toml</title><rect x="20" y="306" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="30" y="327" class="dp-t">Spesifikasjon</text><text x="30" y="344" class="dp-s">pilot-N.toml</text></g>
+<g class="dp-node" data-id="repo" tabindex="0" role="button"><title>Repo og topics (medlem (programmene))
+Et vanlig medlem kan opprette repoet og blir admin på det. Må finnes før alt som handler om repoet.
+opprett: repo</title><rect x="192" y="176" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="202" y="197" class="dp-t">Repo og topics</text><text x="202" y="214" class="dp-s">opprett: repo</text></g>
+<g class="dp-node" data-id="team" tabindex="0" role="button"><title>Pilotteamet (eier, ellers forespørsel til eier)
+Bare eier kan opprette team. Ellers havner steget i forespørselen til eier.
+rettigheter: team</title><rect x="192" y="446" width="150" height="50" rx="8" fill="#fff8c5" stroke="#9a6700"/><text x="202" y="467" class="dp-t">Pilotteamet</text><text x="202" y="484" class="dp-s">rettigheter: team</text></g>
+<g class="dp-node" data-id="secret" tabindex="0" role="button"><title>Docs-nøkkelen (eier, ellers forespørsel til eier)
+Repoet får tilgang til org-secreten DOCS_REBUILD_TOKEN, så docs bygges på nytt når repoet endres. Bare eier.
+opprett: secret</title><rect x="364" y="76" width="150" height="50" rx="8" fill="#fff8c5" stroke="#9a6700"/><text x="374" y="97" class="dp-t">Docs-nøkkelen</text><text x="374" y="114" class="dp-s">opprett: secret</text></g>
+<g class="dp-node" data-id="brett" tabindex="0" role="button"><title>Brett fra malen (medlem (programmene))
+Kopi av Project 7, koblet til repoet, offentlig, med beskrivelse. Gir brettnummeret.
+opprett: brett</title><rect x="364" y="186" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="374" y="207" class="dp-t">Brett fra malen</text><text x="374" y="224" class="dp-s">opprett: brett</text></g>
+<g class="dp-node" data-id="teamrepo" tabindex="0" role="button"><title>Team → repo (medlem (programmene))
+Pilotteamet, kjerneteamet og content-bots får Write. Admin på repoet kan gjøre det når teamet finnes.
+rettigheter</title><rect x="364" y="356" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="374" y="377" class="dp-t">Team → repo</text><text x="374" y="394" class="dp-s">rettigheter</text></g>
+<g class="dp-node" data-id="medl" tabindex="0" role="button"><title>Medlemmer, invitasjoner (eier, ellers forespørsel til eier)
+Medlemmer i orgen legges inn av maintainer i teamet eller eier. Nye personer må inviteres av eier.
+rettigheter</title><rect x="364" y="496" width="150" height="50" rx="8" fill="#fff8c5" stroke="#9a6700"/><text x="374" y="517" class="dp-t">Medlemmer, invitasjoner</text><text x="374" y="534" class="dp-s">rettigheter</text></g>
+<g class="dp-node" data-id="innhold" tabindex="0" role="button"><title>Startsider (commit) (medlem (programmene))
+Kloner repoet og skriver go.mod, README, startsidene og .github. Sidene lenker til brettet.
+opprett: innhold</title><rect x="536" y="126" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="546" y="147" class="dp-t">Startsider (commit)</text><text x="546" y="164" class="dp-s">opprett: innhold</text></g>
+<g class="dp-node" data-id="autoadd" tabindex="0" role="button"><title>Auto-add på brettet (for hånd i nettleseren)
+Regelen som legger nye issues på brettet. Finnes ikke i API-et, og malen har feil repo og filter.
+nettleser / browser</title><rect x="536" y="226" width="150" height="50" rx="8" fill="#fbefff" stroke="#8250df"/><text x="546" y="247" class="dp-t">Auto-add på brettet</text><text x="546" y="264" class="dp-s">nettleser / browser</text></g>
+<g class="dp-node" data-id="kort" tabindex="0" role="button"><title>Porteføljekort (medlem (programmene))
+Issue i samt-bu-portfolio på Project 13. Før brettet står det «kommer» der lenken skal være.
+opprett: kort</title><rect x="536" y="306" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="546" y="327" class="dp-t">Porteføljekort</text><text x="546" y="344" class="dp-s">opprett: kort</text></g>
+<g class="dp-node" data-id="teambrett" tabindex="0" role="button"><title>Team → brett (medlem (programmene))
+Pilotteamet får Write på brettet. Krever både teamet og brettet.
+rettigheter</title><rect x="536" y="416" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="546" y="437" class="dp-t">Team → brett</text><text x="546" y="454" class="dp-s">rettigheter</text></g>
+<g class="dp-node" data-id="push" tabindex="0" role="button"><title>Push av innholdet (medlem (programmene))
+Pushes først når repoet har tilgang til docs-nøkkelen. Ellers feiler første bygg av docs.
+opprett: innhold</title><rect x="708" y="96" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="718" y="117" class="dp-t">Push av innholdet</text><text x="718" y="134" class="dp-s">opprett: innhold</text></g>
+<g class="dp-node" data-id="reg" tabindex="0" role="button"><title>Registreringer (lokalt) (medlem (programmene))
+Skriver i klonene av samt-bu-docs og solution-task-management. Trenger brettnummeret. Committes for hånd.
+opprett: registrering</title><rect x="708" y="236" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="718" y="257" class="dp-t">Registreringer (lokalt)</text><text x="718" y="274" class="dp-s">opprett: registrering</text></g>
+<g class="dp-node" data-id="docs" tabindex="0" role="button"><title>Modulen i samt-bu-docs (medlem (programmene))
+go get henter modulen, så bygges docs lokalt og registreringene committes.
+go get + commit</title><rect x="880" y="136" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="890" y="157" class="dp-t">Modulen i samt-bu-docs</text><text x="890" y="174" class="dp-s">go get + commit</text></g>
+<g class="dp-node" data-id="tl" tabindex="0" role="button"><title>Tidslinjen (automatikk i github)
+Lager figuren på Oppgaver og framdrift. Kjøres for hånd første gang, siden hver time.
+timeline.yml</title><rect x="880" y="256" width="150" height="50" rx="8" fill="#dafbe1" stroke="#1a7f37"/><text x="890" y="277" class="dp-t">Tidslinjen</text><text x="890" y="294" class="dp-s">timeline.yml</text></g>
+<g class="dp-node" data-id="co" tabindex="0" role="button"><title>CODEOWNERS (medlem (programmene))
+Leser raden i Konvensjoner og skriver CODEOWNERS i repoet.
+codeowners.py --apply</title><rect x="880" y="386" width="150" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/><text x="890" y="407" class="dp-t">CODEOWNERS</text><text x="890" y="424" class="dp-s">codeowners.py --apply</text></g>
+<g class="dp-node" data-id="live" tabindex="0" role="button"><title>Live på docs (automatikk i github)
+samt-bu-docs bygger og publiserer pilotens sider under /pilotering/pilot-N/.
+hugo.yml</title><rect x="1052" y="196" width="150" height="50" rx="8" fill="#dafbe1" stroke="#1a7f37"/><text x="1062" y="217" class="dp-t">Live på docs</text><text x="1062" y="234" class="dp-s">hugo.yml</text></g>
+<text x="95.0" y="624" text-anchor="middle" class="dp-h">START</text>
+<text x="267.0" y="624" text-anchor="middle" class="dp-h">FØRST</text>
+<text x="439.0" y="624" text-anchor="middle" class="dp-h">GRUNNLAG</text>
+<text x="611.0" y="624" text-anchor="middle" class="dp-h">BYGGING</text>
+<text x="783.0" y="624" text-anchor="middle" class="dp-h">PUBLISERING</text>
+<text x="955.0" y="624" text-anchor="middle" class="dp-h">SAMTIDIG I DOCS</text>
+<text x="1127.0" y="624" text-anchor="middle" class="dp-h">RESULTAT</text>
+<script><![CDATA[
+(function () {
+  var me = document.currentScript;
+  if (!me) return;
+  var svg = me.closest('svg');
+  if (!svg) return;
+  var nodes = [].slice.call(svg.querySelectorAll('.dp-node')), edges = [].slice.call(svg.querySelectorAll('.dp-edge'));
+  function reach(id, fwd) {
+    var seen = {}, q = [id];
+    seen[id] = 1;
+    while (q.length) {
+      var c = q.shift();
+      edges.forEach(function (e) {
+        var f = e.getAttribute(fwd ? 'data-from' : 'data-to'), t = e.getAttribute(fwd ? 'data-to' : 'data-from');
+        if (f === c) { if (!seen[t]) { seen[t] = 1; q.push(t); } }
+      });
+    }
+    return seen;
+  }
+  var valgt = null;
+  function vis(id) {
+    valgt = id === valgt ? null : id;
+    var up = valgt ? reach(valgt, false) : {}, down = valgt ? reach(valgt, true) : {};
+    nodes.forEach(function (n) {
+      var k = n.getAttribute('data-id');
+      n.classList.toggle('dp-dim', !!valgt ? !(up[k] || down[k]) : false);
+      n.classList.toggle('dp-sel', k === valgt);
+    });
+    edges.forEach(function (e) {
+      var a = e.getAttribute('data-from'), b = e.getAttribute('data-to');
+      var on = !!valgt ? ((up[a] ? up[b] : false) || (down[a] ? down[b] : false)) : false;
+      e.classList.toggle('dp-on', !!on);
+      e.classList.toggle('dp-dim', !!valgt ? !on : false);
+    });
+  }
+  nodes.forEach(function (n) {
+    n.addEventListener('click', function () { vis(n.getAttribute('data-id')); });
+    n.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); vis(n.getAttribute('data-id')); }
+    });
+  });
+})();
+]]></script>
+</svg>

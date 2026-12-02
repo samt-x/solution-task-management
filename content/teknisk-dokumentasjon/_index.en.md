@@ -124,6 +124,10 @@ Two programs in .github/scripts/delprosjekt/ set up a new sub-project according 
 
 **Running.** From the workspace root: `py -I solution-task-management/.github/scripts/delprosjekt/opprett.py pilot-10`. Without --apply it only shows what would be done. Each step first checks what exists, and skips it. The programs can therefore be run again after an error, and a new dry run after --apply should show only FINNES. The report uses FINNES (exists), LAGES (would be created, dry run), LAGET (created), FEIL (error), GUI (done in the browser), OBS (note), AVVIK (more access than the profile) and EIER (requires an owner of the organisation, see below).
 
+**The order.** The programs run the steps in one fixed order, but there are few fixed requirements. The chart shows what must come before what, and who does the steps. A solid arrow means that the step on the right fails or cannot be done until the step on the left is finished. Pointing at a step or an arrow shows the explanation, and clicking a step highlights what it waits for and what it enables. The upper track (repository, board, content, push) produces the pages on docs. The lower track (team, members, access) produces the permissions, and the two meet only at CODEOWNERS. The owner holds back the pages in one place only: the docs key before the push. The chart is drawn by .github/scripts/delprosjekt/avhengigheter.py, which must be updated when the programs change.
+
+{{< inline-svg "delprosjekt-avhengigheter-en.svg" >}}
+
 **opprett.py** has the steps repo, secret, brett (board), kort (card), innhold (content), registrering (registration) and gui. --bare repo,brett selects steps.
 
 - **repo:** public repository with README and topics.
