@@ -452,8 +452,9 @@ def svg(number, title, url, tasks, lang, today, fid=None):
         return (f'<svg xmlns="http://www.w3.org/2000/svg" width="700" height="{h}" viewBox="0 0 700 {h}" {font} font-size="13">'
                 f'<rect width="700" height="{h}" fill="#ffffff"/>'
                 f'<text x="{PAD}" y="30" fill="#24292f">{esc(t["empty"])}</text>'
-                f'<text x="{PAD}" y="52" fill="#57606a" font-size="11">{esc(t["made"].format(d=today.isoformat()))} '
-                f'<a href="{esc(url)}" target="_blank"><tspan fill="#0969da">{esc(title)}</tspan></a></text></svg>\n')
+                f'<text x="{PAD}" y="52" fill="#57606a" font-size="11">{esc(t["made"].format(d=today.isoformat()))}'
+                # dx: Hugos minify fjerner mellomrom mellom tekst og lenke (som i bunnlinjen under)
+                f'<a href="{esc(url)}" target="_blank"><tspan dx="4" fill="#0969da">{esc(title)}</tspan></a>.</text></svg>\n')
 
     # Tidsaksen: alle datoer pluss i dag, med litt luft på hver side
     dates = [x[k] for x in dated for k in ('s', 'e', 'f')] + [today]
