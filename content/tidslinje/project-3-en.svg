@@ -2,47 +2,48 @@
 <!-- Generert av .github/scripts/timeline.py (solution-task-management#32). Ikke rediger – endre brettet. -->
 <defs><marker id="tl3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#57606a"/></marker><marker id="tl3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#cf222e"/></marker><pattern id="tl3h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#8c959f" stroke-width="2"/></pattern></defs>
 <rect width="1134" height="172" fill="#ffffff"/>
-<rect class="tl-vh" x="360.0" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="360.0" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
 <text x="362.0" y="20" fill="#24292f" font-weight="600">Oct 2026</text>
 <line class="tl-vy2" x1="360.0" y1="8" x2="360.0" y2="84" stroke="#d0d7de"/>
-<text x="368.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">24</text>
-<rect class="tl-vh" x="377.7" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="404.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
-<text x="439.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">28</text>
-<text x="474.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
-<rect class="tl-vh" x="483.7" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="501.4" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="503.4" y="20" fill="#24292f" font-weight="600">Nov 2026</text>
-<line class="tl-vy2" x1="501.4" y1="8" x2="501.4" y2="84" stroke="#d0d7de"/>
-<text x="510.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
-<text x="545.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">3</text>
-<text x="580.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">5</text>
-<rect class="tl-vh" x="607.4" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="616.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
-<rect class="tl-vh" x="625.1" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="651.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
-<text x="687.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">11</text>
-<text x="722.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">13</text>
-<rect class="tl-vh" x="731.2" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="748.8" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="757.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">15</text>
-<text x="793.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">17</text>
-<text x="828.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
-<rect class="tl-vh" x="854.9" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="863.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">21</text>
-<rect class="tl-vh" x="872.6" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="899.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
-<text x="934.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">25</text>
-<text x="969.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">27</text>
-<rect class="tl-vh" x="978.6" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="996.3" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="1005.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">29</text>
-<text x="1033.6" y="20" fill="#24292f" font-weight="600">Dec 2026</text>
-<line class="tl-vy2" x1="1031.6" y1="8" x2="1031.6" y2="84" stroke="#d0d7de"/>
-<text x="1040.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
-<text x="1075.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">3</text>
-<rect class="tl-vh" x="1102.3" y="58" width="17.7" height="26" fill="#eaeef2" opacity="0.6"/>
-<text x="1111.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">5</text>
+<text x="368.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">24</text>
+<rect class="tl-vh" x="377.3" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="403.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
+<text x="437.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">28</text>
+<text x="472.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
+<rect class="tl-vh" x="480.9" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="498.2" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="500.2" y="20" fill="#24292f" font-weight="600">Nov 2026</text>
+<line class="tl-vy2" x1="498.2" y1="8" x2="498.2" y2="84" stroke="#d0d7de"/>
+<text x="506.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
+<text x="541.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">3</text>
+<text x="575.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">5</text>
+<rect class="tl-vh" x="601.8" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="610.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
+<rect class="tl-vh" x="619.1" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="645.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
+<text x="679.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">11</text>
+<text x="714.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">13</text>
+<rect class="tl-vh" x="722.7" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="740.0" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="748.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">15</text>
+<text x="783.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">17</text>
+<text x="817.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
+<rect class="tl-vh" x="843.6" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="852.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">21</text>
+<rect class="tl-vh" x="860.9" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="886.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
+<text x="921.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">25</text>
+<text x="955.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">27</text>
+<rect class="tl-vh" x="964.5" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="981.8" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="990.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">29</text>
+<text x="1018.4" y="20" fill="#24292f" font-weight="600">Dec 2026</text>
+<line class="tl-vy2" x1="1016.4" y1="8" x2="1016.4" y2="84" stroke="#d0d7de"/>
+<text x="1025.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">1</text>
+<text x="1059.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">3</text>
+<rect class="tl-vh" x="1085.5" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
+<text x="1094.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">5</text>
+<rect class="tl-vh" x="1102.7" y="58" width="17.3" height="26" fill="#eaeef2" opacity="0.6"/>
 <line x1="0" y1="57.5" x2="1134" y2="57.5" stroke="#d0d7de"/>
 <line class="tl-vy2" x1="359.5" y1="0" x2="359.5" y2="84" stroke="#d0d7de"/>
 <g class="tl-row" data-key="samt-bu-pilot-4#4" data-parent="" data-y="58" data-state="done" data-people="">
@@ -55,13 +56,13 @@ Duration: not set, assumed 5 working days</title><text x="14" y="75.0"><tspan fi
 Done (closed: completed)
 Start: Oct 27 (calculated from end and duration)
 End: Nov 2 (finished)
-Duration: not set, assumed 5 working days</title><rect x="413.0" y="64" width="123.7" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Duration: not set, assumed 5 working days</title><rect x="411.8" y="64" width="120.9" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
-<line class="tl-vy2" data-dy="4" x1="1040.5" y1="58" x2="1040.5" y2="88" stroke="#cf222e" stroke-width="1.5"/>
+<line class="tl-vy2" data-dy="4" x1="1042.3" y1="58" x2="1042.3" y2="88" stroke="#cf222e" stroke-width="1.5"/>
 <g class="tl-foot">
-<text x="1040.5" y="99" fill="#cf222e" font-size="10" text-anchor="middle">Today</text>
+<text x="1042.3" y="99" fill="#cf222e" font-size="10" text-anchor="middle">Today</text>
 <rect x="14" y="114" width="28" height="12" rx="3" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/><text x="48" y="124" fill="#24292f">Dashed: calculated or assumed</text>
 <text x="266" y="124" fill="#24292f">✓</text><text x="292" y="124" fill="#24292f">Completed</text>
-<text x="14" y="150" fill="#57606a" font-size="11">Generated 2026-12-01 from<a href="https://github.com/orgs/samt-x/projects/3" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Pilot 4 – Vitnemål</tspan></a>. One task has no Duration and is assumed to take one week.</text>
+<text x="14" y="150" fill="#57606a" font-size="11">Generated 2026-12-02 from<a href="https://github.com/orgs/samt-x/projects/3" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Pilot 4 – Vitnemål</tspan></a>. One task has no Duration and is assumed to take one week.</text>
 </g>
 </svg>
