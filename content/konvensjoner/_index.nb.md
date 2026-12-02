@@ -194,7 +194,7 @@ Et nytt repo får topics når det opprettes. Mangler `scope-*`, er levetiden ikk
 
 ## Oppgaver og framdrift
 
-Hvert delprosjekt med eget brett skal ha en side som heter **Oppgaver og framdrift** (engelsk Tasks and progress) i sitt innholdsrepo, siste side i delprosjektets meny. Siden har samme innhold overalt: lenke til brettet og de faste visningene, og [tidslinjen](../tidslinje/) for brettet. Da finner leserne oppgavene på samme måte i alle delprosjekter, og den som eier innholdet, eier også siden. Retningen står fortsatt på delprosjektets egne sider (for eksempel Veikart), statusen på GitHub.
+Hvert delprosjekt med eget brett skal ha en side som heter **Oppgaver og framdrift** (engelsk Tasks and progress) i sitt innholdsrepo, siste side i delprosjektets meny. Siden har samme innhold overalt: en kort innledning med lenke til brettet, og [tidslinjen](../tidslinje/) for brettet, uten underkapitler. Innledningen sier at tidslinjen genereres fra GitHub som master og oppdateres løpende (med inntil ca. en times forsinkelse). Ordlyden holder også om oppdateringen blir hyppigere eller hendelsesstyrt. Fra 2. desember 2026 er tabellen over de faste visningene på brettet tatt bort, fordi brettet viser dem selv. Da finner leserne oppgavene på samme måte i alle delprosjekter, og den som eier innholdet, eier også siden. Retningen står fortsatt på delprosjektets egne sider (for eksempel Veikart), statusen på GitHub.
 
 Navnet er ikke «Oppgavestyring», fordi det er navnet på løsningen. Oversikten over alle brettene står under Styring → Oppgaver og oppfølging.
 

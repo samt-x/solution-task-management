@@ -208,17 +208,7 @@ def filer(s, brett_nr):
     go_linje = next((l for l in open(os.path.join(kilde, "go.mod"), encoding="utf-8") if l.startswith("go ")), "go 1.25\n")
     P = brett_nr or "<P>"
     brett = f"[{s['brett_tittel']}](https://github.com/orgs/{ORG}/projects/{P})"
-    visninger_nb = [("Board", "Alle oppgaver etter status"), ("By responsible", "Oppgavene gruppert etter hvem som har ansvaret"),
-                    ("Open tasks", "Åpne oppgaver i en tabell"), ("My tasks", "Dine oppgaver (krever innlogging)"),
-                    ("Timeline", "GitHubs egen tidslinje, uten avhengigheter")]
-    visninger_en = [("Board", "All tasks by status"), ("By responsible", "The tasks grouped by who is responsible"),
-                    ("Open tasks", "Open tasks in a table"), ("My tasks", "Your tasks (requires login)"),
-                    ("Timeline", "GitHub's own timeline, without dependencies")]
-
-    def tabell(rader, hode):
-        return hode + "\n" + "\n".join(f"| [{n}](https://github.com/orgs/{ORG}/projects/{P}/views/{i}) | {t} |"
-                                       for i, (n, t) in enumerate(rader, 1))
-    tl = "/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/tidslinje"
+    tl ="/prosjektleveranser/loesninger/samhandlingsplattform/oppgavestyring/tidslinje"
     f = {
         "go.mod": f"module github.com/SAMT-X/{repo}\n\n{go_linje}",
         "README.md": (f"# Pilot {nr} – {s['tittel_nb']}\n\n{s['ingress_nb']}\n\n"
@@ -235,23 +225,18 @@ def filer(s, brett_nr):
                                                 f"*Siden fylles ut fra planen for piloten.*\n"),
         f"content/om-pilot-{nr}/_index.en.md": (f"---\ntitle: About pilot {nr}\nweight: 10\n---\n"
                                                 f"*This page will be filled in from the plan for the pilot.*\n"),
+        # Kort side: innledning med lenke til brettet, så tidslinjen (Konvensjoner → Oppgaver og framdrift, 2026-12-02)
         "content/oppgaver-og-framdrift/_index.nb.md": (
             f"---\ntitle: \"Oppgaver og framdrift\"\nlinkTitle: \"Oppgaver og framdrift\"\nweight: 15\n---\n\n"
-            f"Oppgavene i pilot {nr} ligger som issues i [{repo}](https://github.com/{ORG}/{repo}/issues) og på brettet "
-            f"{brett} (Project {P}). Denne siden viser hvor arbeidet står.\n\n"
-            + tabell(visninger_nb, "| Visning | Viser |\n|---|---|") + "\n\n## Tidslinje\n\n"
-            "Alle oppgavene på brettet, med pilene for hvilke oppgaver som venter på hverandre. Det som har skjedd, er mørkt. "
-            "Datoer som mangler, er beregnet og stiplet. Figuren lages fra brettet hver time. Slik leser du den, og slik får en "
-            f"oppgave med: se [Tidslinje]({tl}/) i oppgavestyringen.\n\n"
+            f"Tidslinjen viser oppgavene på brettet {brett}, med pilene for hvilke oppgaver som venter på hverandre. "
+            "Den genereres fra GitHub som master og oppdateres løpende (med inntil ca. en times forsinkelse). "
+            f"Slik leser du figuren: se [Tidslinje]({tl}/) i oppgavestyringen.\n\n"
             f"{{{{< inline-svg \"project-{P}-nb.svg\" \"{tl}\" >}}}}\n"),
         "content/oppgaver-og-framdrift/_index.en.md": (
             f"---\ntitle: \"Tasks and progress\"\nlinkTitle: \"Tasks and progress\"\nweight: 15\n---\n\n"
-            f"The tasks of pilot {nr} are issues in [{repo}](https://github.com/{ORG}/{repo}/issues) and on the board "
-            f"{brett} (Project {P}). This page shows where the work stands.\n\n"
-            + tabell(visninger_en, "| View | Shows |\n|---|---|") + "\n\n## Timeline\n\n"
-            "All tasks on the board, with arrows showing which tasks wait for each other. What has happened is dark. Missing "
-            "dates are calculated and dashed. The chart is generated from the board every hour. How to read it, and how a task "
-            f"gets into it: see [Timeline](/en{tl}/) in task management.\n\n"
+            f"The timeline shows the tasks on the board {brett}, with arrows showing which tasks wait for each other. "
+            "It is generated from GitHub as the master and updated continuously (with a delay of up to about an hour). "
+            f"How to read the chart: see [Timeline](/en{tl}/) in task management.\n\n"
             f"{{{{< inline-svg \"project-{P}-en.svg\" \"{tl}\" >}}}}\n"),
     }
     for navn in ("scripts/ensure-uuids.py", "scripts/inject-lastmod.py", "workflows/trigger-docs-rebuild.yml"):
@@ -430,7 +415,6 @@ def steg_gui(rap, s, brett_nr):
     rap.linje("GUI", f"Auto-add på brettet: https://github.com/orgs/{ORG}/projects/{P}/workflows → Auto-add to project → "
                      f"repo {s['repo']}, filter is:issue,pr is:open → On")
     rap.linje("GUI", f"Sjekk at «Item added to project» setter Proposed (følger med kopien): samme side")
-    rap.linje("GUI", f"Sjekk visningsnumrene på brettet (1 Board … 5 Timeline), som lenkene på Oppgaver og framdrift bruker")
     rap.linje("GUI", f"Tidslinje-siden: legg Pilot {s['nr']} inn i lista «Hvor figuren brukes» (nb og en)")
 
 
