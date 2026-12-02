@@ -3,7 +3,7 @@ id: bb682277-9c1d-46fb-8611-aae1f1f8fced
 title: "Repoer og prosjektbrett"
 linkTitle: "Oppsett"
 weight: 20
-lastmod: 2026-12-02T00:43:18+01:00
+lastmod: 2026-12-02T01:55:40+01:00
 last_editor: Erik Hagen
 
 ---
