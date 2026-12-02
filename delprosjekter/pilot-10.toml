@@ -9,11 +9,15 @@ tittel_en = "MVP for a data space"
 ingress_nb = "Pilot 10 skal prøve ut en minimumsløsning (MVP) for et dataområde (data space): elevdata fra to kommuner gjøres tilgjengelig for en fylkeskommune uten at det sendes kopier, og tilgangen styres av en maskinlesbar bruksavtale som kan trekkes tilbake. Piloten bruker syntetiske eller avgrensede testdata i en sandkasse."
 ingress_en = "Pilot 10 will try out a minimum viable product (MVP) for a data space: pupil data from two municipalities is made available to a county authority without sending copies, and access is governed by a machine-readable usage agreement that can be withdrawn. The pilot uses synthetic or limited test data in a sandbox."
 fase = "Exploring"                              # Status på porteføljekortet (Project 13)
-eier = "erikhag1git"                            # Owner på porteføljekortet til pilotlederen har en GitHub-bruker
+eier = "agronbekk"                              # pilotleder: Owner på porteføljekortet og eier i CODEOWNERS
+
+[[medlemmer]]
+login = "agronbekk"
+rolle = "maintainer"                            # pilotleder
 
 [[medlemmer]]
 login = "erikhag1git"
-rolle = "maintainer"                            # midlertidig, til pilotlederen er med
+rolle = "maintainer"                            # i tillegg, som for juss
 
 [[medlemmer]]
 login = "alstad"
@@ -24,4 +28,4 @@ login = "hhimn"
 rolle = "member"
 
 # Skal med når GitHub-brukeren er kjent eller de er invitert:
-venter_paa = ["Andreas A. Grønbekk (KS, pilotleder – maintainer)", "Hans Morten Smines (KS Digital)", "Rune Smistad (KS Digital)"]
+venter_paa = ["Hans Morten Smines (KS Digital)", "Rune Smistad (KS Digital)"]
