@@ -215,7 +215,7 @@ class Rapport:
                  f"### Steg for en eier\n\nKryss av når et steg er gjort. Programmene leser avkrysningen neste gang de kjøres.\n\n"
                  f"{liste}\n\n"
                  f"### Slik\n\nDe fleste stegene gjøres i ett admin-vindu (`GH_TOKEN` = admin-tokenen), fra `samt-x-repos`:\n\n"
-                 f"```\npy -I solution-task-management/.github/scripts/delprosjekt/opprett.py {spek} --apply --bare secret\n"
+                 f"```\npy -I solution-task-management/.github/scripts/delprosjekt/opprett.py {spek} --apply --bare repo,secret\n"
                  f"py -I solution-task-management/.github/scripts/delprosjekt/rettigheter.py {spek} --apply\n```\n\n"
                  f"Lukk issuet når alt er krysset av. Bakgrunn: samt-x/solution-task-management#57 (alternativ B).\n")
         if not self.apply:

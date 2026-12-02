@@ -1,0 +1,17 @@
+# Spesifikasjon for Pilot 9. Leses av .github/scripts/delprosjekt/opprett.py og rettigheter.py.
+# Reglene: Oppsett → Nytt delprosjekt. Offentlig fil: bare GitHub-login og rolle, ingen e-post eller telefon.
+# Plassholder (2026-12-02): navnet fra Teams, plan og deltakere er ikke kjent ennå.
+
+nr = 9
+type = "pilot"
+kortnavn = "Analysedata"                        # i brettnavnet: SAMT-BU Pilot 9 – Analysedata
+tittel_nb = "Analysedata fra barnehage til voksenopplæring"
+tittel_en = "Analysis data from kindergarten to adult education"
+ingress_nb = "Pilot 9 er under planlegging. Beskrivelsen kommer."
+ingress_en = "Pilot 9 is being planned. The description will follow."
+fase = "Exploring"                              # Status på porteføljekortet (Project 13)
+eier = "erikhag1git"                            # Owner på porteføljekortet til pilotlederen er kjent
+
+[[medlemmer]]
+login = "erikhag1git"
+rolle = "maintainer"                            # midlertidig, til pilotlederen er kjent

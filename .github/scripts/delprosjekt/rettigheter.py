@@ -181,7 +181,7 @@ def main():
     ok, _ = api(f"repos/{ORG}/{s['repo']}", check=False)
     team_finnes = sjekk_team(rap, s)
     sjekk_medlemmer(rap, s, team_finnes, arg.fjern)
-    if ok or rap.apply:
+    if ok:
         sjekk_repotilgang(rap, s["repo"], repo_tilgang(s), arg.fjern)
     else:
         rap.steg(f"Tilgang til repoet {s['repo']}")

@@ -36,9 +36,15 @@ def steg_repo(rap, s):
         rap.linje("FINNES", f"repoet ({r['visibility']})")
     else:
         beskr = f"Pilot {s['nr']} i SAMT-BU – {s['tittel_nb']}"
-        rap.utfor("opprett offentlig repo med README (medlemmer kan; den som oppretter, blir admin på repoet)",
-                  lambda: api(f"orgs/{ORG}/repos", "-X", "POST", "-f", f"name={s['repo']}",
-                              "-f", "visibility=public", "-f", f"description={beskr}", "-F", "auto_init=true"))
+        # Medlemmer kan opprette repoer, men en finkornet token uten Administration på orgen får 403 (s118).
+        # Da går steget til eier (eller den som har en token som kan), og resten venter til neste kjøring.
+        laget = rap.eier(f"opprett offentlig repo {s['repo']} med README",
+                         lambda: api(f"orgs/{ORG}/repos", "-X", "POST", "-f", f"name={s['repo']}",
+                                     "-f", "visibility=public", "-f", f"description={beskr}", "-F", "auto_init=true"),
+                         f"https://github.com/organizations/{ORG}/repositories/new → navn {s['repo']}, Public, "
+                         f"Add a README, beskrivelse «{beskr}». Kjør så opprett.py --apply på nytt")
+        if not laget:
+            return False
     onsket = s["profil"]["topics"]
     ok, t = api(f"repos/{ORG}/{s['repo']}/topics", check=False)
     har = t.get("names", []) if ok and isinstance(t, dict) else []
@@ -48,6 +54,7 @@ def steg_repo(rap, s):
     else:
         args = ["-X", "PUT"] + [a for x in sorted(set(har) | set(onsket)) for a in ("-f", f"names[]={x}")]
         rap.utfor("topics " + ", ".join(mangler or onsket), lambda: api(f"repos/{ORG}/{s['repo']}/topics", *args))
+    return True
 
 
 # ---------------------------------------------------------------- 1b org-secreten (krever eier)
@@ -441,8 +448,10 @@ def main():
     print(f"{s['repo']}: {s['brett_tittel']}  ({'UTFØRER' if arg.apply else 'tørrkjøring'}"
           f"{', som eier' if rap.eier_rolle else ', som medlem'})")
 
-    if "repo" in valgt:
-        steg_repo(rap, s)
+    if "repo" in valgt and not steg_repo(rap, s) and rap.apply:
+        rap.linje("OBS", f"{s['repo']} finnes ikke – stegene som trenger repoet, venter til neste kjøring")
+        rap.send_foresporsel(s, "opprett.py")
+        return rap.slutt()
     secret_ok = steg_secret(rap, s) if ("secret" in valgt or "innhold" in valgt) else None
     brett_nr = steg_brett(rap, s) if "brett" in valgt else (finn_brett(s["brett_tittel"])[1] or {}).get("number")
     if "kort" in valgt:
