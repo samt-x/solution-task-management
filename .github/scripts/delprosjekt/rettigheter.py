@@ -12,6 +12,7 @@ eier kjører programmet i et admin-vindu. Hverdagstokenen kan lese det meste, me
 --som-medlem: test som vanlig medlem. Regler: Oppsett → Nytt delprosjekt. Laget 2026-11-29 (s132, #56).
 """
 import argparse
+import datetime
 import os
 import re
 import sys
@@ -76,6 +77,17 @@ def sjekk_team(rap, s):
                     "den som oppretter, blir maintainer; rettigheter.py legger inn medlemmene etterpå")
 
 
+VEILEDNING = "https://docs.samt-bu.no/styring/deltakere-og-tilgang/#bli-med-i-arbeidet"
+
+
+def varsle(rap, login, sendt):
+    """GitHub varsler bare på e-post (ofte en privat adresse) og invitasjonen utløper etter 7 dager: si fra selv."""
+    frist = ""
+    if sendt:
+        frist = f", utløper {datetime.date.fromisoformat(sendt) + datetime.timedelta(days=7)}"
+    rap.linje("OBS", f"{login}: invitert {sendt or '?'}{frist} – si fra til personen selv, lenk til {VEILEDNING}")
+
+
 def i_orgen(login):
     ok, _ = api(f"orgs/{ORG}/members/{login}", check=False)
     return ok
@@ -85,6 +97,10 @@ def sjekk_medlemmer(rap, s, team_finnes, fjern):
     team = s["team"]
     rap.steg("Medlemmer")
     onsket = {m["login"].lower(): m for m in s["medlemmer"]}
+    invitert = {}
+    if team_finnes:
+        ok, inv = api(f"orgs/{ORG}/teams/{team}/invitations", "--paginate", check=False)
+        invitert = {i["login"].lower(): i["created_at"][:10] for i in (inv if ok else []) if i.get("login")}
     for m in s["medlemmer"]:
         login, rolle = m["login"], m.get("rolle", "member")
         har, venter = None, False
@@ -92,6 +108,8 @@ def sjekk_medlemmer(rap, s, team_finnes, fjern):
             ok, ms = api(f"orgs/{ORG}/teams/{team}/memberships/{login}", check=False)
             if ok:
                 har, venter = ms["role"], ms.get("state") == "pending"
+        if venter:
+            varsle(rap, login, invitert.get(login.lower()))
         if har == rolle:
             rap.linje("FINNES", f"{login}: {har}" + (" (invitert, venter på svar)" if venter else ""))
             continue
@@ -108,8 +126,10 @@ def sjekk_medlemmer(rap, s, team_finnes, fjern):
             # Maintainer i teamet eller eier kan; ellers går det til eier.
             rap.eier(f"{login} inn i teamet {team} som {rolle}", legg_til)
         else:
-            rap.eier(f"inviter {login} til orgen (via teamet {team}, som {rolle})", legg_til,
-                     "invitasjoner krever eier")
+            if rap.eier(f"inviter {login} til orgen (via teamet {team}, som {rolle})", legg_til,
+                        f"invitasjoner krever eier; si fra til personen etterpå, invitasjonen utløper etter 7 dager "
+                        f"({VEILEDNING})") and rap.apply:
+                varsle(rap, login, datetime.date.today().isoformat())
     if team_finnes:
         ok, alle = api(f"orgs/{ORG}/teams/{team}/members", "--paginate", check=False)
         for u in (alle if ok else []):
