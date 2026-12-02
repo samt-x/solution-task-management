@@ -29,7 +29,7 @@
 | [samt-bu-common-tasks#72](https://github.com/samt-x/samt-bu-common-tasks/issues/72) Data.Altinn.no som mulighet til å løse utvalgte case(r). (Arbeidsmøte) | In progress |  |  |  |
 | [samt-bu-common-tasks#73](https://github.com/samt-x/samt-bu-common-tasks/issues/73) Oppfølging av Asker Kommune (Ragnar Husum) | In progress |  |  |  |
 | [samt-bu-architecture#13](https://github.com/samt-x/samt-bu-architecture/issues/13) Rulebook mot Nasjonal arkitektur | Done | gnetrom |  | 09.10: Ferdig |
-| [samt-bu-architecture#14](https://github.com/samt-x/samt-bu-architecture/issues/14) Arkitekturvurderingen – neste versjon | Done | Mette Kvarme |  | 09.10: Er gjort |
+| [samt-bu-architecture#14](https://github.com/samt-x/samt-bu-architecture/issues/14) Arkitekturvurderingen – neste versjon | Done | mekvarme |  | 09.10: Er gjort |
 | [samt-bu-architecture#16](https://github.com/samt-x/samt-bu-architecture/issues/16) Kjernemodell – mål og organisering | Done | KjerstiSteien | 2026-10-30 |  |
 | [samt-bu-architecture#21](https://github.com/samt-x/samt-bu-architecture/issues/21) Case 3 | Done | CatHolt1 | 2026-11-10 | 09.10: Utredning og forvaltningskompetanse. Ikke påbegynt, Cat løfter |
 | [samt-bu-architecture#23](https://github.com/samt-x/samt-bu-architecture/issues/23) GitHub Tasks for arkitektur | Done | erikhag1git |  | 09.10: På gang, straks klart |
