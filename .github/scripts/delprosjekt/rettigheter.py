@@ -87,17 +87,22 @@ def sjekk_medlemmer(rap, s, team_finnes, fjern):
     onsket = {m["login"].lower(): m for m in s["medlemmer"]}
     for m in s["medlemmer"]:
         login, rolle = m["login"], m.get("rolle", "member")
-        har = None
+        har, venter = None, False
         if team_finnes:
             ok, ms = api(f"orgs/{ORG}/teams/{team}/memberships/{login}", check=False)
             if ok:
-                har = ms["role"] + ("" if ms.get("state") == "active" else f" ({ms.get('state')})")
-        if har == rolle or (har and har.startswith(rolle) and "pending" in har):
-            rap.linje("FINNES", f"{login}: {har}")
+                har, venter = ms["role"], ms.get("state") == "pending"
+        if har == rolle:
+            rap.linje("FINNES", f"{login}: {har}" + (" (invitert, venter på svar)" if venter else ""))
             continue
         legg_til = (lambda l=login, r=rolle: api(f"orgs/{ORG}/teams/{team}/memberships/{l}", "-X", "PUT",
                                                  "-f", f"role={r}"))
-        if not team_finnes and rap.apply:
+        if venter:
+            # Invitasjonen er sendt (f.eks. i GUI, som alltid gir member), men med feil rolle. Ikke inviter på nytt.
+            rap.linje("FINNES", f"{login}: invitert som {har}, venter på svar")
+            rap.eier(f"{login}: rollen {har} → {rolle} i teamet {team}", legg_til,
+                     "eier kan endre rollen nå; ellers i GUI når invitasjonen er godtatt")
+        elif not team_finnes and rap.apply:
             rap.eier(f"{login} inn i teamet {team} som {rolle}", None, "når teamet finnes: rettigheter.py --apply")
         elif i_orgen(login):
             # Maintainer i teamet eller eier kan; ellers går det til eier.
