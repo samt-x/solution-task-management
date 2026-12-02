@@ -21,6 +21,8 @@ Denne siden beskriver hvordan oppgavestyringen er satt opp i GitHub-organisasjon
 | Pilot 5 – Id-er i utdanning | samt-bu-pilot-5 | Project 9 | Standard |
 | Pilot 6 – Foreldres tilgang til data | samt-bu-pilot-6 | Project 10 | Standard |
 | Pilot 7 – Digital dialog mellom barnehage/skole og hjemmet | samt-bu-pilot-7 | Project 19 | Standard |
+| Pilot 8 – Digital lommebok – skolebevis | samt-bu-pilot-8 | Project 23 | Standard |
+| Pilot 9 – Analysedata fra barnehage til voksenopplæring | samt-bu-pilot-9 | Project 24 | Standard |
 | Pilot 10 – MVP for dataområde (data space) | samt-bu-pilot-10 | Project 22 | Standard |
 | Rammeverk og generisk arkitektur | samt-bu-architecture | Project 5 | Standard |
 | Informasjonsmodeller | information-models | Project 6 | Standard |

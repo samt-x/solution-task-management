@@ -36,9 +36,11 @@ def sjekk_repotilgang(rap, repo, tilgang, fjern):
         if har == vil:
             rap.linje("FINNES", f"{team}: {har}")
         else:
-            rap.utfor(f"{team}: {har or 'ingen'} → {vil}",
-                      lambda t=team, r=rett: api(f"orgs/{ORG}/teams/{t}/repos/{ORG}/{repo}", "-X", "PUT",
-                                                 "-f", f"permission={r}"))
+            # Krever Administration på repoet, som hverdagstokenen ikke har (403, Pilot 8 og 9): ellers til eier
+            rap.eier(f"{team} får {vil} på {repo}",
+                     lambda t=team, r=rett: api(f"orgs/{ORG}/teams/{t}/repos/{ORG}/{repo}", "-X", "PUT",
+                                                "-f", f"permission={r}"),
+                     f"https://github.com/{ORG}/{repo}/settings/access → Add teams")
     ok, andre = api(f"repos/{ORG}/{repo}/teams", "--paginate", check=False)
     if not ok:
         rap.linje("OBS", "kan ikke liste alle team på repoet med denne tokenen (krever admin) – avvik ikke sjekket")

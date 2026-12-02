@@ -53,7 +53,10 @@ def steg_repo(rap, s):
         rap.linje("FINNES", "topics " + ", ".join(onsket))
     else:
         args = ["-X", "PUT"] + [a for x in sorted(set(har) | set(onsket)) for a in ("-f", f"names[]={x}")]
-        rap.utfor("topics " + ", ".join(mangler or onsket), lambda: api(f"repos/{ORG}/{s['repo']}/topics", *args))
+        # Topics krever Administration på repoet, som hverdagstokenen ikke har (403, Pilot 8): ellers til eier
+        rap.eier(f"topics på {s['repo']}: " + ", ".join(onsket),
+                 lambda: api(f"repos/{ORG}/{s['repo']}/topics", *args),
+                 f"https://github.com/{ORG}/{s['repo']} → tannhjulet ved About → Topics")
     return True
 
 
