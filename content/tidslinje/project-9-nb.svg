@@ -7,76 +7,76 @@
 <rect class="tl-stripe" data-i="5" x="0" y="188" width="1134" height="26" fill="#f6f8fa"/>
 <text x="362.0" y="20" fill="#24292f" font-weight="600">okt 2026</text>
 <line class="tl-vy2" x1="360.0" y1="8" x2="360.0" y2="240" stroke="#d0d7de"/>
-<rect class="tl-vh" x="385.3" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="393.8" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="406.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">12</text>
-<rect class="tl-vh" x="444.4" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="452.9" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="465.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
-<rect class="tl-vh" x="503.6" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="512.0" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="524.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
-<rect class="tl-vh" x="562.7" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="571.1" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="573.1" y="20" fill="#24292f" font-weight="600">nov 2026</text>
-<line class="tl-vy2" x1="571.1" y1="8" x2="571.1" y2="240" stroke="#d0d7de"/>
-<text x="583.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">2</text>
-<rect class="tl-vh" x="621.8" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="630.2" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="642.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
-<rect class="tl-vh" x="680.9" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="689.3" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="702.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">16</text>
-<rect class="tl-vh" x="740.0" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="748.4" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="761.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
-<rect class="tl-vh" x="799.1" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="807.6" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="820.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
-<text x="826.4" y="20" fill="#24292f" font-weight="600">des 2026</text>
-<line class="tl-vy2" x1="824.4" y1="8" x2="824.4" y2="240" stroke="#d0d7de"/>
-<rect class="tl-vh" x="858.2" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="866.7" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="879.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
-<rect class="tl-vh" x="917.3" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="925.8" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="938.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">14</text>
-<rect class="tl-vh" x="976.4" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="984.9" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="997.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">21</text>
-<rect class="tl-vh" x="1035.6" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1044.0" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="1056.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">28</text>
-<text x="1088.2" y="20" fill="#24292f" font-weight="600">jan 2027</text>
-<line class="tl-vy2" x1="1086.2" y1="8" x2="1086.2" y2="240" stroke="#d0d7de"/>
-<rect class="tl-vh" x="1094.7" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<rect class="tl-vh" x="1103.1" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
-<text x="1115.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">4</text>
+<rect class="tl-vh" x="385.1" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="393.4" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="405.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">12</text>
+<rect class="tl-vh" x="443.5" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="451.9" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="464.4" y="44" fill="#57606a" font-size="10" text-anchor="middle">19</text>
+<rect class="tl-vh" x="502.0" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="510.3" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="522.9" y="44" fill="#57606a" font-size="10" text-anchor="middle">26</text>
+<rect class="tl-vh" x="560.4" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="568.8" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="570.8" y="20" fill="#24292f" font-weight="600">nov 2026</text>
+<line class="tl-vy2" x1="568.8" y1="8" x2="568.8" y2="240" stroke="#d0d7de"/>
+<text x="581.3" y="44" fill="#57606a" font-size="10" text-anchor="middle">2</text>
+<rect class="tl-vh" x="618.9" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="627.3" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="639.8" y="44" fill="#57606a" font-size="10" text-anchor="middle">9</text>
+<rect class="tl-vh" x="677.4" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="685.7" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="698.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">16</text>
+<rect class="tl-vh" x="735.8" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="744.2" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="756.7" y="44" fill="#57606a" font-size="10" text-anchor="middle">23</text>
+<rect class="tl-vh" x="794.3" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="802.6" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="815.2" y="44" fill="#57606a" font-size="10" text-anchor="middle">30</text>
+<text x="821.3" y="20" fill="#24292f" font-weight="600">des 2026</text>
+<line class="tl-vy2" x1="819.3" y1="8" x2="819.3" y2="240" stroke="#d0d7de"/>
+<rect class="tl-vh" x="852.7" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="861.1" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="873.6" y="44" fill="#57606a" font-size="10" text-anchor="middle">7</text>
+<rect class="tl-vh" x="911.2" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="919.6" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="932.1" y="44" fill="#57606a" font-size="10" text-anchor="middle">14</text>
+<rect class="tl-vh" x="969.7" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="978.0" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="990.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">21</text>
+<rect class="tl-vh" x="1028.1" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="1036.5" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="1049.0" y="44" fill="#57606a" font-size="10" text-anchor="middle">28</text>
+<text x="1080.2" y="20" fill="#24292f" font-weight="600">jan 2027</text>
+<line class="tl-vy2" x1="1078.2" y1="8" x2="1078.2" y2="240" stroke="#d0d7de"/>
+<rect class="tl-vh" x="1086.6" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<rect class="tl-vh" x="1094.9" y="58" width="8.4" height="182" fill="#eaeef2" opacity="0.6"/>
+<text x="1107.5" y="44" fill="#57606a" font-size="10" text-anchor="middle">4</text>
 <line x1="0" y1="57.5" x2="1134" y2="57.5" stroke="#d0d7de"/>
 <line class="tl-vy2" x1="359.5" y1="0" x2="359.5" y2="240" stroke="#d0d7de"/>
 <g class="tl-row" data-key="samt-bu-pilot-5#1" data-parent="" data-y="58" data-state="open" data-people="AKHaugen">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/1" target="_blank"><title>samt-bu-pilot-5#1 Kartleggingsrapport: problemområdet og løsningsalternativer
 In progress
 Start: 10.10. (startet (In progress))
-Slutt: 25.12. (pågår, forlenget til i dag)
+Slutt: 26.12. (pågår, forlenget til i dag)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="75.0"><tspan fill="#0969da">Kartleggingsrapport: problemområdet og løsnings…</tspan><tspan dx="5" fill="#57606a" font-size="11">#1</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/1" target="_blank"><title>samt-bu-pilot-5#1 Kartleggingsrapport: problemområdet og løsningsalternativer
 In progress
 Start: 10.10. (startet (In progress))
-Slutt: 25.12. (pågår, forlenget til i dag)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="385.3" y="64" width="650.2" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="385.3" y="64" width="650.2" height="14" rx="4" fill="#1f6feb"/></a>
+Slutt: 26.12. (pågår, forlenget til i dag)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="385.1" y="64" width="651.4" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="385.1" y="64" width="651.4" height="14" rx="4" fill="#1f6feb"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-5#2" data-parent="" data-y="84" data-state="open" data-people="AKHaugen">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/2" target="_blank"><title>samt-bu-pilot-5#2 Juridisk notat
 In progress
 Start: 10.10. (startet (In progress))
-Slutt: 25.12. (pågår, forlenget til i dag)
+Slutt: 26.12. (pågår, forlenget til i dag)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="101.0"><tspan fill="#0969da">Juridisk notat</tspan><tspan dx="5" fill="#57606a" font-size="11">#2</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/2" target="_blank"><title>samt-bu-pilot-5#2 Juridisk notat
 In progress
 Start: 10.10. (startet (In progress))
-Slutt: 25.12. (pågår, forlenget til i dag)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="385.3" y="90" width="650.2" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="385.3" y="90" width="650.2" height="14" rx="4" fill="#1f6feb"/></a>
+Slutt: 26.12. (pågår, forlenget til i dag)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="385.1" y="90" width="651.4" height="14" rx="4" fill="#1f6feb" fill-opacity="0.12" stroke="#1f6feb" stroke-dasharray="4 3"/><rect x="385.1" y="90" width="651.4" height="14" rx="4" fill="#1f6feb"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-5#3" data-parent="" data-y="110" data-state="done" data-people="AKHaugen">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/3" target="_blank"><title>samt-bu-pilot-5#3 Dialog med Skatteetaten og Folkeregisteret
@@ -88,7 +88,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="127.0"><tspan 
 Done (lukket: fullført)
 Start: 18.11. (regnet fra slutt og varighet)
 Slutt: 24.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="714.7" y="116" width="59.1" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="710.8" y="116" width="58.5" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-5#6" data-parent="" data-y="136" data-state="done" data-people="AKHaugen">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/6" target="_blank"><title>samt-bu-pilot-5#6 Arbeidsflyt for dokumentasjon: fra Teams til docs.samt-bu.no
@@ -100,7 +100,7 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="153.0"><tspan 
 Done (lukket: fullført)
 Start: 18.11. (regnet fra slutt og varighet)
 Slutt: 24.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="714.7" y="142" width="59.1" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="710.8" y="142" width="58.5" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-5#7" data-parent="" data-y="162" data-state="done" data-people="">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/7" target="_blank"><title>samt-bu-pilot-5#7 Avklare opplysninger på «Om pilot 5»
@@ -112,39 +112,39 @@ Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="179.0"><tspan 
 Done (lukket: fullført)
 Start: 18.11. (regnet fra slutt og varighet)
 Slutt: 24.11. (ferdig)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="714.7" y="168" width="59.1" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="710.8" y="168" width="58.5" height="14" rx="4" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-5#4" data-parent="" data-y="188" data-state="open" data-people="AKHaugen">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/4" target="_blank"><title>samt-bu-pilot-5#4 Anbefalinger til framtidig løsning
 To do
-Start: 25.12. (ikke planlagt, fra i dag)
-Slutt: 31.12. (regnet fra start og varighet)
+Start: 28.12. (ikke planlagt, fra i dag)
+Slutt: 1.1. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="205.0"><tspan fill="#0969da">Anbefalinger til framtidig løsning</tspan><tspan dx="5" fill="#57606a" font-size="11">#4</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/4" target="_blank"><title>samt-bu-pilot-5#4 Anbefalinger til framtidig løsning
 To do
-Start: 25.12. (ikke planlagt, fra i dag)
-Slutt: 31.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="1027.1" y="194" width="59.1" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 28.12. (ikke planlagt, fra i dag)
+Slutt: 1.1. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="1044.8" y="194" width="41.8" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
 <g class="tl-row" data-key="samt-bu-pilot-5#5" data-parent="" data-y="214" data-state="open" data-people="AKHaugen">
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/5" target="_blank"><title>samt-bu-pilot-5#5 Innspill til SAMT-BUs sluttprodukter
 To do
-Start: 25.12. (ikke planlagt, fra i dag)
-Slutt: 31.12. (regnet fra start og varighet)
+Start: 28.12. (ikke planlagt, fra i dag)
+Slutt: 1.1. (regnet fra start og varighet)
 Varighet: ikke satt, antatt 5 arbeidsdager</title><text x="14" y="231.0"><tspan fill="#0969da">Innspill til SAMT-BUs sluttprodukter</tspan><tspan dx="5" fill="#57606a" font-size="11">#5</tspan></text></a>
 <a href="https://github.com/samt-x/samt-bu-pilot-5/issues/5" target="_blank"><title>samt-bu-pilot-5#5 Innspill til SAMT-BUs sluttprodukter
 To do
-Start: 25.12. (ikke planlagt, fra i dag)
-Slutt: 31.12. (regnet fra start og varighet)
-Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="1027.1" y="220" width="59.1" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
+Start: 28.12. (ikke planlagt, fra i dag)
+Slutt: 1.1. (regnet fra start og varighet)
+Varighet: ikke satt, antatt 5 arbeidsdager</title><rect x="1044.8" y="220" width="41.8" height="14" rx="4" fill="#54aeff" fill-opacity="0.12" stroke="#54aeff" stroke-dasharray="4 3"/></a>
 </g>
-<line class="tl-vy2" data-dy="4" x1="1031.3" y1="58" x2="1031.3" y2="244" stroke="#cf222e" stroke-width="1.5"/>
+<line class="tl-vy2" data-dy="4" x1="1032.3" y1="58" x2="1032.3" y2="244" stroke="#cf222e" stroke-width="1.5"/>
 <g class="tl-foot">
-<text x="1031.3" y="255" fill="#cf222e" font-size="10" text-anchor="middle">I dag</text>
+<text x="1032.3" y="255" fill="#cf222e" font-size="10" text-anchor="middle">I dag</text>
 <rect x="14" y="270" width="28" height="12" rx="3" fill="#8c959f"/><text x="48" y="280" fill="#24292f">Mørk: har skjedd</text>
 <rect x="174" y="270" width="28" height="12" rx="3" fill="#8c959f" fill-opacity="0.12" stroke="#8c959f" stroke-dasharray="4 3"/><text x="208" y="280" fill="#24292f">Stiplet: beregnet eller antatt</text>
 <text x="432" y="280" fill="#24292f">✓</text><text x="458" y="280" fill="#24292f">Fullført</text>
 <rect x="534" y="269" width="28" height="14" fill="#fff8c5" stroke="#d4a72c"/><text x="568" y="280" fill="#24292f">Gul: Mine oppgaver (innlogget)</text>
-<text x="14" y="306" fill="#57606a" font-size="11">Generert 2026-12-25 fra<a href="https://github.com/orgs/samt-x/projects/9" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Pilot 5 – Id-er i utdanning</tspan></a>. 7 oppgaver mangler Duration og er antatt å ta én uke.</text>
+<text x="14" y="306" fill="#57606a" font-size="11">Generert 2026-12-26 fra<a href="https://github.com/orgs/samt-x/projects/9" target="_blank"><tspan dx="4" fill="#0969da">SAMT-BU Pilot 5 – Id-er i utdanning</tspan></a>. 7 oppgaver mangler Duration og er antatt å ta én uke.</text>
 </g>
 </svg>
